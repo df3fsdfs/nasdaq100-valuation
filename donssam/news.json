@@ -1,90 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2026-11-28",
-  "cutoff_at": "2026-11-28T07:00:00+09:00",
+  "date": "2026-11-29",
+  "cutoff_at": "2026-11-29T07:00:00+09:00",
   "items": [
     {
-      "title": "미국 증시, 조기 마감장에서 기술주 반등",
+      "title": "미국 유나이티드 피델리티 은행 폐쇄",
       "sentences": [
-        "S&P 500은 1.6%, 나스닥종합은 2.3%, 다우는 1.2% 올랐어.",
-        "S&P 500은 주간으로 5.6% 올라 지난해 4월 이후 가장 큰 주간 상승폭을 기록했어."
+        "미국 당국이 자산 59억 달러 규모의 유나이티드 피델리티 은행을 폐쇄했어. Reuters에 따르면 2024년 4월 이후 미국에서 가장 큰 은행 파산이야.",
+        "퍼스트 시티즌스가 자산과 예금 대부분을 인수하고, FDIC는 예금보험기금 부담을 18억 3천만 달러로 추산했어."
       ],
       "sources": [
         {
-          "label": "AP 미국 지수 종가",
-          "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
+          "label": "FDIC 정리 발표",
+          "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"
         },
         {
-          "label": "Reuters 미국 증시와 기술주",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/wall-street-ends-higher-battered-ai-stocks-gain-volatile-week"
+          "label": "퍼스트 시티즌스 인수 발표",
+          "url": "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx"
+        },
+        {
+          "label": "Reuters 미국 은행 파산 비교",
+          "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
         }
       ]
     },
     {
-      "title": "미 추수감사절 온라인 소비 71억 달러",
+      "title": "블랙프라이데이 온라인 소비 131억 달러",
       "sentences": [
-        "어도비 집계에서 미국 추수감사절 당일 온라인 소비는 71억 달러로 전년보다 10.4% 늘었어.",
-        "전자제품과 장난감, 의류의 할인 판매가 많았어. 온라인 매출이 늘어도 할인 폭이 크면 유통업체 이익은 같은 속도로 늘기 어려워."
+        "어도비 집계에서 미국 블랙프라이데이 온라인 소비는 131억 달러로 전년보다 약 11% 늘었어. 어도비가 9월에 제시한 전망은 129억 달러였어.",
+        "장난감과 전자기기뿐 아니라 생필품도 팔렸어. 유통업체 이익은 할인 폭과 판매 품목에 따라 달라질 수 있어."
       ],
       "sources": [
         {
-          "label": "Reuters 어도비 실측과 할인 판매",
-          "url": "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/"
+          "label": "Reuters 어도비 최종 집계",
+          "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
         },
         {
-          "label": "AP 온라인 소비 집계",
-          "url": "https://apnews.com/article/21e10113de5d5941024b3220bec29433"
+          "label": "어도비 9월 전망 원문",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
         }
       ]
     },
     {
-      "title": "이라크, 원유 생산 한도 상향 협상",
+      "title": "비트코인 한때 5만 9천 달러 하회",
       "sentences": [
-        "이라크 석유장관은 주말 OPEC+ 회의를 앞두고 생산 한도를 높이기 위해 협상 중이라고 밝혔어.",
-        "1월물 브렌트유는 이날 1.2% 내린 배럴당 95.44달러에 결제됐지만, 주간으로는 3.1% 올랐어."
+        "비트코인은 토요일 거래 중 5만 9천 달러 아래로 내려갔다가, 미 동부시간 오전 10시 2분에 5만 9,333달러 부근에서 거래됐어.",
+        "SoSoValue 집계로는 미국 현물 비트코인 ETF에서 금요일 약 3억 8,900만 달러가 순유출되며 8거래일 연속 자금이 빠졌어."
       ],
       "sources": [
         {
-          "label": "Reuters 이라크 석유장관 발언",
-          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-production-targets-steady-first-quarter-sources-say-2026-11-27/"
-        },
-        {
-          "label": "WSJ 브렌트유 결제",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550"
+          "label": "Investing.com 비트코인 시세와 SoSoValue 집계",
+          "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5007153"
         }
       ]
     },
     {
-      "title": "도쿄 신선식품 제외 물가 2.9%",
+      "title": "대만 지방선거에서 여당은 약진, 타이베이는 야당",
       "sentences": [
-        "11월 도쿄 소비자물가는 신선식품 제외 기준으로 전년보다 2.9% 올라 10월 2.6%보다 높아졌어. Reuters 집계 예상은 3.0%였어.",
-        "신선식품과 에너지를 함께 빼면 상승률은 2.6%에서 2.5%로 낮아졌어. 두 지표를 함께 보면 일본은행 금리 판단에 들어갈 물가 흐름이 엇갈렸어."
+        "대만 민진당은 지방선거에서 최소 9개 시·현을 확보해 4년 전 5곳보다 늘었어. 타이베이는 국민당 현직 시장이 지켰어.",
+        "이번 투표는 지방선거였고, 반도체 공급망에 영향을 줄 양안 정책은 이후 중앙정부의 움직임을 봐야 해."
       ],
       "sources": [
         {
-          "label": "일본 통계국 도쿄 CPI 속보",
-          "url": "https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf"
-        },
-        {
-          "label": "Reuters 예상치와 전월 비교",
-          "url": "https://www.investing.com/news/economic-indicators/core-inflation-in-japans-capital-accelerates-in-november-5052767"
+          "label": "Reuters 대만 지방선거 결과",
+          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/"
         }
       ]
     },
     {
-      "title": "중국 공업기업 이익 증가율 20.1%",
+      "title": "우크라이나 전력망 피해와 긴급 단전",
       "sentences": [
-        "10월 중국 일정 규모 이상 공업기업의 이익은 전년 동월보다 20.1% 늘어 9월 14.4%를 웃돌았어.",
-        "1~10월 누적 이익은 전자장비 제조업에서 두 배로 늘었지만 자동차 제조업에선 26.0% 줄었어."
+        "우크라이나 전력망 운영사 우크레네르고는 러시아 공격 여파로 키이우주에 긴급 단전을 실시했다고 밝혔어.",
+        "전력 공급 차질이 길어지면 현지 산업체의 가동과 겨울철 전력 수급에 부담이 커질 수 있어."
       ],
       "sources": [
         {
-          "label": "중국 국가통계국 공업기업 이익",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html"
+          "label": "AP 우크라이나 공격 보도",
+          "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
         },
         {
-          "label": "Reuters 월별 증가율 비교",
-          "url": "https://www.reuters.com/markets/asia/chinese-industrial-profit-rises-16-january-october-2026-11-27/"
+          "label": "키이우주 긴급 단전과 운영사 발표 인용",
+          "url": "https://operativmm.az/en/post/emergency-power-cuts-introduced-in-kyiv-region/89186"
         }
       ]
     }
