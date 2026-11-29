@@ -1,86 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
-  "cutoff_at": "2026-11-29T07:00:00+09:00",
+  "date": "2026-11-30",
+  "cutoff_at": "2026-11-30T07:00:00+09:00",
   "items": [
     {
-      "title": "미국 유나이티드 피델리티 은행 폐쇄",
+      "title": "OPEC+, 새 산유량 목표 결정 연기",
       "sentences": [
-        "미국 당국이 자산 59억 달러 규모의 유나이티드 피델리티 은행을 폐쇄했어. Reuters에 따르면 2024년 4월 이후 미국에서 가장 큰 은행 파산이야.",
-        "퍼스트 시티즌스가 자산과 예금 대부분을 인수하고, FDIC는 예금보험기금 부담을 18억 3천만 달러로 추산했어."
+        "OPEC+는 생산능력 평가를 내년 산유량 기준에 쓰기로 했어. 새 목표는 내년 6월 회의에서 정하되, 시장 여건에 따라 앞당길 수 있어.",
+        "로이터에 따르면 알제리는 현행 목표가 유지됐다고 밝혔어. 원유 공급 차질이 길어지면 에너지주와 항공주의 비용 전망에 영향을 줄 수 있어."
       ],
       "sources": [
         {
-          "label": "FDIC 정리 발표",
-          "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"
+          "label": "OPEC+ 공식 성명",
+          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
         },
         {
-          "label": "퍼스트 시티즌스 인수 발표",
-          "url": "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx"
-        },
-        {
-          "label": "Reuters 미국 은행 파산 비교",
-          "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
+          "label": "Reuters 산유국 회의 보도",
+          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
         }
       ]
     },
     {
-      "title": "블랙프라이데이 온라인 소비 131억 달러",
+      "title": "한국 증안펀드 10조 7,600억 원 납입 결정",
       "sentences": [
-        "어도비 집계에서 미국 블랙프라이데이 온라인 소비는 131억 달러로 전년보다 약 11% 늘었어. 어도비가 9월에 제시한 전망은 129억 달러였어.",
-        "장난감과 전자기기뿐 아니라 생필품도 팔렸어. 유통업체 이익은 할인 폭과 판매 품목에 따라 달라질 수 있어."
+        "금융권이 기존에 약정한 증안펀드 10조 7,600억 원을 납입하기로 했다고 헤럴드경제가 보도했어.",
+        "20조 원대 증액은 검토 단계고, 실제 증시 매입 시점과 규모는 시장 상황에 달려 있어."
       ],
       "sources": [
         {
-          "label": "Reuters 어도비 최종 집계",
-          "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+          "label": "헤럴드경제 투자관리위원회 보도",
+          "url": "https://biz.heraldcorp.com/article/10953038"
+        }
+      ]
+    },
+    {
+      "title": "비트코인 장중 6만 달러 회복",
+      "sentences": [
+        "비트코인이 일요일 장중 5만 8천 달러대로 밀렸다가 6만 달러를 다시 넘었어.",
+        "미국 주식 정규장이 닫힌 동안의 움직임이야. 거래가 재개되면 크립토 관련주가 이 반등을 따라가는지 볼 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Investing.com 오전 시세",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
         },
         {
-          "label": "어도비 9월 전망 원문",
-          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          "label": "AltVerdict 일요일 장중 시세",
+          "url": "https://altverdict.com/levels/btc/2026-11-29/"
         }
       ]
     },
     {
-      "title": "비트코인 한때 5만 9천 달러 하회",
+      "title": "스페인 총선 개표서 우파 두 당 과반",
       "sentences": [
-        "비트코인은 토요일 거래 중 5만 9천 달러 아래로 내려갔다가, 미 동부시간 오전 10시 2분에 5만 9,333달러 부근에서 거래됐어.",
-        "SoSoValue 집계로는 미국 현물 비트코인 ETF에서 금요일 약 3억 8,900만 달러가 순유출되며 8거래일 연속 자금이 빠졌어."
+        "개표율 약 87% 시점에 국민당과 복스가 185석을 합쳐 하원 과반 기준인 176석을 넘었어.",
+        "실제 연정이 성사되고 재정정책이 구체화되면 스페인 국채와 은행주의 반응을 볼 수 있어."
       ],
       "sources": [
         {
-          "label": "Investing.com 비트코인 시세와 SoSoValue 집계",
-          "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5007153"
-        }
-      ]
-    },
-    {
-      "title": "대만 지방선거에서 여당은 약진, 타이베이는 야당",
-      "sentences": [
-        "대만 민진당은 지방선거에서 최소 9개 시·현을 확보해 4년 전 5곳보다 늘었어. 타이베이는 국민당 현직 시장이 지켰어.",
-        "이번 투표는 지방선거였고, 반도체 공급망에 영향을 줄 양안 정책은 이후 중앙정부의 움직임을 봐야 해."
-      ],
-      "sources": [
-        {
-          "label": "Reuters 대만 지방선거 결과",
-          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/"
-        }
-      ]
-    },
-    {
-      "title": "우크라이나 전력망 피해와 긴급 단전",
-      "sentences": [
-        "우크라이나 전력망 운영사 우크레네르고는 러시아 공격 여파로 키이우주에 긴급 단전을 실시했다고 밝혔어.",
-        "전력 공급 차질이 길어지면 현지 산업체의 가동과 겨울철 전력 수급에 부담이 커질 수 있어."
-      ],
-      "sources": [
-        {
-          "label": "AP 우크라이나 공격 보도",
-          "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+          "label": "El Español 시각별 잠정 개표",
+          "url": "https://www.elespanol.com/espana/20261129/resultados-elecciones-generales-espana-2026-escrutinio-directo-sanchez-pierde/1003744472492_10.html"
         },
         {
-          "label": "키이우주 긴급 단전과 운영사 발표 인용",
-          "url": "https://operativmm.az/en/post/emergency-power-cuts-introduced-in-kyiv-region/89186"
+          "label": "Reuters 과반 기준",
+          "url": "https://www.reuters.com/world/europe/spains-right-appears-course-majority-election-survey-shows-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "스위스 방산 수출 규제 완화 가결",
+      "sentences": [
+        "스위스 국민투표에서 방산 수출 규제 완화안이 54.3% 찬성으로 통과됐어.",
+        "파트너국에 적용하는 수출 조건이 완화돼 스위스 방산업체가 참여할 수 있는 시장이 넓어질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "스위스 연방정부 개정안",
+          "url": "https://www.admin.ch/en/amendment-to-the-war-materiel-act"
+        },
+        {
+          "label": "Reuters 국민투표 결과",
+          "url": "https://www.reuters.com/business/aerospace-defense/swiss-vote-easing-weapons-exports-test-neutrality-2026-11-29/"
         }
       ]
     }

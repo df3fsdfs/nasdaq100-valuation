@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "cutoff_at": "2026-11-30T07:00:00+09:00",
+  "items": [
+    {
+      "title": "OPEC+, 새 산유량 목표 결정 연기",
+      "sentences": [
+        "OPEC+는 생산능력 평가를 내년 산유량 기준에 쓰기로 했어. 새 목표는 내년 6월 회의에서 정하되, 시장 여건에 따라 앞당길 수 있어.",
+        "로이터에 따르면 알제리는 현행 목표가 유지됐다고 밝혔어. 원유 공급 차질이 길어지면 에너지주와 항공주의 비용 전망에 영향을 줄 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "OPEC+ 공식 성명",
+          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+        },
+        {
+          "label": "Reuters 산유국 회의 보도",
+          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "한국 증안펀드 10조 7,600억 원 납입 결정",
+      "sentences": [
+        "금융권이 기존에 약정한 증안펀드 10조 7,600억 원을 납입하기로 했다고 헤럴드경제가 보도했어.",
+        "20조 원대 증액은 검토 단계고, 실제 증시 매입 시점과 규모는 시장 상황에 달려 있어."
+      ],
+      "sources": [
+        {
+          "label": "헤럴드경제 투자관리위원회 보도",
+          "url": "https://biz.heraldcorp.com/article/10953038"
+        }
+      ]
+    },
+    {
+      "title": "비트코인 장중 6만 달러 회복",
+      "sentences": [
+        "비트코인이 일요일 장중 5만 8천 달러대로 밀렸다가 6만 달러를 다시 넘었어.",
+        "미국 주식 정규장이 닫힌 동안의 움직임이야. 거래가 재개되면 크립토 관련주가 이 반등을 따라가는지 볼 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Investing.com 오전 시세",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
+        },
+        {
+          "label": "AltVerdict 일요일 장중 시세",
+          "url": "https://altverdict.com/levels/btc/2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "스페인 총선 개표서 우파 두 당 과반",
+      "sentences": [
+        "개표율 약 87% 시점에 국민당과 복스가 185석을 합쳐 하원 과반 기준인 176석을 넘었어.",
+        "실제 연정이 성사되고 재정정책이 구체화되면 스페인 국채와 은행주의 반응을 볼 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "El Español 시각별 잠정 개표",
+          "url": "https://www.elespanol.com/espana/20261129/resultados-elecciones-generales-espana-2026-escrutinio-directo-sanchez-pierde/1003744472492_10.html"
+        },
+        {
+          "label": "Reuters 과반 기준",
+          "url": "https://www.reuters.com/world/europe/spains-right-appears-course-majority-election-survey-shows-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "스위스 방산 수출 규제 완화 가결",
+      "sentences": [
+        "스위스 국민투표에서 방산 수출 규제 완화안이 54.3% 찬성으로 통과됐어.",
+        "파트너국에 적용하는 수출 조건이 완화돼 스위스 방산업체가 참여할 수 있는 시장이 넓어질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "스위스 연방정부 개정안",
+          "url": "https://www.admin.ch/en/amendment-to-the-war-materiel-act"
+        },
+        {
+          "label": "Reuters 국민투표 결과",
+          "url": "https://www.reuters.com/business/aerospace-defense/swiss-vote-easing-weapons-exports-test-neutrality-2026-11-29/"
+        }
+      ]
+    }
+  ]
+}
