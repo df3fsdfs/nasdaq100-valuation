@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "cutoff_at": "2026-12-01T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미국 AI주 반등, 나스닥 1.45% 상승",
+      "sentences": [
+        "미국 정규장에서 나스닥 종합지수는 1.45%, S&P 500은 0.65% 올랐어. 알파벳이 7% 넘게 뛰었고 필라델피아 반도체지수도 2.7% 올랐어.",
+        "반등에도 11월 전체로는 나스닥이 3.8%, S&P 500이 3.1% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국 정규장 마감",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "일본은행 총재, 추가 금리 인상 기조 재확인",
+      "sentences": [
+        "우에다 일본은행 총재는 물가 상방 위험을 경계하며 12월 회의에서도 경제와 물가를 보고 금리를 판단하겠다고 밝혔어.",
+        "발언 뒤 엔화는 달러 대비 강세를 보였고 일본 10년물 국채 금리는 올랐어. 엔화 강세가 이어지면 엔화로 빌려 투자한 포지션에 부담이 될 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "일본은행 우에다 총재 연설",
+          "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf"
+        },
+        {
+          "label": "Reuters 엔화와 일본 국채 반응",
+          "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "한국 증안펀드 증액 합의, 코스피 6.21% 상승",
+      "sentences": [
+        "금융위는 기존 10조 7,600억 원 규모 증안펀드에 출자기관이 납입을 시작하고 펀드 규모를 늘리기로 했다고 밝혔어. 추가 약정액과 실제 주식 매입일은 발표되지 않았어.",
+        "같은 날 코스피는 6.21% 오른 5,221.17에 마감했고 삼성전자와 SK하이닉스도 강세였어."
+      ],
+      "sources": [
+        {
+          "label": "금융위원회 긴급 점검회의",
+          "url": "https://fsc.go.kr/no010101/88266"
+        },
+        {
+          "label": "연합뉴스 한국 증시 마감",
+          "url": "https://en.yna.co.kr/view/AEN20261130008251320"
+        }
+      ]
+    },
+    {
+      "title": "루브릭 매출 32% 증가, 시간외 하락",
+      "sentences": [
+        "데이터 보안업체 루브릭의 2027회계연도 3분기 매출은 4억 6,150만 달러로 전년 대비 32% 늘었어. 같은 기간 조정 희석 주당순이익은 0.10달러에서 0.27달러로 늘었고, GAAP 주당순손실은 0.23달러였어.",
+        "회사가 연간 전망을 올렸지만 주가는 실적 발표 뒤 시간외에서 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "SEC 루브릭 실적 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rbrk-20261130.htm"
+        },
+        {
+          "label": "루브릭 실적 보도자료",
+          "url": "https://www.stocktitan.net/news/RBRK/rubrik-reports-third-quarter-fiscal-year-2027-financial-appdclf7dbed.html"
+        },
+        {
+          "label": "IBD 시간외 주가",
+          "url": "https://www.investors.com/news/technology/rubrik-stock-rbrk-earnings-news-q32026/"
+        }
+      ]
+    },
+    {
+      "title": "중국 제조업 PMI 49.4, 위축 지속",
+      "sentences": [
+        "중국의 11월 제조업 PMI는 10월 49.3에서 49.4로 올라 로이터 조사 예상과 같았어. 확장과 위축을 가르는 50선은 여전히 밑돌았어.",
+        "첨단 제조업 PMI는 50.9였어. 중국에 판매하는 기업도 업종에 따라 수요가 다르게 움직일 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "중국 국무원 통계 보도",
+          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+        },
+        {
+          "label": "Reuters 제조업 PMI와 시장 예상",
+          "url": "https://www.investing.com/news/economy-news/chinas-factory-activity-remains-in-contraction-in-november-5054803"
+        }
+      ]
+    }
+  ]
+}
