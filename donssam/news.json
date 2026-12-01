@@ -1,90 +1,94 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
-  "cutoff_at": "2026-12-01T07:00:00+09:00",
+  "date": "2026-12-02",
+  "cutoff_at": "2026-12-02T07:00:00+09:00",
   "items": [
     {
-      "title": "미국 AI주 반등, 나스닥 1.45% 상승",
+      "title": "미국 기술주 반등, 나스닥 1.3% 상승",
       "sentences": [
-        "미국 정규장에서 나스닥 종합지수는 1.45%, S&P 500은 0.65% 올랐어. 알파벳이 7% 넘게 뛰었고 필라델피아 반도체지수도 2.7% 올랐어.",
-        "반등에도 11월 전체로는 나스닥이 3.8%, S&P 500이 3.1% 내렸어."
+        "미국 정규장에서 나스닥 종합지수는 1.3%, S&P 500은 0.8% 올랐어.",
+        "엔비디아가 기술주 반등을 이끌었고 다우는 0.2% 올라 지수별 온도 차가 컸어."
       ],
       "sources": [
         {
-          "label": "Reuters 미국 정규장 마감",
-          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+          "label": "AP 미국 증시 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
         }
       ]
     },
     {
-      "title": "일본은행 총재, 추가 금리 인상 기조 재확인",
+      "title": "호르무즈 운항 차질에 유가 급등",
       "sentences": [
-        "우에다 일본은행 총재는 물가 상방 위험을 경계하며 12월 회의에서도 경제와 물가를 보고 금리를 판단하겠다고 밝혔어.",
-        "발언 뒤 엔화는 달러 대비 강세를 보였고 일본 10년물 국채 금리는 올랐어. 엔화 강세가 이어지면 엔화로 빌려 투자한 포지션에 부담이 될 수 있어."
+        "이란 혁명수비대는 호르무즈 해협을 빠져나가던 유조선 세 척이 기뢰에 부딪혔다고 밝혔어.",
+        "브렌트유와 미국 WTI 선물은 각각 4.81%, 4.87% 올랐어. 운항 차질이 이어지면 항공·운송업의 연료비 부담도 커질 수 있어."
       ],
       "sources": [
         {
-          "label": "일본은행 우에다 총재 연설",
-          "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf"
-        },
-        {
-          "label": "Reuters 엔화와 일본 국채 반응",
-          "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/"
+          "label": "Reuters 국제유가 결제",
+          "url": "https://www.aol.com/articles/oil-edges-higher-mideast-disruptions-014104000.html"
         }
       ]
     },
     {
-      "title": "한국 증안펀드 증액 합의, 코스피 6.21% 상승",
+      "title": "미국 제조업 신규 주문 회복",
       "sentences": [
-        "금융위는 기존 10조 7,600억 원 규모 증안펀드에 출자기관이 납입을 시작하고 펀드 규모를 늘리기로 했다고 밝혔어. 추가 약정액과 실제 주식 매입일은 발표되지 않았어.",
-        "같은 날 코스피는 6.21% 오른 5,221.17에 마감했고 삼성전자와 SK하이닉스도 강세였어."
+        "11월 ISM 제조업 지수는 55.4로 전월 55.5보다 낮았지만 Reuters 조사 예상치 55.0을 웃돌았어. 신규 주문 지수는 55.5에서 56.9로 올랐어.",
+        "10월 구인 건수는 약 770만 건으로 노동통계국은 전월과 큰 차이가 없다고 평가했어. 이날 미 국채 수익률은 올랐어."
       ],
       "sources": [
         {
-          "label": "금융위원회 긴급 점검회의",
-          "url": "https://fsc.go.kr/no010101/88266"
+          "label": "ISM 원문",
+          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
         },
         {
-          "label": "연합뉴스 한국 증시 마감",
-          "url": "https://en.yna.co.kr/view/AEN20261130008251320"
+          "label": "Reuters 제조업",
+          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+        },
+        {
+          "label": "미 노동통계국 JOLTS",
+          "url": "https://www.bls.gov/news.release/jolts.htm"
+        },
+        {
+          "label": "AP 시장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
         }
       ]
     },
     {
-      "title": "루브릭 매출 32% 증가, 시간외 하락",
+      "title": "마벨 매출 52% 성장, 장후 주가 하락",
       "sentences": [
-        "데이터 보안업체 루브릭의 2027회계연도 3분기 매출은 4억 6,150만 달러로 전년 대비 32% 늘었어. 같은 기간 조정 희석 주당순이익은 0.10달러에서 0.27달러로 늘었고, GAAP 주당순손실은 0.23달러였어.",
-        "회사가 연간 전망을 올렸지만 주가는 실적 발표 뒤 시간외에서 하락했어."
+        "마벨의 2027회계연도 3분기 매출은 31억5,500만 달러로 전년보다 52% 늘었고, 조정 주당순이익은 1.11달러로 FactSet 예상치 1.10달러를 웃돌았어.",
+        "데이터센터 매출이 전년보다 75% 늘었어. 마벨 주가는 미국 동부시간 오후 4시 47분 보도 시점에 시간외에서 4% 하락했어."
       ],
       "sources": [
         {
-          "label": "SEC 루브릭 실적 공시",
-          "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rbrk-20261130.htm"
+          "label": "마벨 IR 실적 발표",
+          "url": "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf"
         },
         {
-          "label": "루브릭 실적 보도자료",
-          "url": "https://www.stocktitan.net/news/RBRK/rubrik-reports-third-quarter-fiscal-year-2027-financial-appdclf7dbed.html"
-        },
-        {
-          "label": "IBD 시간외 주가",
-          "url": "https://www.investors.com/news/technology/rubrik-stock-rbrk-earnings-news-q32026/"
+          "label": "MarketWatch 시간외 주가·FactSet",
+          "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948"
         }
       ]
     },
     {
-      "title": "중국 제조업 PMI 49.4, 위축 지속",
+      "title": "한국 반도체 수출 사상 최대",
       "sentences": [
-        "중국의 11월 제조업 PMI는 10월 49.3에서 49.4로 올라 로이터 조사 예상과 같았어. 확장과 위축을 가르는 50선은 여전히 밑돌았어.",
-        "첨단 제조업 PMI는 50.9였어. 중국에 판매하는 기업도 업종에 따라 수요가 다르게 움직일 수 있어."
+        "한국 11월 수출은 전년보다 100.2% 늘어 Reuters 조사 예상치인 96.8% 증가를 웃돌았어. 반도체 수출은 265% 늘어난 629억8천만 달러로 사상 최대였어.",
+        "산업통상부는 고대역폭메모리와 데이터센터용 SSD 수요를 배경으로 짚었어. 코스피는 1.21% 올랐어."
       ],
       "sources": [
         {
-          "label": "중국 국무원 통계 보도",
-          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+          "label": "산업통상부 수출입 동향",
+          "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148976919&pWise=mMain&pWiseMain=A3"
         },
         {
-          "label": "Reuters 제조업 PMI와 시장 예상",
-          "url": "https://www.investing.com/news/economy-news/chinas-factory-activity-remains-in-contraction-in-november-5054803"
+          "label": "Reuters 수출 예상치",
+          "url": "https://www.aol.com/articles/south-korea-november-exports-double-004726000.html"
+        },
+        {
+          "label": "연합뉴스 코스피 마감",
+          "url": "https://en.yna.co.kr/view/AEN20261201008000320"
         }
       ]
     }
