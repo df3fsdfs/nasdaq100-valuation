@@ -158,7 +158,7 @@
       const selected=rows.filter(r=>r.date>=from&&r.date<=to);
       if(!selected.length){$('sent-range-status').textContent='선택한 기간에 관측값이 없어.';return;}
       start.value=from;end.value=to;
-      plot('sentchart',[['equity','증시','#6ea8ff'],['crypto','크립토','#ffa44e']].map(([key,name,color])=>({x:rows.map(r=>r.date),y:rows.map(r=>r[key]),name,mode:'lines',line:{color,width:2},connectgaps:false,customdata:rows.map(r=>r.kind==='reconstructed'?'과거 복원값':'실제 기록'),hovertemplate:'%{x}<br>%{y:.1f}점 · %{customdata}<extra>'+name+'</extra>'})),'점수',{xaxis:{type:'date',range:[from,to],gridcolor:'#233d56',rangeslider:{visible:true,thickness:.12}},yaxis:{range:[0,100],gridcolor:'#233d56'},margin:{l:42,r:12,t:15,b:95},legend:{orientation:'h',y:-.5}});
+      plot('sentchart',[['equity','증시','#6ea8ff'],['crypto','크립토','#ffa44e']].map(([key,name,color])=>({x:rows.map(r=>r.date),y:rows.map(r=>r[key]),name,mode:'lines',line:{color,width:2},connectgaps:true,customdata:rows.map(r=>r.kind==='reconstructed'?'과거 복원값':'실제 기록'),hovertemplate:'%{x}<br>%{y:.1f}점 · %{customdata}<extra>'+name+'</extra>'})),'점수',{xaxis:{type:'date',range:[from,to],gridcolor:'#233d56',rangeslider:{visible:true,thickness:.12}},yaxis:{range:[0,100],gridcolor:'#233d56'},margin:{l:42,r:12,t:15,b:95},legend:{orientation:'h',y:-.5}});
       const rebuilt=selected.filter(r=>r.kind==='reconstructed').length;
       $('sent-range-status').textContent=selected[0].date+' ~ '+selected.at(-1).date+' · '+selected.length+'개 관측'+(rebuilt?' · 과거 복원 '+rebuilt+'개':'')+' · 전체 제공 '+first+'부터';
     };
