@@ -4,7 +4,8 @@
   "parts_sha256": "4d0a193e6b742d852cd63e01332e4f68a4cdf54a764035874a1d8abb4635d01c",
   "posts": [
     {
-      "container_id": "18112501841264154"
+      "container_id": "18112501841264154",
+      "publish_started": true
     },
     {},
     {}
