@@ -1,94 +1,102 @@
 {
   "schema_version": 1,
-  "date": "2026-12-02",
-  "cutoff_at": "2026-12-02T07:00:00+09:00",
+  "date": "2026-12-03",
+  "cutoff_at": "2026-12-03T07:00:00+09:00",
   "items": [
     {
-      "title": "미국 기술주 반등, 나스닥 1.3% 상승",
+      "title": "엔비디아 약세, 나스닥 하락",
       "sentences": [
-        "미국 정규장에서 나스닥 종합지수는 1.3%, S&P 500은 0.8% 올랐어.",
-        "엔비디아가 기술주 반등을 이끌었고 다우는 0.2% 올라 지수별 온도 차가 컸어."
+        "루비오 미 국무장관은 엔비디아가 대중국 반도체 우회 반출 가능성 조사에 협조하겠다고 전했어.",
+        "엔비디아가 하락한 날 나스닥 종합은 0.45% 내렸고, 다우는 0.63% 올랐어. S&P 500은 0.04% 내렸지만 지수 구성종목 약 3분의 2는 올랐어."
       ],
       "sources": [
         {
-          "label": "AP 미국 증시 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+          "label": "Reuters 엔비디아 조사 협조",
+          "url": "https://www.reuters.com/world/china/nvidia-has-told-us-government-it-will-cooperate-with-investigations-rubio-says-2026-12-02/"
+        },
+        {
+          "label": "AP 정규장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+        },
+        {
+          "label": "WSJ 지수 등락률",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f"
         }
       ]
     },
     {
-      "title": "호르무즈 운항 차질에 유가 급등",
+      "title": "세일즈포스·스노우플레이크 시간외 엇갈림",
       "sentences": [
-        "이란 혁명수비대는 호르무즈 해협을 빠져나가던 유조선 세 척이 기뢰에 부딪혔다고 밝혔어.",
-        "브렌트유와 미국 WTI 선물은 각각 4.81%, 4.87% 올랐어. 운항 차질이 이어지면 항공·운송업의 연료비 부담도 커질 수 있어."
+        "세일즈포스의 2027회계연도 3분기 조정 주당순이익은 4.14달러였어. 4분기 전망은 3.39~3.41달러로 시장 예상치 3.56달러를 밑돌았어.",
+        "스노우플레이크의 같은 회계분기 제품 매출은 전년보다 45% 늘었어. 시간외에서 세일즈포스는 약 10% 내렸고 스노우플레이크는 약 7% 올랐어."
       ],
       "sources": [
         {
-          "label": "Reuters 국제유가 결제",
-          "url": "https://www.aol.com/articles/oil-edges-higher-mideast-disruptions-014104000.html"
+          "label": "세일즈포스 실적 원문",
+          "url": "https://s205.q4cdn.com/626266368/files/content_files/CRM-Q3-FY27-Earnings-Press-Release-w-financials.pdf"
+        },
+        {
+          "label": "스노우플레이크 실적 발표 자료",
+          "url": "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf"
+        },
+        {
+          "label": "MarketWatch 세일즈포스 시간외",
+          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438"
+        },
+        {
+          "label": "MarketWatch 스노우플레이크 시간외",
+          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
         }
       ]
     },
     {
-      "title": "미국 제조업 신규 주문 회복",
+      "title": "미국 민간고용, 예상보다 적게 증가",
       "sentences": [
-        "11월 ISM 제조업 지수는 55.4로 전월 55.5보다 낮았지만 Reuters 조사 예상치 55.0을 웃돌았어. 신규 주문 지수는 55.5에서 56.9로 올랐어.",
-        "10월 구인 건수는 약 770만 건으로 노동통계국은 전월과 큰 차이가 없다고 평가했어. 이날 미 국채 수익률은 올랐어."
+        "11월 미국 민간고용은 7만6천 명 늘어 Reuters 조사 예상치 8만 명을 밑돌았어. 10월 증가분도 8만6천 명에서 6만7천 명으로 하향 수정됐어.",
+        "교육·보건에서 4만 명 늘고 제조업에서 5천 명 줄었어. 채용 흐름이 업종별로 갈렸어."
       ],
       "sources": [
         {
-          "label": "ISM 원문",
-          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+          "label": "ADP 발표 원문",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
         },
         {
-          "label": "Reuters 제조업",
-          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
-        },
-        {
-          "label": "미 노동통계국 JOLTS",
-          "url": "https://www.bls.gov/news.release/jolts.htm"
-        },
-        {
-          "label": "AP 시장 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+          "label": "Reuters 고용 예상치",
+          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
         }
       ]
     },
     {
-      "title": "마벨 매출 52% 성장, 장후 주가 하락",
+      "title": "호르무즈 공급 우려에 유가 이틀째 상승",
       "sentences": [
-        "마벨의 2027회계연도 3분기 매출은 31억5,500만 달러로 전년보다 52% 늘었고, 조정 주당순이익은 1.11달러로 FactSet 예상치 1.10달러를 웃돌았어.",
-        "데이터센터 매출이 전년보다 75% 늘었어. 마벨 주가는 미국 동부시간 오후 4시 47분 보도 시점에 시간외에서 4% 하락했어."
+        "호르무즈 해협의 선박 피해 보도가 이어진 가운데 미국 WTI 선물은 0.7% 오른 배럴당 86.99달러에 마감했어.",
+        "미국 상업용 원유 재고가 330만 배럴 늘었는데도 유가는 전날에 이어 올랐어. 운항 차질이 길어지면 항공·운송업의 연료비 부담이 커질 수 있어."
       ],
       "sources": [
         {
-          "label": "마벨 IR 실적 발표",
-          "url": "https://investor.marvell.com/_assets/_ac63ce90d1ff746d1c2ef175708539b7/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf"
+          "label": "Reuters 해협 운항과 원유 시장",
+          "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
         },
         {
-          "label": "MarketWatch 시간외 주가·FactSet",
-          "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948"
+          "label": "WSJ WTI 결제 가격",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610"
         }
       ]
     },
     {
-      "title": "한국 반도체 수출 사상 최대",
+      "title": "워런 버핏 별세, 버크셔 승계 체제 유지",
       "sentences": [
-        "한국 11월 수출은 전년보다 100.2% 늘어 Reuters 조사 예상치인 96.8% 증가를 웃돌았어. 반도체 수출은 265% 늘어난 629억8천만 달러로 사상 최대였어.",
-        "산업통상부는 고대역폭메모리와 데이터센터용 SSD 수요를 배경으로 짚었어. 코스피는 1.21% 올랐어."
+        "버크셔 해서웨이는 워런 버핏 명예회장이 96세로 별세했다고 발표했어.",
+        "그레그 에이블은 이미 올해 초 CEO를 맡았고, 하워드 버핏은 9월부터 이사회 의장을 맡고 있어."
       ],
       "sources": [
         {
-          "label": "산업통상부 수출입 동향",
-          "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148976919&pWise=mMain&pWiseMain=A3"
+          "label": "버크셔 해서웨이 공식 발표",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
         },
         {
-          "label": "Reuters 수출 예상치",
-          "url": "https://www.aol.com/articles/south-korea-november-exports-double-004726000.html"
-        },
-        {
-          "label": "연합뉴스 코스피 마감",
-          "url": "https://en.yna.co.kr/view/AEN20261201008000320"
+          "label": "Reuters 별세와 승계",
+          "url": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007"
         }
       ]
     }
