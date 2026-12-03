@@ -1,102 +1,103 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
-  "cutoff_at": "2026-12-03T07:00:00+09:00",
+  "date": "2026-12-04",
+  "cutoff_at": "2026-12-04T07:00:00+09:00",
   "items": [
     {
-      "title": "엔비디아 약세, 나스닥 하락",
+      "title": "암호화 보안 경고, 코인주 급락",
       "sentences": [
-        "루비오 미 국무장관은 엔비디아가 대중국 반도체 우회 반출 가능성 조사에 협조하겠다고 전했어.",
-        "엔비디아가 하락한 날 나스닥 종합은 0.45% 내렸고, 다우는 0.63% 올랐어. S&P 500은 0.04% 내렸지만 지수 구성종목 약 3분의 2는 올랐어."
+        "미국 안보기관과 주요 기술기업이 양자내성 암호로의 전환을 앞당기라고 촉구했어.",
+        "비트코인이 약 2년 만의 저점으로 밀린 날 스트래티지는 15% 넘게, 코인베이스는 약 10% 내렸고 팔로알토·크라우드스트라이크·지스케일러는 모두 13% 넘게 올랐어."
       ],
       "sources": [
         {
-          "label": "Reuters 엔비디아 조사 협조",
-          "url": "https://www.reuters.com/world/china/nvidia-has-told-us-government-it-will-cooperate-with-investigations-rubio-says-2026-12-02/"
+          "label": "미국 NSA·CISA·ONCD 공동 발표",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
         },
         {
-          "label": "AP 정규장 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+          "label": "기술기업 공동성명",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
         },
         {
-          "label": "WSJ 지수 등락률",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f"
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
         }
       ]
     },
     {
-      "title": "세일즈포스·스노우플레이크 시간외 엇갈림",
+      "title": "엔비디아 청문회, 반도체 지수는 상승",
       "sentences": [
-        "세일즈포스의 2027회계연도 3분기 조정 주당순이익은 4.14달러였어. 4분기 전망은 3.39~3.41달러로 시장 예상치 3.56달러를 밑돌았어.",
-        "스노우플레이크의 같은 회계분기 제품 매출은 전년보다 45% 늘었어. 시간외에서 세일즈포스는 약 10% 내렸고 스노우플레이크는 약 7% 올랐어."
+        "젠슨 황 엔비디아 CEO가 미 상원에 출석해 대중국 AI 칩 수출 통제와 우회 반출 문제에 관해 질문을 받았어.",
+        "엔비디아는 정규장에서 0.8% 내렸고 AMD와 마이크론은 5% 넘게 오르면서 필라델피아 반도체 지수는 3.9% 올랐어."
       ],
       "sources": [
         {
-          "label": "세일즈포스 실적 원문",
-          "url": "https://s205.q4cdn.com/626266368/files/content_files/CRM-Q3-FY27-Earnings-Press-Release-w-financials.pdf"
+          "label": "미 상원 은행위원회 청문회",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
         },
         {
-          "label": "스노우플레이크 실적 발표 자료",
-          "url": "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf"
-        },
-        {
-          "label": "MarketWatch 세일즈포스 시간외",
-          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438"
-        },
-        {
-          "label": "MarketWatch 스노우플레이크 시간외",
-          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
         }
       ]
     },
     {
-      "title": "미국 민간고용, 예상보다 적게 증가",
+      "title": "실업수당 청구 감소, 서비스업 확장",
       "sentences": [
-        "11월 미국 민간고용은 7만6천 명 늘어 Reuters 조사 예상치 8만 명을 밑돌았어. 10월 증가분도 8만6천 명에서 6만7천 명으로 하향 수정됐어.",
-        "교육·보건에서 4만 명 늘고 제조업에서 5천 명 줄었어. 채용 흐름이 업종별로 갈렸어."
+        "미국 신규 실업수당 청구는 계절조정 기준 18만1천 건으로, 직전 주 수정치보다 1만 건 줄었어.",
+        "11월 ISM 서비스업 PMI는 54.5에서 55.8로 올라 WSJ 조사 예상치 54.7을 웃돌았어.",
+        "이 흐름이 이어지면 연준이 금리 인상을 검토할 근거가 늘어."
       ],
       "sources": [
         {
-          "label": "ADP 발표 원문",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+          "label": "미 노동부 주간 발표",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
         },
         {
-          "label": "Reuters 고용 예상치",
-          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+          "label": "ISM 서비스업 보고서",
+          "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/nmi/wong202611svcs.pdf"
+        },
+        {
+          "label": "WSJ 서비스업 예상치",
+          "url": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02"
         }
       ]
     },
     {
-      "title": "호르무즈 공급 우려에 유가 이틀째 상승",
+      "title": "바이오젠, 피부 루푸스 3상 성공",
       "sentences": [
-        "호르무즈 해협의 선박 피해 보도가 이어진 가운데 미국 WTI 선물은 0.7% 오른 배럴당 86.99달러에 마감했어.",
-        "미국 상업용 원유 재고가 330만 배럴 늘었는데도 유가는 전날에 이어 올랐어. 운항 차질이 길어지면 항공·운송업의 연료비 부담이 커질 수 있어."
+        "바이오젠의 리티필리맙은 피부 루푸스 3상에서 주요 평가 기준을 충족했지만 전신 루푸스 3상 두 건에서는 1차 평가 기준을 충족하지 못했어.",
+        "바이오젠은 피부 루푸스 적응증의 허가 신청을 규제당국과 논의할 계획이고 주가는 정규장에서 약 19% 올랐어."
       ],
       "sources": [
         {
-          "label": "Reuters 해협 운항과 원유 시장",
-          "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+          "label": "바이오젠 임상 발표 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html"
         },
         {
-          "label": "WSJ WTI 결제 가격",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610"
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
         }
       ]
     },
     {
-      "title": "워런 버핏 별세, 버크셔 승계 체제 유지",
+      "title": "울타뷰티, 연간 이익 전망 상향",
       "sentences": [
-        "버크셔 해서웨이는 워런 버핏 명예회장이 96세로 별세했다고 발표했어.",
-        "그레그 에이블은 이미 올해 초 CEO를 맡았고, 하워드 버핏은 9월부터 이사회 의장을 맡고 있어."
+        "울타뷰티의 2026회계연도 3분기 희석 주당순이익은 5.90달러로 전년의 5.14달러와 팩트셋 예상치 5.70달러를 웃돌았어.",
+        "연간 주당순이익 전망을 28.70~29.00달러에서 29.05~29.25달러로 높였고 주가는 실적 발표 뒤 시간외에서 올랐어."
       ],
       "sources": [
         {
-          "label": "버크셔 해서웨이 공식 발표",
-          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+          "label": "WSJ 울타뷰티 실적",
+          "url": "https://www.wsj.com/business/earnings/ulta-beauty-lifts-full-year-outlook-on-strong-demand-1e83ed79"
         },
         {
-          "label": "Reuters 별세와 승계",
-          "url": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007"
+          "label": "SEC 울타뷰티 직전 전망",
+          "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926102438/ulta-20260827xex99d1.htm"
+        },
+        {
+          "label": "IBD 시간외 반응",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/"
         }
       ]
     }
