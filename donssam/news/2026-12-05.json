@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "cutoff_at": "2026-12-05T07:00:00+09:00",
+  "items": [
+    {
+      "title": "AI주 동반 약세, 나스닥 2.37% 하락",
+      "sentences": [
+        "WSJ는 오픈AI의 4분기 매출이 내부 목표에 못 미치고 있다고 보도했고, 세마포는 엔비디아의 분기보고서 제출이 늦어질 가능성을 전했어.",
+        "미국 정규장에서 엔비디아는 7.8%, 오라클은 9.5% 내렸고 나스닥 종합은 2.37% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "WSJ 오픈AI 매출 보도",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+        },
+        {
+          "label": "Reuters 엔비디아 공시 지연 가능성",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+        },
+        {
+          "label": "Reuters 미국 정규장 마감",
+          "url": "https://www.streetinsider.com/Market%2BCheck/Nasdaq%2Bfutures%2Bslide%2Bas%2BOpenAI%2Breport%2Brekindles%2BAI%2Bconcerns/27436790.html"
+        }
+      ]
+    },
+    {
+      "title": "미국 일자리, 증가 예상과 달리 감소",
+      "sentences": [
+        "11월 미국 비농업 고용은 6천 명 줄어 Reuters 조사 예상치인 9만 명 증가를 밑돌았어.",
+        "10월 증가분도 16만5천 명에서 14만4천 명으로 하향 수정됐고, 실업률은 4.1%에서 4.0%로 내렸어.",
+        "고용 약세가 이어지면 연준의 추가 금리 인상 논의에 부담이 될 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "미 노동통계국 고용보고서",
+          "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf"
+        },
+        {
+          "label": "Reuters 고용 예상치와 수정치",
+          "url": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429"
+        }
+      ]
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 확정",
+      "sentences": [
+        "나스닥은 앤트로픽이 12월 21일 미국 장 시작 전에 나스닥100에 편입된다고 발표했어.",
+        "지수 추종 자금의 편입 수요가 생길 수 있고, 앤트로픽 주가는 정규장에서 4.1% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "나스닥 공식 편입 발표",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "label": "Reuters 편입 보도",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-secures-nasdaq-100-spot-after-volatile-postipo-ride-5065933"
+        },
+        {
+          "label": "Reuters 미국 정규장 마감",
+          "url": "https://www.streetinsider.com/Market%2BCheck/Nasdaq%2Bfutures%2Bslide%2Bas%2BOpenAI%2Breport%2Brekindles%2BAI%2Bconcerns/27436790.html"
+        }
+      ]
+    },
+    {
+      "title": "미국 소비심리 개선, 기대물가 둔화",
+      "sentences": [
+        "미시간대의 12월 소비심리지수 예비치는 55.7로 11월 확정치 51.5와 Reuters 조사 예상치 53.0을 웃돌았어.",
+        "1년 기대인플레이션은 3.7%에서 3.5%로 낮아졌어."
+      ],
+      "sources": [
+        {
+          "label": "미시간대 소비자조사 발표",
+          "url": "https://www.sca.isr.umich.edu/?j=165916&jb=309&l=18_HTML&mid=100023879&sfmc_sub=26208797"
+        },
+        {
+          "label": "Reuters 소비심리 예상치",
+          "url": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678"
+        }
+      ]
+    },
+    {
+      "title": "미국 원유 선물, 배럴당 83.15달러",
+      "sentences": [
+        "WTI와 브렌트유 선물은 각각 1.4% 내려 배럴당 83.15달러와 91.63달러에 마감했어.",
+        "중동 공급 차질 우려가 이어지는 가운데 미국의 원유·연료 재고 증가도 시장에 반영됐어."
+      ],
+      "sources": [
+        {
+          "label": "WSJ 원유 선물 결제 가격",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97"
+        },
+        {
+          "label": "Reuters 원유 시장",
+          "url": "https://www.marketscreener.com/news/oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions-ce7851d2d98bfe2d"
+        }
+      ]
+    }
+  ]
+}
