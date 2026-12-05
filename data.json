@@ -1,13 +1,13 @@
 {
   "status": "PARTIAL",
-  "generated_at_kst": "2026-12-04T20:38:08.049865+09:00",
-  "generated_date_kst": "2026-12-04",
+  "generated_at_kst": "2026-12-05T13:37:24.090718+09:00",
+  "generated_date_kst": "2026-12-05",
   "current_year": 2026,
   "top_n": 40,
   "stock_count": 40,
   "eps_success_count": 33,
   "fper_success_count": 40,
-  "fper_updated_date_kst": "2026-12-04",
+  "fper_updated_date_kst": "2026-12-05",
   "historical_available_count": 0,
   "historical_pe_updated_date_kst": null,
   "stocks": [
@@ -17,10 +17,10 @@
       "sector": "Technology",
       "industry": "하드웨어·IT",
       "industry_raw": "Consumer Electronics",
-      "market_cap": 5040487530496.0,
+      "market_cap": 5026245771264.0,
       "market_cap_rank": 1,
-      "price": 346.85,
-      "forward_pe": 32.806095,
+      "price": 345.87,
+      "forward_pe": 32.713406,
       "current_year": 2026,
       "previous_actual_year": 2025,
       "previous_actual_eps": 7.46,
@@ -60,17 +60,17 @@
       "current_growth": null,
       "cagr_4y": null,
       "growth_trend": "decelerating",
-      "current_fper": 32.806095,
+      "current_fper": 32.713406,
       "future_fper": {
         "current": null,
-        "y1": 35.17748478701826,
-        "y2": 34.07170923379175,
-        "y3": 29.196127946127945,
-        "y4": 30.55947136563877
+        "y1": 35.07809330628803,
+        "y2": 33.975442043222,
+        "y3": 29.113636363636363,
+        "y4": 30.473127753303967
       },
       "fper_source": "Yahoo Finance Forward P/E fallback",
       "fper_basis": "forward_pe",
-      "fper_updated_date_kst": "2026-12-04",
+      "fper_updated_date_kst": "2026-12-05",
       "historical_fper": {
         "count": 0,
         "median": null,
@@ -94,68 +94,12 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "industry": "반도체",
-      "market_cap": 3635813810176.0,
-      "price": 150.57,
-      "forward_pe": 9.067598,
-      "trailing_eps": 7.91,
-      "current_eps": 9.30713,
-      "y1_eps": 15.68263,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 9.30713,
-        "2027": 15.68263
-      },
-      "eps_growth": {
-        "2027": 68.50124581906559
-      },
-      "current_growth": 68.50124581906559,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 24.18253532506798,
-        "2027": 14.351546902528467
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 2,
-      "current_year": 2026,
-      "current_fper": 24.18253532506798,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Technology",
-      "industry_raw": "Semiconductors"
-    },
-    {
       "ticker": "GOOGL",
       "company": "Alphabet Inc.",
       "industry": "인터넷·플랫폼",
-      "market_cap": 3586282487808.0,
-      "price": 291.71,
-      "forward_pe": 19.069277,
+      "market_cap": 3508584841216.0,
+      "price": 285.39,
+      "forward_pe": 18.52317,
       "trailing_eps": 19.93,
       "current_eps": 20.62484,
       "y1_eps": 14.9221,
@@ -181,7 +125,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 3,
+      "market_cap_rank": 2,
       "current_year": 2026,
       "current_fper": 16.67503844878312,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -209,9 +153,9 @@
       "ticker": "GOOG",
       "company": "Alphabet Inc.",
       "industry": "인터넷·플랫폼",
-      "market_cap": 3537475207168.0,
-      "price": 287.74,
-      "forward_pe": 18.809755,
+      "market_cap": 3463834501120.0,
+      "price": 281.75,
+      "forward_pe": 18.286917,
       "trailing_eps": 19.93,
       "current_eps": 20.6207,
       "y1_eps": 14.89921,
@@ -237,7 +181,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 4,
+      "market_cap_rank": 3,
       "current_year": 2026,
       "current_fper": 16.540660598330803,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -262,12 +206,68 @@
       "industry_raw": "Internet Content & Information"
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "industry": "반도체",
+      "market_cap": 3351845011456.0,
+      "price": 138.81,
+      "forward_pe": 8.359389,
+      "trailing_eps": 7.91,
+      "current_eps": 9.30713,
+      "y1_eps": 15.68263,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 9.30713,
+        "2027": 15.68263
+      },
+      "eps_growth": {
+        "2027": 68.50124581906559
+      },
+      "current_growth": 68.50124581906559,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 24.18253532506798,
+        "2027": 14.351546902528467
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 4,
+      "current_year": 2026,
+      "current_fper": 24.18253532506798,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Technology",
+      "industry_raw": "Semiconductors"
+    },
+    {
       "ticker": "MSFT",
       "company": "Microsoft Corporation",
       "industry": "소프트웨어",
-      "market_cap": 3468849577984.0,
-      "price": 467.11,
-      "forward_pe": 19.27991,
+      "market_cap": 3341787594752.0,
+      "price": 450.0,
+      "forward_pe": 18.592152,
       "trailing_eps": 17.97,
       "current_eps": 19.75972,
       "y1_eps": 23.67588,
@@ -321,9 +321,9 @@
       "ticker": "AMZN",
       "company": "Amazon.com, Inc.",
       "industry": "전자상거래",
-      "market_cap": 2798223884288.0,
-      "price": 258.78,
-      "forward_pe": 23.684616,
+      "market_cap": 2752159940608.0,
+      "price": 254.52,
+      "forward_pe": 23.294724,
       "trailing_eps": 12.42,
       "current_eps": 12.87793,
       "y1_eps": 10.49185,
@@ -377,9 +377,9 @@
       "ticker": "TSLA",
       "company": "Tesla, Inc.",
       "industry": "자동차·모빌리티",
-      "market_cap": 1678973468672.0,
-      "price": 424.76,
-      "forward_pe": 196.7192,
+      "market_cap": 1623200104448.0,
+      "price": 410.65,
+      "forward_pe": 189.78362,
       "trailing_eps": 1.1,
       "current_eps": 1.76501,
       "y1_eps": 2.17289,
@@ -430,68 +430,12 @@
       "industry_raw": "Auto Manufacturers"
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "industry": "반도체",
-      "market_cap": 1642510548992.0,
-      "price": 344.08,
-      "forward_pe": 17.822327,
-      "trailing_eps": 7.85,
-      "current_eps": 11.65832,
-      "y1_eps": 19.38135,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 11.65832,
-        "2027": 19.38135
-      },
-      "eps_growth": {
-        "2027": 66.24479341791958
-      },
-      "current_growth": 66.24479341791958,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 30.262507805584338,
-        "2027": 18.20358230979782
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 8,
-      "current_year": 2026,
-      "current_fper": 30.262507805584338,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Technology",
-      "industry_raw": "Semiconductors"
-    },
-    {
       "ticker": "META",
       "company": "Meta Platforms, Inc.",
       "industry": "인터넷·플랫폼",
-      "market_cap": 1604066869248.0,
-      "price": 627.51,
-      "forward_pe": 17.647516,
+      "market_cap": 1599440158720.0,
+      "price": 625.7,
+      "forward_pe": 17.538815,
       "trailing_eps": 26.52,
       "current_eps": 31.21292,
       "y1_eps": 34.03168,
@@ -517,7 +461,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 9,
+      "market_cap_rank": 8,
       "current_year": 2026,
       "current_fper": 24.081694375277927,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -542,12 +486,68 @@
       "industry_raw": "Internet Content & Information"
     },
     {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "industry": "반도체",
+      "market_cap": 1514099965952.0,
+      "price": 317.18,
+      "forward_pe": 16.406551,
+      "trailing_eps": 7.85,
+      "current_eps": 11.65832,
+      "y1_eps": 19.38135,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 11.65832,
+        "2027": 19.38135
+      },
+      "eps_growth": {
+        "2027": 66.24479341791958
+      },
+      "current_growth": 66.24479341791958,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 30.262507805584338,
+        "2027": 18.20358230979782
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 9,
+      "current_year": 2026,
+      "current_fper": 30.262507805584338,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Technology",
+      "industry_raw": "Semiconductors"
+    },
+    {
       "ticker": "WMT",
       "company": "Walmart Inc.",
       "industry": "유통·소비재",
-      "market_cap": 998044008448.0,
-      "price": 126.04,
-      "forward_pe": 39.04222,
+      "market_cap": 1003745312768.0,
+      "price": 126.76,
+      "forward_pe": 39.28496,
       "trailing_eps": 2.76,
       "current_eps": 2.88627,
       "y1_eps": 3.22947,
@@ -601,9 +601,9 @@
       "ticker": "MU",
       "company": "Micron Technology, Inc.",
       "industry": "반도체",
-      "market_cap": 863798427648.0,
-      "price": 761.1,
-      "forward_pe": 3.7329512,
+      "market_cap": 825188024320.0,
+      "price": 727.08,
+      "forward_pe": 3.5660942,
       "trailing_eps": 44.19,
       "current_eps": 73.60099,
       "y1_eps": 159.49178,
@@ -657,9 +657,9 @@
       "ticker": "AMD",
       "company": "Advanced Micro Devices, Inc.",
       "industry": "반도체",
-      "market_cap": 811693834240.0,
-      "price": 490.43,
-      "forward_pe": 27.804913,
+      "market_cap": 746666328064.0,
+      "price": 451.14,
+      "forward_pe": 25.622822,
       "trailing_eps": 3.9,
       "current_eps": 7.57578,
       "y1_eps": 15.57829,
@@ -713,9 +713,9 @@
       "ticker": "ASML",
       "company": "ASML Holding N.V.",
       "industry": "반도체 장비",
-      "market_cap": 527336243200.0,
-      "price": 1368.22,
-      "forward_pe": 21.373672,
+      "market_cap": 510042537984.0,
+      "price": 1323.35,
+      "forward_pe": 20.873262,
       "trailing_eps": 29.11,
       "current_eps": 38.32503,
       "y1_eps": 51.72248,
@@ -769,9 +769,9 @@
       "ticker": "COST",
       "company": "Costco Wholesale Corporation",
       "industry": "유통·소비재",
-      "market_cap": 485341855744.0,
-      "price": 1095.26,
-      "forward_pe": 43.70551,
+      "market_cap": 489675653120.0,
+      "price": 1105.04,
+      "forward_pe": 44.09577,
       "trailing_eps": 19.9,
       "current_eps": 22.78404,
       "y1_eps": 24.92668,
@@ -822,68 +822,12 @@
       "industry_raw": "Discount Stores"
     },
     {
-      "ticker": "PLTR",
-      "company": "Palantir Technologies Inc.",
-      "industry": "소프트웨어",
-      "market_cap": 437974401024.0,
-      "price": 181.77,
-      "forward_pe": 71.42521,
-      "trailing_eps": 1.17,
-      "current_eps": 1.61155,
-      "y1_eps": 2.32666,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 1.61155,
-        "2027": 2.32666
-      },
-      "eps_growth": {
-        "2027": 44.37404982780553
-      },
-      "current_growth": 44.37404982780553,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 117.6941453879805,
-        "2027": 81.52029088908564
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 15,
-      "current_year": 2026,
-      "current_fper": 117.6941453879805,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Technology",
-      "industry_raw": "Software - Infrastructure"
-    },
-    {
       "ticker": "CSCO",
       "company": "Cisco Systems, Inc.",
       "industry": "하드웨어·IT",
-      "market_cap": 429963378688.0,
-      "price": 109.06,
-      "forward_pe": 18.00606,
+      "market_cap": 431540371456.0,
+      "price": 109.46,
+      "forward_pe": 18.094507,
       "trailing_eps": 3.33,
       "current_eps": 5.1466,
       "y1_eps": 5.62188,
@@ -909,7 +853,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 16,
+      "market_cap_rank": 15,
       "current_year": 2026,
       "current_fper": 20.732133835930515,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -934,12 +878,68 @@
       "industry_raw": "Communication Equipment"
     },
     {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "industry": "소프트웨어",
+      "market_cap": 428697812992.0,
+      "price": 177.92,
+      "forward_pe": 69.333435,
+      "trailing_eps": 1.17,
+      "current_eps": 1.61155,
+      "y1_eps": 2.32666,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 1.61155,
+        "2027": 2.32666
+      },
+      "eps_growth": {
+        "2027": 44.37404982780553
+      },
+      "current_growth": 44.37404982780553,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 117.6941453879805,
+        "2027": 81.52029088908564
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 16,
+      "current_year": 2026,
+      "current_fper": 117.6941453879805,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Technology",
+      "industry_raw": "Software - Infrastructure"
+    },
+    {
       "ticker": "PANW",
       "company": "Palo Alto Networks, Inc.",
       "industry": "소프트웨어",
-      "market_cap": 379228127232.0,
-      "price": 461.91,
-      "forward_pe": 93.844475,
+      "market_cap": 383086788608.0,
+      "price": 466.61,
+      "forward_pe": 94.79935,
       "trailing_eps": 0.39,
       "current_eps": 4.1889,
       "y1_eps": 2.21057,
@@ -993,9 +993,9 @@
       "ticker": "INTC",
       "company": "Intel Corporation",
       "industry": "반도체",
-      "market_cap": 335163883520.0,
-      "price": 63.06,
-      "forward_pe": 35.262737,
+      "market_cap": 310980640768.0,
+      "price": 58.51,
+      "forward_pe": 32.718407,
       "trailing_eps": -2.09,
       "current_eps": 1.52026,
       "y1_eps": 2.06208,
@@ -1051,10 +1051,10 @@
       "sector": "Healthcare",
       "industry": "제약",
       "industry_raw": "Drug Manufacturers - General",
-      "market_cap": 288890748928.0,
+      "market_cap": 293326389248.0,
       "market_cap_rank": 19,
-      "price": 186.27,
-      "forward_pe": 16.45979,
+      "price": 189.13,
+      "forward_pe": 16.801594,
       "current_year": 2026,
       "previous_actual_year": null,
       "previous_actual_eps": null,
@@ -1118,9 +1118,9 @@
       "ticker": "CRWD",
       "company": "CrowdStrike Holdings, Inc.",
       "industry": "소프트웨어",
-      "market_cap": 279930634240.0,
-      "price": 271.62,
-      "forward_pe": 163.88516,
+      "market_cap": 275488768000.0,
+      "price": 267.31,
+      "forward_pe": 161.17479,
       "trailing_eps": 0.03,
       "current_eps": 1.25609,
       "y1_eps": 1.60591,
@@ -1171,31 +1171,31 @@
       "industry_raw": "Software - Infrastructure"
     },
     {
-      "ticker": "AMAT",
-      "company": "Applied Materials, Inc.",
-      "industry": "반도체 장비",
-      "market_cap": 273061003264.0,
-      "price": 344.08,
-      "forward_pe": 13.893992,
-      "trailing_eps": 11.57,
-      "current_eps": 12.79441,
-      "y1_eps": 18.45479,
+      "ticker": "AMGN",
+      "company": "Amgen Inc.",
+      "industry": "제약",
+      "market_cap": 262531399680.0,
+      "price": 485.35,
+      "forward_pe": 19.28035,
+      "trailing_eps": 16.12,
+      "current_eps": 23.05565,
+      "y1_eps": 24.44897,
       "y2_eps": null,
       "y3_eps": null,
       "y4_eps": null,
       "eps_years": {
-        "2026": 12.79441,
-        "2027": 18.45479
+        "2026": 23.05565,
+        "2027": 24.44897
       },
       "eps_growth": {
-        "2027": 44.241039641530946
+        "2027": 6.043290907001109
       },
-      "current_growth": 44.241039641530946,
+      "current_growth": 6.043290907001109,
       "cagr_4y": null,
       "growth_trend": null,
       "future_fper": {
-        "2026": 37.90717977616787,
-        "2027": 26.280439929145768
+        "2026": 17.983010672004475,
+        "2027": 16.958178606297118
       },
       "sources": [
         "Yahoo Finance",
@@ -1204,7 +1204,7 @@
       "error": null,
       "market_cap_rank": 21,
       "current_year": 2026,
-      "current_fper": 37.90717977616787,
+      "current_fper": 17.983010672004475,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
       "fper_updated_date_kst": "2026-09-26",
       "historical_fper": {
@@ -1223,16 +1223,16 @@
       },
       "historical_pe_source": null,
       "historical_pe_updated_date_kst": null,
-      "sector": "Technology",
-      "industry_raw": "Semiconductor Equipment & Materials"
+      "sector": "Healthcare",
+      "industry_raw": "Drug Manufacturers - General"
     },
     {
       "ticker": "TXN",
       "company": "Texas Instruments Incorporated",
       "industry": "반도체",
-      "market_cap": 269224148992.0,
-      "price": 294.63,
-      "forward_pe": 25.051634,
+      "market_cap": 257856847872.0,
+      "price": 282.19,
+      "forward_pe": 23.993893,
       "trailing_eps": 6.58,
       "current_eps": 8.5058,
       "y1_eps": 10.1005,
@@ -1283,12 +1283,68 @@
       "industry_raw": "Semiconductors"
     },
     {
+      "ticker": "AMAT",
+      "company": "Applied Materials, Inc.",
+      "industry": "반도체 장비",
+      "market_cap": 255220940800.0,
+      "price": 321.6,
+      "forward_pe": 12.986248,
+      "trailing_eps": 11.57,
+      "current_eps": 12.79441,
+      "y1_eps": 18.45479,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 12.79441,
+        "2027": 18.45479
+      },
+      "eps_growth": {
+        "2027": 44.241039641530946
+      },
+      "current_growth": 44.241039641530946,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 37.90717977616787,
+        "2027": 26.280439929145768
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 23,
+      "current_year": 2026,
+      "current_fper": 37.90717977616787,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Technology",
+      "industry_raw": "Semiconductor Equipment & Materials"
+    },
+    {
       "ticker": "LRCX",
       "company": "Lam Research Corporation",
       "industry": "반도체 장비",
-      "market_cap": 263500120064.0,
-      "price": 210.94,
-      "forward_pe": 17.188162,
+      "market_cap": 245462089728.0,
+      "price": 196.5,
+      "forward_pe": 16.011538,
       "trailing_eps": 5.75,
       "current_eps": 9.50548,
       "y1_eps": 11.73954,
@@ -1314,7 +1370,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 23,
+      "market_cap_rank": 24,
       "current_year": 2026,
       "current_fper": 33.16087141312169,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -1339,124 +1395,12 @@
       "industry_raw": "Semiconductor Equipment & Materials"
     },
     {
-      "ticker": "AMGN",
-      "company": "Amgen Inc.",
-      "industry": "제약",
-      "market_cap": 258296053760.0,
-      "price": 477.52,
-      "forward_pe": 18.969305,
-      "trailing_eps": 16.12,
-      "current_eps": 23.05565,
-      "y1_eps": 24.44897,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 23.05565,
-        "2027": 24.44897
-      },
-      "eps_growth": {
-        "2027": 6.043290907001109
-      },
-      "current_growth": 6.043290907001109,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 17.983010672004475,
-        "2027": 16.958178606297118
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 24,
-      "current_year": 2026,
-      "current_fper": 17.983010672004475,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Healthcare",
-      "industry_raw": "Drug Manufacturers - General"
-    },
-    {
-      "ticker": "NFLX",
-      "company": "Netflix, Inc.",
-      "industry": "미디어·엔터테인먼트",
-      "market_cap": 245476163584.0,
-      "price": 59.78,
-      "forward_pe": 15.861686,
-      "trailing_eps": 3.18,
-      "current_eps": 3.58362,
-      "y1_eps": 3.80891,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 3.58362,
-        "2027": 3.80891
-      },
-      "eps_growth": {
-        "2027": 6.286659857909038
-      },
-      "current_growth": 6.286659857909038,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 19.852830378220904,
-        "2027": 18.678572084927183
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 25,
-      "current_year": 2026,
-      "current_fper": 19.852830378220904,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Communication Services",
-      "industry_raw": "Entertainment"
-    },
-    {
       "ticker": "LIN",
       "company": "Linde plc",
       "industry": "Specialty Chemicals",
-      "market_cap": 242460508160.0,
-      "price": 528.14,
-      "forward_pe": 26.9888,
+      "market_cap": 242818580480.0,
+      "price": 528.92,
+      "forward_pe": 27.028658,
       "trailing_eps": 15.5,
       "current_eps": 17.87772,
       "y1_eps": 18.15318,
@@ -1482,7 +1426,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 26,
+      "market_cap_rank": 25,
       "current_year": 2026,
       "current_fper": 26.283552936280465,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -1507,12 +1451,68 @@
       "industry_raw": "Specialty Chemicals"
     },
     {
+      "ticker": "NFLX",
+      "company": "Netflix, Inc.",
+      "industry": "미디어·엔터테인먼트",
+      "market_cap": 238084784128.0,
+      "price": 57.98,
+      "forward_pe": 15.384085,
+      "trailing_eps": 3.18,
+      "current_eps": 3.58362,
+      "y1_eps": 3.80891,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 3.58362,
+        "2027": 3.80891
+      },
+      "eps_growth": {
+        "2027": 6.286659857909038
+      },
+      "current_growth": 6.286659857909038,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 19.852830378220904,
+        "2027": 18.678572084927183
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 26,
+      "current_year": 2026,
+      "current_fper": 19.852830378220904,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Communication Services",
+      "industry_raw": "Entertainment"
+    },
+    {
       "ticker": "GILD",
       "company": "Gilead Sciences, Inc.",
       "industry": "제약",
-      "market_cap": 213090172928.0,
-      "price": 171.8,
-      "forward_pe": 16.927608,
+      "market_cap": 216960024576.0,
+      "price": 174.92,
+      "forward_pe": 17.279957,
       "trailing_eps": -2.65,
       "current_eps": -0.42627,
       "y1_eps": 9.88911,
@@ -1567,9 +1567,9 @@
       "ticker": "KLAC",
       "company": "KLA Corporation",
       "industry": "반도체 장비",
-      "market_cap": 201034072064.0,
-      "price": 154.29,
-      "forward_pe": 21.763845,
+      "market_cap": 189776478208.0,
+      "price": 145.65,
+      "forward_pe": 20.545103,
       "trailing_eps": 3.67,
       "current_eps": 5.4548,
       "y1_eps": 6.70539,
@@ -1620,68 +1620,12 @@
       "industry_raw": "Semiconductor Equipment & Materials"
     },
     {
-      "ticker": "ARM",
-      "company": "Arm Holdings plc",
-      "industry": "반도체",
-      "market_cap": 192204111872.0,
-      "price": 179.63,
-      "forward_pe": 58.04065,
-      "trailing_eps": 0.98,
-      "current_eps": 2.22817,
-      "y1_eps": 3.06276,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 2.22817,
-        "2027": 3.06276
-      },
-      "eps_growth": {
-        "2027": 37.45629821781999
-      },
-      "current_growth": 37.45629821781999,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 139.27124052473553,
-        "2027": 101.32037769854641
-      },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 29,
-      "current_year": 2026,
-      "current_fper": 139.27124052473553,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Technology",
-      "industry_raw": "Semiconductors"
-    },
-    {
       "ticker": "PEP",
       "company": "PepsiCo, Inc.",
       "industry": "유통·소비재",
-      "market_cap": 190116003840.0,
-      "price": 139.51,
-      "forward_pe": 16.233683,
+      "market_cap": 188289941504.0,
+      "price": 138.17,
+      "forward_pe": 16.08238,
       "trailing_eps": 7.62,
       "current_eps": 8.55717,
       "y1_eps": 8.96089,
@@ -1707,7 +1651,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 30,
+      "market_cap_rank": 29,
       "current_year": 2026,
       "current_fper": 15.03183879717243,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -1735,9 +1679,9 @@
       "ticker": "SHOP",
       "company": "Shopify Inc.",
       "industry": "소프트웨어",
-      "market_cap": 181296676864.0,
-      "price": 140.92,
-      "forward_pe": 57.26663,
+      "market_cap": 182261563392.0,
+      "price": 141.67,
+      "forward_pe": 57.55387,
       "trailing_eps": 1.48,
       "current_eps": 1.91067,
       "y1_eps": 2.45038,
@@ -1763,7 +1707,7 @@
         "Business Quant"
       ],
       "error": null,
-      "market_cap_rank": 31,
+      "market_cap_rank": 30,
       "current_year": 2026,
       "current_fper": 74.45032370843735,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
@@ -1788,12 +1732,68 @@
       "industry_raw": "Software - Application"
     },
     {
+      "ticker": "TMUS",
+      "company": "T-Mobile US, Inc.",
+      "industry": "통신",
+      "market_cap": 178137874432.0,
+      "price": 168.17,
+      "forward_pe": 11.796693,
+      "trailing_eps": 9.56,
+      "current_eps": 10.94657,
+      "y1_eps": 13.89709,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 10.94657,
+        "2027": 13.89709
+      },
+      "eps_growth": {
+        "2027": 26.953831200092825
+      },
+      "current_growth": 26.953831200092825,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 15.112496425821057,
+        "2027": 11.9039309668427
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 31,
+      "current_year": 2026,
+      "current_fper": 15.112496425821057,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Communication Services",
+      "industry_raw": "Telecom Services"
+    },
+    {
       "ticker": "QCOM",
       "company": "QUALCOMM Incorporated",
       "industry": "반도체",
-      "market_cap": 180862091264.0,
-      "price": 169.03,
-      "forward_pe": 13.875731,
+      "market_cap": 173307904000.0,
+      "price": 161.97,
+      "forward_pe": 13.338516,
       "trailing_eps": 8.74,
       "current_eps": 10.48336,
       "y1_eps": 10.17716,
@@ -1844,31 +1844,31 @@
       "industry_raw": "Semiconductors"
     },
     {
-      "ticker": "TMUS",
-      "company": "T-Mobile US, Inc.",
-      "industry": "통신",
-      "market_cap": 178720473088.0,
-      "price": 168.72,
-      "forward_pe": 11.835275,
-      "trailing_eps": 9.56,
-      "current_eps": 10.94657,
-      "y1_eps": 13.89709,
+      "ticker": "ARM",
+      "company": "Arm Holdings plc",
+      "industry": "반도체",
+      "market_cap": 172687294464.0,
+      "price": 161.39,
+      "forward_pe": 52.147083,
+      "trailing_eps": 0.98,
+      "current_eps": 2.22817,
+      "y1_eps": 3.06276,
       "y2_eps": null,
       "y3_eps": null,
       "y4_eps": null,
       "eps_years": {
-        "2026": 10.94657,
-        "2027": 13.89709
+        "2026": 2.22817,
+        "2027": 3.06276
       },
       "eps_growth": {
-        "2027": 26.953831200092825
+        "2027": 37.45629821781999
       },
-      "current_growth": 26.953831200092825,
+      "current_growth": 37.45629821781999,
       "cagr_4y": null,
       "growth_trend": null,
       "future_fper": {
-        "2026": 15.112496425821057,
-        "2027": 11.9039309668427
+        "2026": 139.27124052473553,
+        "2027": 101.32037769854641
       },
       "sources": [
         "Yahoo Finance",
@@ -1877,7 +1877,7 @@
       "error": null,
       "market_cap_rank": 33,
       "current_year": 2026,
-      "current_fper": 15.112496425821057,
+      "current_fper": 139.27124052473553,
       "fper_source": "Yahoo Finance current price + Business Quant EPS",
       "fper_updated_date_kst": "2026-09-26",
       "historical_fper": {
@@ -1896,8 +1896,8 @@
       },
       "historical_pe_source": null,
       "historical_pe_updated_date_kst": null,
-      "sector": "Communication Services",
-      "industry_raw": "Telecom Services"
+      "sector": "Technology",
+      "industry_raw": "Semiconductors"
     },
     {
       "ticker": "ADI",
@@ -1905,10 +1905,10 @@
       "sector": "Technology",
       "industry": "반도체",
       "industry_raw": "Semiconductors",
-      "market_cap": 176606478336.0,
+      "market_cap": 168980185088.0,
       "market_cap_rank": 34,
-      "price": 365.89,
-      "forward_pe": 18.476858,
+      "price": 350.09,
+      "forward_pe": 17.678982,
       "current_year": 2026,
       "previous_actual_year": null,
       "previous_actual_eps": null,
@@ -1969,15 +1969,127 @@
       ]
     },
     {
+      "ticker": "ISRG",
+      "company": "Intuitive Surgical, Inc.",
+      "industry": "Medical Instruments & Supplies",
+      "market_cap": 146155388928.0,
+      "price": 421.63,
+      "forward_pe": 33.81282,
+      "trailing_eps": 8.72,
+      "current_eps": 10.77945,
+      "y1_eps": 12.09157,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 10.77945,
+        "2027": 12.09157
+      },
+      "eps_growth": {
+        "2027": 12.172420670813455
+      },
+      "current_growth": 12.172420670813455,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 37.58818863671152,
+        "2027": 33.50929614599262
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 35,
+      "current_year": 2026,
+      "current_fper": 37.58818863671152,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Healthcare",
+      "industry_raw": "Medical Instruments & Supplies"
+    },
+    {
+      "ticker": "VRTX",
+      "company": "Vertex Pharmaceuticals Incorporated",
+      "industry": "바이오",
+      "market_cap": 138771316736.0,
+      "price": 547.34,
+      "forward_pe": 27.480827,
+      "trailing_eps": 17.19,
+      "current_eps": 16.16939,
+      "y1_eps": 20.09747,
+      "y2_eps": null,
+      "y3_eps": null,
+      "y4_eps": null,
+      "eps_years": {
+        "2026": 16.16939,
+        "2027": 20.09747
+      },
+      "eps_growth": {
+        "2027": 24.2933097661693
+      },
+      "current_growth": 24.2933097661693,
+      "cagr_4y": null,
+      "growth_trend": null,
+      "future_fper": {
+        "2026": 32.54235317473325,
+        "2027": 26.181902498175145
+      },
+      "sources": [
+        "Yahoo Finance",
+        "Business Quant"
+      ],
+      "error": null,
+      "market_cap_rank": 36,
+      "current_year": 2026,
+      "current_fper": 32.54235317473325,
+      "fper_source": "Yahoo Finance current price + Business Quant EPS",
+      "fper_updated_date_kst": "2026-09-26",
+      "historical_fper": {
+        "count": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null,
+        "median_3y": null,
+        "median_5y": null,
+        "median_10y": null,
+        "discount_3y": null,
+        "discount_5y": null,
+        "discount_10y": null
+      },
+      "historical_pe_source": null,
+      "historical_pe_updated_date_kst": null,
+      "sector": "Healthcare",
+      "industry_raw": "Biotechnology"
+    },
+    {
       "ticker": "MRVL",
       "company": "Marvell Technology, Inc.",
       "sector": "Technology",
       "industry": "반도체",
       "industry_raw": "Semiconductors",
-      "market_cap": 145301438464.0,
-      "market_cap_rank": 35,
-      "price": 161.45,
-      "forward_pe": 21.83468,
+      "market_cap": 136715657216.0,
+      "market_cap_rank": 37,
+      "price": 151.91,
+      "forward_pe": 17.355549,
       "current_year": 2026,
       "previous_actual_year": null,
       "previous_actual_eps": null,
@@ -2038,42 +2150,53 @@
       ]
     },
     {
-      "ticker": "ISRG",
-      "company": "Intuitive Surgical, Inc.",
-      "industry": "Medical Instruments & Supplies",
-      "market_cap": 145243717632.0,
-      "price": 419.0,
-      "forward_pe": 33.601906,
-      "trailing_eps": 8.72,
-      "current_eps": 10.77945,
-      "y1_eps": 12.09157,
+      "ticker": "FTNT",
+      "company": "Fortinet, Inc.",
+      "sector": "Technology",
+      "industry": "소프트웨어",
+      "industry_raw": "Software - Infrastructure",
+      "market_cap": 130962014208.0,
+      "market_cap_rank": 38,
+      "price": 178.25,
+      "forward_pe": 45.68849,
+      "current_year": 2026,
+      "previous_actual_year": null,
+      "previous_actual_eps": null,
+      "current_eps": null,
+      "y1_eps": null,
       "y2_eps": null,
       "y3_eps": null,
       "y4_eps": null,
       "eps_years": {
-        "2026": 10.77945,
-        "2027": 12.09157
+        "2026": null,
+        "2027": null,
+        "2028": null,
+        "2029": null,
+        "2030": null
       },
+      "reported_years": [],
+      "estimate_years": [],
       "eps_growth": {
-        "2027": 12.172420670813455
+        "current": null,
+        "y1": null,
+        "y2": null,
+        "y3": null,
+        "y4": null
       },
-      "current_growth": 12.172420670813455,
+      "current_growth": null,
       "cagr_4y": null,
-      "growth_trend": null,
+      "growth_trend": "N/A",
+      "current_fper": 45.68849,
       "future_fper": {
-        "2026": 37.58818863671152,
-        "2027": 33.50929614599262
+        "current": null,
+        "y1": null,
+        "y2": null,
+        "y3": null,
+        "y4": null
       },
-      "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 36,
-      "current_year": 2026,
-      "current_fper": 37.58818863671152,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
+      "fper_source": "Yahoo Finance Forward P/E fallback",
+      "fper_basis": "forward_pe",
+      "fper_updated_date_kst": "2026-12-05",
       "historical_fper": {
         "count": 0,
         "median": null,
@@ -2088,66 +2211,12 @@
         "discount_5y": null,
         "discount_10y": null
       },
+      "historical_data_available": false,
       "historical_pe_source": null,
       "historical_pe_updated_date_kst": null,
-      "sector": "Healthcare",
-      "industry_raw": "Medical Instruments & Supplies"
-    },
-    {
-      "ticker": "VRTX",
-      "company": "Vertex Pharmaceuticals Incorporated",
-      "industry": "바이오",
-      "market_cap": 135072202752.0,
-      "price": 532.75,
-      "forward_pe": 26.748291,
-      "trailing_eps": 17.19,
-      "current_eps": 16.16939,
-      "y1_eps": 20.09747,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": 16.16939,
-        "2027": 20.09747
-      },
-      "eps_growth": {
-        "2027": 24.2933097661693
-      },
-      "current_growth": 24.2933097661693,
-      "cagr_4y": null,
-      "growth_trend": null,
-      "future_fper": {
-        "2026": 32.54235317473325,
-        "2027": 26.181902498175145
-      },
       "sources": [
-        "Yahoo Finance",
-        "Business Quant"
-      ],
-      "error": null,
-      "market_cap_rank": 37,
-      "current_year": 2026,
-      "current_fper": 32.54235317473325,
-      "fper_source": "Yahoo Finance current price + Business Quant EPS",
-      "fper_updated_date_kst": "2026-09-26",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sector": "Healthcare",
-      "industry_raw": "Biotechnology"
+        "Yahoo Finance"
+      ]
     },
     {
       "ticker": "APP",
@@ -2155,10 +2224,10 @@
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
       "industry_raw": "Advertising Agencies",
-      "market_cap": 132803821568.0,
-      "market_cap_rank": 38,
-      "price": 400.83,
-      "forward_pe": 19.137264,
+      "market_cap": 128383991808.0,
+      "market_cap_rank": 39,
+      "price": 387.49,
+      "forward_pe": 18.500359,
       "current_year": 2026,
       "previous_actual_year": null,
       "previous_actual_eps": null,
@@ -2219,84 +2288,15 @@
       ]
     },
     {
-      "ticker": "SBUX",
-      "company": "Starbucks Corporation",
-      "sector": "Consumer Cyclical",
-      "industry": "유통·소비재",
-      "industry_raw": "Restaurants",
-      "market_cap": 124726935552.0,
-      "market_cap_rank": 39,
-      "price": 109.4,
-      "forward_pe": 29.353367,
-      "current_year": 2026,
-      "previous_actual_year": null,
-      "previous_actual_eps": null,
-      "current_eps": null,
-      "y1_eps": null,
-      "y2_eps": null,
-      "y3_eps": null,
-      "y4_eps": null,
-      "eps_years": {
-        "2026": null,
-        "2027": null,
-        "2028": null,
-        "2029": null,
-        "2030": null
-      },
-      "reported_years": [],
-      "estimate_years": [],
-      "eps_growth": {
-        "current": null,
-        "y1": null,
-        "y2": null,
-        "y3": null,
-        "y4": null
-      },
-      "current_growth": null,
-      "cagr_4y": null,
-      "growth_trend": "N/A",
-      "current_fper": 29.330835,
-      "future_fper": {
-        "current": null,
-        "y1": null,
-        "y2": null,
-        "y3": null,
-        "y4": null
-      },
-      "fper_source": "Yahoo Finance Forward P/E fallback",
-      "fper_basis": "forward_pe",
-      "fper_updated_date_kst": "2026-12-01",
-      "historical_fper": {
-        "count": 0,
-        "median": null,
-        "p25": null,
-        "p75": null,
-        "min": null,
-        "max": null,
-        "median_3y": null,
-        "median_5y": null,
-        "median_10y": null,
-        "discount_3y": null,
-        "discount_5y": null,
-        "discount_10y": null
-      },
-      "historical_data_available": false,
-      "historical_pe_source": null,
-      "historical_pe_updated_date_kst": null,
-      "sources": [
-        "Yahoo Finance"
-      ]
-    },
-    {
       "ticker": "ADP",
       "company": "Automatic Data Processing, Inc.",
       "sector": "Technology",
       "industry": "소프트웨어",
       "industry_raw": "Software - Application",
-      "market_cap": 124432113664.0,
+      "market_cap": 126346698752.0,
       "market_cap_rank": 40,
-      "price": 315.21,
-      "forward_pe": 23.309988,
+      "price": 320.06,
+      "forward_pe": 23.668648,
       "current_year": 2026,
       "previous_actual_year": null,
       "previous_actual_eps": null,
@@ -2365,31 +2365,7 @@
         "AAPL",
         "CSCO"
       ],
-      "current_fper_median": 26.769114417965255,
-      "historical_3y_fper_median": null,
-      "historical_5y_fper_median": null,
-      "historical_10y_fper_median": null,
-      "historical_3y_discount": null,
-      "historical_5y_discount": null,
-      "historical_10y_discount": null,
-      "eps_cagr_4y_median": null
-    },
-    {
-      "industry": "반도체",
-      "stock_count": 10,
-      "tickers": [
-        "NVDA",
-        "AVGO",
-        "MU",
-        "AMD",
-        "INTC",
-        "TXN",
-        "ARM",
-        "QCOM",
-        "ADI",
-        "MRVL"
-      ],
-      "current_fper_median": 27.26445390279217,
+      "current_fper_median": 26.72276991796526,
       "historical_3y_fper_median": null,
       "historical_5y_fper_median": null,
       "historical_10y_fper_median": null,
@@ -2416,17 +2392,42 @@
       "eps_cagr_4y_median": null
     },
     {
+      "industry": "반도체",
+      "stock_count": 10,
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "MU",
+        "AMD",
+        "INTC",
+        "TXN",
+        "QCOM",
+        "ARM",
+        "ADI",
+        "MRVL"
+      ],
+      "current_fper_median": 27.26445390279217,
+      "historical_3y_fper_median": null,
+      "historical_5y_fper_median": null,
+      "historical_10y_fper_median": null,
+      "historical_3y_discount": null,
+      "historical_5y_discount": null,
+      "historical_10y_discount": null,
+      "eps_cagr_4y_median": null
+    },
+    {
       "industry": "소프트웨어",
-      "stock_count": 6,
+      "stock_count": 7,
       "tickers": [
         "MSFT",
         "PLTR",
         "PANW",
         "CRWD",
         "SHOP",
+        "FTNT",
         "ADP"
       ],
-      "current_fper_median": 81.95528193347576,
+      "current_fper_median": 74.45032370843735,
       "historical_3y_fper_median": null,
       "historical_5y_fper_median": null,
       "historical_10y_fper_median": null,
@@ -2467,14 +2468,13 @@
     },
     {
       "industry": "유통·소비재",
-      "stock_count": 4,
+      "stock_count": 3,
       "tickers": [
         "WMT",
         "COST",
-        "PEP",
-        "SBUX"
+        "PEP"
       ],
-      "current_fper_median": 33.37122118434,
+      "current_fper_median": 37.411607368679995,
       "historical_3y_fper_median": null,
       "historical_5y_fper_median": null,
       "historical_10y_fper_median": null,
@@ -2519,12 +2519,12 @@
       "eps_cagr_4y_median": null
     },
     {
-      "industry": "미디어·엔터테인먼트",
+      "industry": "Specialty Chemicals",
       "stock_count": 1,
       "tickers": [
-        "NFLX"
+        "LIN"
       ],
-      "current_fper_median": 19.852830378220904,
+      "current_fper_median": 26.283552936280465,
       "historical_3y_fper_median": null,
       "historical_5y_fper_median": null,
       "historical_10y_fper_median": null,
@@ -2534,12 +2534,12 @@
       "eps_cagr_4y_median": null
     },
     {
-      "industry": "Specialty Chemicals",
+      "industry": "미디어·엔터테인먼트",
       "stock_count": 1,
       "tickers": [
-        "LIN"
+        "NFLX"
       ],
-      "current_fper_median": 26.283552936280465,
+      "current_fper_median": 19.852830378220904,
       "historical_3y_fper_median": null,
       "historical_5y_fper_median": null,
       "historical_10y_fper_median": null,
