@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "cutoff_at": "2026-12-06T07:00:00+09:00",
+  "items": [
+    {
+      "title": "비트코인 4만1천 달러대, AI 기업은 암호 전환 앞당겨",
+      "sentences": [
+        "Reuters 집계에서 토요일 비트코인은 4만1,399.77달러에 거래됐어.",
+        "같은 날 오픈AI와 앤트로픽은 자체 시스템의 양자내성 암호 전환을 2027년 상반기로 앞당긴다고 밝혔어. 두 회사는 현재 일반 이용자에게 즉각적인 위협은 없다고 설명했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 비트코인 시세",
+          "url": "https://www.streetinsider.com/Reuters/Bitcoin%2Bdown%2B13.8%25%2Bat%2B%2441%2C399/27440960.html"
+        },
+        {
+          "label": "오픈AI·앤트로픽 공동 발표",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Reuters 공동 발표 보도",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+        }
+      ]
+    },
+    {
+      "title": "호르무즈 물류 차질, 카타르 LNG 증설 일부 지연",
+      "sentences": [
+        "카타르 에너지장관은 호르무즈 해협 물류 차질로 노스필드 남부와 서부 일부의 증설 장비 반입이 늦어졌다고 밝혔어.",
+        "동부 사업은 2027년 상반기 가동 전망을 유지했어. 운송 차질이 길어지면 아시아와 유럽의 신규 LNG 공급 일정에 부담이 될 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Euronews 도하포럼 장관 발언",
+          "url": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
+        },
+        {
+          "label": "The National 카타르에너지 공급 일정",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/"
+        },
+        {
+          "label": "AP 도하포럼 중재 상황",
+          "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856"
+        }
+      ]
+    },
+    {
+      "title": "트럼프미디어, 비트코인 담보 대출에 2,500만 달러 송금 보도",
+      "sentences": [
+        "Reuters는 트럼프미디어가 블록체인닷컴의 추가 담보 요구에 대응해 2,500만 달러를 보냈다고 관계자를 인용해 보도했어.",
+        "회사 공시상 이 대출은 비트코인 담보로 조달한 총 4억5천만 달러 중 2억 달러에 해당해. 비트코인이 더 내리면 담보 대출을 쓴 기업의 현금 부담도 커질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 추가 담보 요구 보도",
+          "url": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307"
+        },
+        {
+          "label": "SEC 트럼프미디어 자금조달 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm"
+        },
+        {
+          "label": "SEC 블록체인닷컴 대출 계약",
+          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/ex_1053279.htm"
+        }
+      ]
+    },
+    {
+      "title": "배릭, 파키스탄 구리·금 개발 현장 운영 중단",
+      "sentences": [
+        "배릭은 파키스탄 레코디크 개발 현장 피습으로 직원과 계약업체 인력 8명이 숨졌으며 현장 운영을 전면 중단했다고 밝혔어.",
+        "가동 중인 광산의 생산 감축보다 대형 구리·금 개발 사업의 재개 일정이 쟁점이야."
+      ],
+      "sources": [
+        {
+          "label": "배릭 공식 발표",
+          "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx"
+        },
+        {
+          "label": "AP 레코디크 보도",
+          "url": "https://apnews.com/article/4ff3de6b25722bbe7c1442e28301a68b"
+        }
+      ]
+    },
+    {
+      "title": "러시아, 우크라이나 수력발전 시설 공격",
+      "sentences": [
+        "우크라이나 총리는 러시아 공격의 주요 표적에 드니프로강 카니우 수력발전소가 포함됐다고 밝혔어. 현지 당국은 댐을 지나는 도로의 통행을 막았어.",
+        "전력 시설 공습이 이어지면 우크라이나의 겨울 전력 수급과 복구 비용에 부담이 될 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 우크라이나 총리·현지 당국 발표",
+          "url": "https://www.investing.com/news/world-news/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says-5068777"
+        }
+      ]
+    }
+  ]
+}
