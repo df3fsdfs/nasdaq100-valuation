@@ -1,98 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
-  "cutoff_at": "2026-12-06T07:00:00+09:00",
+  "date": "2026-12-07",
+  "cutoff_at": "2026-12-07T07:00:00+09:00",
   "items": [
     {
-      "title": "비트코인 4만1천 달러대, AI 기업은 암호 전환 앞당겨",
+      "title": "비트코인, 일요일 4만6천 달러대로 반등",
       "sentences": [
-        "Reuters 집계에서 토요일 비트코인은 4만1,399.77달러에 거래됐어.",
-        "같은 날 오픈AI와 앤트로픽은 자체 시스템의 양자내성 암호 전환을 2027년 상반기로 앞당긴다고 밝혔어. 두 회사는 현재 일반 이용자에게 즉각적인 위협은 없다고 설명했어."
+        "배런스가 인용한 코인데스크 시세에서 비트코인은 미국 동부시간 일요일 오전 7시 4만4,978달러에서 오후 2시 4만6,613달러로 올랐어.",
+        "토요일 급락분의 일부를 되돌렸어. 주말에 거래가 이어진 비트코인 현물 가격이야."
       ],
       "sources": [
         {
-          "label": "Reuters 비트코인 시세",
-          "url": "https://www.streetinsider.com/Reuters/Bitcoin%2Bdown%2B13.8%25%2Bat%2B%2441%2C399/27440960.html"
+          "label": "배런스·코인데스크 시세",
+          "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082"
         },
         {
-          "label": "오픈AI·앤트로픽 공동 발표",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        },
-        {
-          "label": "Reuters 공동 발표 보도",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+          "label": "Investing.com 일요일 비트코인 시세",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
         }
       ]
     },
     {
-      "title": "호르무즈 물류 차질, 카타르 LNG 증설 일부 지연",
+      "title": "미 법무장관, 엔비디아·젠슨 황 범죄 증거 없다고 밝혀",
       "sentences": [
-        "카타르 에너지장관은 호르무즈 해협 물류 차질로 노스필드 남부와 서부 일부의 증설 장비 반입이 늦어졌다고 밝혔어.",
-        "동부 사업은 2027년 상반기 가동 전망을 유지했어. 운송 차질이 길어지면 아시아와 유럽의 신규 LNG 공급 일정에 부담이 될 수 있어."
+        "토드 블랜치 미 법무장관은 ABC 인터뷰에서 법무부가 엔비디아나 젠슨 황의 범죄를 입증할 증거를 갖고 있지 않다고 밝혔어.",
+        "중국으로의 AI 칩 밀수 문제와 관련한 답변이야. 엔비디아의 분기보고서 제출 문제는 별도로 남아 있어."
       ],
       "sources": [
         {
-          "label": "Euronews 도하포럼 장관 발언",
-          "url": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
+          "label": "ABC 법무장관 인터뷰 전문",
+          "url": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803"
         },
         {
-          "label": "The National 카타르에너지 공급 일정",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/"
+          "label": "워싱턴포스트 법무장관 발언 보도",
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
         },
         {
-          "label": "AP 도하포럼 중재 상황",
-          "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856"
+          "label": "Nasdaq 엔비디아 분기보고서 보도",
+          "url": "https://www.nasdaq.com/articles/nvidias-q-10-report-late-heres-what-you-need-know"
         }
       ]
     },
     {
-      "title": "트럼프미디어, 비트코인 담보 대출에 2,500만 달러 송금 보도",
+      "title": "UAE 동해안에서 정박 중인 유조선 피격",
       "sentences": [
-        "Reuters는 트럼프미디어가 블록체인닷컴의 추가 담보 요구에 대응해 2,500만 달러를 보냈다고 관계자를 인용해 보도했어.",
-        "회사 공시상 이 대출은 비트코인 담보로 조달한 총 4억5천만 달러 중 2억 달러에 해당해. 비트코인이 더 내리면 담보 대출을 쓴 기업의 현금 부담도 커질 수 있어."
+        "영국 해사무역기구는 아랍에미리트 코르파칸 앞바다에서 정박 중이던 유조선이 정체불명의 발사체에 맞았다고 밝혔어.",
+        "선원 전원이 안전했고 환경 피해는 보고되지 않았어. 운항 차질이 이어지면 원유 운송비와 보험료에 부담이 될 수 있어."
       ],
       "sources": [
         {
-          "label": "Reuters 추가 담보 요구 보도",
-          "url": "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307"
+          "label": "영국 해사무역기구 공식 경보",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261206-ukmto_warning_234-26.pdf?rev=9a95d7fd84ad4f5f90258dd476eb2716"
         },
         {
-          "label": "SEC 트럼프미디어 자금조달 공시",
-          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm"
-        },
-        {
-          "label": "SEC 블록체인닷컴 대출 계약",
-          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038692/ex_1053279.htm"
+          "label": "Anadolu 코르파칸 보도",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unidentified-projectile-near-uaes-khor-fakkan-uk-maritime-agency/4149530"
         }
       ]
     },
     {
-      "title": "배릭, 파키스탄 구리·금 개발 현장 운영 중단",
+      "title": "미 NSA, AI 암호 연구 제한 검토 보도",
       "sentences": [
-        "배릭은 파키스탄 레코디크 개발 현장 피습으로 직원과 계약업체 인력 8명이 숨졌으며 현장 운영을 전면 중단했다고 밝혔어.",
-        "가동 중인 광산의 생산 감축보다 대형 구리·금 개발 사업의 재개 일정이 쟁점이야."
+        "Reuters는 미 국가안보국이 AI 기업의 민감한 암호 연구에 보안 인가를 요구하는 방안을 검토 중이라고 관계자 두 명을 인용해 보도했어.",
+        "적용 범위와 시행 방식은 정해졌는지 확인되지 않았어. 규제가 시행되면 AI 개발사의 보안 연구와 결과 공개 방식이 달라질 수 있어."
       ],
       "sources": [
         {
-          "label": "배릭 공식 발표",
-          "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx"
-        },
-        {
-          "label": "AP 레코디크 보도",
-          "url": "https://apnews.com/article/4ff3de6b25722bbe7c1442e28301a68b"
+          "label": "Reuters NSA 검토안 보도",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
         }
       ]
     },
     {
-      "title": "러시아, 우크라이나 수력발전 시설 공격",
+      "title": "젤렌스키, 미국에 대러 제재 강화 요구",
       "sentences": [
-        "우크라이나 총리는 러시아 공격의 주요 표적에 드니프로강 카니우 수력발전소가 포함됐다고 밝혔어. 현지 당국은 댐을 지나는 도로의 통행을 막았어.",
-        "전력 시설 공습이 이어지면 우크라이나의 겨울 전력 수급과 복구 비용에 부담이 될 수 있어."
+        "젤렌스키 우크라이나 대통령은 러시아의 민간 인프라 공격에 대응해 미국에 더 강한 제재와 방공 지원을 요구했어.",
+        "미국이 제재를 추가로 채택한다면 러시아와 거래하는 기업의 결제·운송 비용에 영향을 줄 수 있어."
       ],
       "sources": [
         {
-          "label": "Reuters 우크라이나 총리·현지 당국 발표",
-          "url": "https://www.investing.com/news/world-news/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says-5068777"
+          "label": "Reuters 젤렌스키 인터뷰 보도",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011844/ukraine-s-zelenskiy-urges-us-to-change-tactics-on-russia/story/"
         }
       ]
     }
