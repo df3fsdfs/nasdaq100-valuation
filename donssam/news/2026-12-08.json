@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "cutoff_at": "2026-12-08T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미국 기술주 약세, 나스닥 1.5% 하락",
+      "sentences": [
+        "미국 정규장에서 나스닥 종합은 1.5%, S&P 500은 1.0% 내렸어.",
+        "엔비디아는 분기보고서 제출 지연 공시 이후 이어진 월요일 거래에서 5.7% 하락했어. 대형 기술주 약세가 지수에 부담을 줬어."
+      ],
+      "sources": [
+        {
+          "label": "AP 미국 정규장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b"
+        },
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://ca.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-4999169"
+        },
+        {
+          "label": "Reuters 엔비디아 주가",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "title": "테슬라·스페이스X, 합병 협상 종료",
+      "sentences": [
+        "테슬라와 스페이스X는 기업가치 평가 등 조건에 합의하지 못해 합병 논의를 끝냈어.",
+        "테슬라는 공시에서 협상을 맡았던 특별위원회도 해산했다고 밝혔어. Reuters는 발표 뒤 테슬라 주가가 약 12% 하락했다고 전했어."
+      ],
+      "sources": [
+        {
+          "label": "SEC 테슬라 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true"
+        },
+        {
+          "label": "Reuters 합병 협상 종료 보도",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "title": "브렌트유, 장중 상승분 반납해 89.89달러",
+      "sentences": [
+        "브렌트유 선물은 중동 유조선 피격 소식에 장중 93달러까지 올랐지만, 정산가는 배럴당 89.89달러로 전 거래일보다 1.9% 내렸어.",
+        "Reuters는 시장에서 중동 공급 차질과 향후 공급 과잉 가능성이 함께 거론됐다고 전했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 장중 원유 선물 보도",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-much-150-barrel-supply-concerns-tanker-attacks"
+        },
+        {
+          "label": "Reuters 원유 선물 정산",
+          "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "title": "스트래티지, 보통주 발행대금 대부분을 우선주 매입에 사용",
+      "sentences": [
+        "스트래티지는 지난주 보통주 발행으로 순액 3억1,970만 달러를 확보했다고 공시했어.",
+        "이 중 2억9,270만 달러는 STRC 우선주 재매입에, 2,410만 달러는 비트코인 500개 매수에 썼어."
+      ],
+      "sources": [
+        {
+          "label": "SEC 스트래티지 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "label": "The Block 공시 보도",
+          "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+        }
+      ]
+    },
+    {
+      "title": "톨브라더스, 장후 실적에서 희석 EPS 감소",
+      "sentences": [
+        "미국 주택건설사 톨브라더스의 2026회계연도 4분기 희석 주당순이익은 4.11달러로 전년 동기 4.58달러보다 줄었어.",
+        "같은 기간 주택 판매 매출은 34억1천만 달러에서 35억5천만 달러로 늘었어. 회사는 2027회계연도 인도량을 8,500~9,500채로 제시했어."
+      ],
+      "sources": [
+        {
+          "label": "톨브라더스 공식 분기 실적",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416863/0/en/toll-brothers-reports-fy-2026-fourth-quarter-results.html"
+        }
+      ]
+    }
+  ]
+}

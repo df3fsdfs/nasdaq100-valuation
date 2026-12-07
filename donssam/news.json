@@ -1,86 +1,90 @@
 {
   "schema_version": 1,
-  "date": "2026-12-07",
-  "cutoff_at": "2026-12-07T07:00:00+09:00",
+  "date": "2026-12-08",
+  "cutoff_at": "2026-12-08T07:00:00+09:00",
   "items": [
     {
-      "title": "비트코인, 일요일 4만6천 달러대로 반등",
+      "title": "미국 기술주 약세, 나스닥 1.5% 하락",
       "sentences": [
-        "배런스가 인용한 코인데스크 시세에서 비트코인은 미국 동부시간 일요일 오전 7시 4만4,978달러에서 오후 2시 4만6,613달러로 올랐어.",
-        "토요일 급락분의 일부를 되돌렸어. 주말에 거래가 이어진 비트코인 현물 가격이야."
+        "미국 정규장에서 나스닥 종합은 1.5%, S&P 500은 1.0% 내렸어.",
+        "엔비디아는 분기보고서 제출 지연 공시 이후 이어진 월요일 거래에서 5.7% 하락했어. 대형 기술주 약세가 지수에 부담을 줬어."
       ],
       "sources": [
         {
-          "label": "배런스·코인데스크 시세",
-          "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082"
+          "label": "AP 미국 정규장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b"
         },
         {
-          "label": "Investing.com 일요일 비트코인 시세",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616"
+          "label": "Reuters 미국장 마감",
+          "url": "https://ca.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-4999169"
+        },
+        {
+          "label": "Reuters 엔비디아 주가",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
         }
       ]
     },
     {
-      "title": "미 법무장관, 엔비디아·젠슨 황 범죄 증거 없다고 밝혀",
+      "title": "테슬라·스페이스X, 합병 협상 종료",
       "sentences": [
-        "토드 블랜치 미 법무장관은 ABC 인터뷰에서 법무부가 엔비디아나 젠슨 황의 범죄를 입증할 증거를 갖고 있지 않다고 밝혔어.",
-        "중국으로의 AI 칩 밀수 문제와 관련한 답변이야. 엔비디아의 분기보고서 제출 문제는 별도로 남아 있어."
+        "테슬라와 스페이스X는 기업가치 평가 등 조건에 합의하지 못해 합병 논의를 끝냈어.",
+        "테슬라는 공시에서 협상을 맡았던 특별위원회도 해산했다고 밝혔어. Reuters는 발표 뒤 테슬라 주가가 약 12% 하락했다고 전했어."
       ],
       "sources": [
         {
-          "label": "ABC 법무장관 인터뷰 전문",
-          "url": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803"
+          "label": "SEC 테슬라 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true"
         },
         {
-          "label": "워싱턴포스트 법무장관 발언 보도",
-          "url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/"
-        },
-        {
-          "label": "Nasdaq 엔비디아 분기보고서 보도",
-          "url": "https://www.nasdaq.com/articles/nvidias-q-10-report-late-heres-what-you-need-know"
+          "label": "Reuters 합병 협상 종료 보도",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
         }
       ]
     },
     {
-      "title": "UAE 동해안에서 정박 중인 유조선 피격",
+      "title": "브렌트유, 장중 상승분 반납해 89.89달러",
       "sentences": [
-        "영국 해사무역기구는 아랍에미리트 코르파칸 앞바다에서 정박 중이던 유조선이 정체불명의 발사체에 맞았다고 밝혔어.",
-        "선원 전원이 안전했고 환경 피해는 보고되지 않았어. 운항 차질이 이어지면 원유 운송비와 보험료에 부담이 될 수 있어."
+        "브렌트유 선물은 중동 유조선 피격 소식에 장중 93달러까지 올랐지만, 정산가는 배럴당 89.89달러로 전 거래일보다 1.9% 내렸어.",
+        "Reuters는 시장에서 중동 공급 차질과 향후 공급 과잉 가능성이 함께 거론됐다고 전했어."
       ],
       "sources": [
         {
-          "label": "영국 해사무역기구 공식 경보",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261206-ukmto_warning_234-26.pdf?rev=9a95d7fd84ad4f5f90258dd476eb2716"
+          "label": "Reuters 장중 원유 선물 보도",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-much-150-barrel-supply-concerns-tanker-attacks"
         },
         {
-          "label": "Anadolu 코르파칸 보도",
-          "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unidentified-projectile-near-uaes-khor-fakkan-uk-maritime-agency/4149530"
+          "label": "Reuters 원유 선물 정산",
+          "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
         }
       ]
     },
     {
-      "title": "미 NSA, AI 암호 연구 제한 검토 보도",
+      "title": "스트래티지, 보통주 발행대금 대부분을 우선주 매입에 사용",
       "sentences": [
-        "Reuters는 미 국가안보국이 AI 기업의 민감한 암호 연구에 보안 인가를 요구하는 방안을 검토 중이라고 관계자 두 명을 인용해 보도했어.",
-        "적용 범위와 시행 방식은 정해졌는지 확인되지 않았어. 규제가 시행되면 AI 개발사의 보안 연구와 결과 공개 방식이 달라질 수 있어."
+        "스트래티지는 지난주 보통주 발행으로 순액 3억1,970만 달러를 확보했다고 공시했어.",
+        "이 중 2억9,270만 달러는 STRC 우선주 재매입에, 2,410만 달러는 비트코인 500개 매수에 썼어."
       ],
       "sources": [
         {
-          "label": "Reuters NSA 검토안 보도",
-          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+          "label": "SEC 스트래티지 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "label": "The Block 공시 보도",
+          "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
         }
       ]
     },
     {
-      "title": "젤렌스키, 미국에 대러 제재 강화 요구",
+      "title": "톨브라더스, 장후 실적에서 희석 EPS 감소",
       "sentences": [
-        "젤렌스키 우크라이나 대통령은 러시아의 민간 인프라 공격에 대응해 미국에 더 강한 제재와 방공 지원을 요구했어.",
-        "미국이 제재를 추가로 채택한다면 러시아와 거래하는 기업의 결제·운송 비용에 영향을 줄 수 있어."
+        "미국 주택건설사 톨브라더스의 2026회계연도 4분기 희석 주당순이익은 4.11달러로 전년 동기 4.58달러보다 줄었어.",
+        "같은 기간 주택 판매 매출은 34억1천만 달러에서 35억5천만 달러로 늘었어. 회사는 2027회계연도 인도량을 8,500~9,500채로 제시했어."
       ],
       "sources": [
         {
-          "label": "Reuters 젤렌스키 인터뷰 보도",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1011844/ukraine-s-zelenskiy-urges-us-to-change-tactics-on-russia/story/"
+          "label": "톨브라더스 공식 분기 실적",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416863/0/en/toll-brothers-reports-fy-2026-fourth-quarter-results.html"
         }
       ]
     }
