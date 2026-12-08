@@ -4,7 +4,8 @@
   "sha256": "670483279395e43d5df1b102f0ef851824e4baac6c3a1e5d2e3b30290214caba",
   "posts": [
     {
-      "container_id": "18113330513264154"
+      "container_id": "18113330513264154",
+      "publish_started": true
     },
     {},
     {},
