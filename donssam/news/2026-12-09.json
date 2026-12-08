@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "cutoff_at": "2026-12-09T07:00:00+09:00",
+  "items": [
+    {
+      "title": "기술주 반등, 나스닥 0.84% 상승",
+      "sentences": [
+        "미국 정규장에서 나스닥 종합은 0.84%, S&P 500은 0.48% 올랐어.",
+        "마이크로소프트는 4% 올랐지만 필라델피아 반도체지수는 0.7% 내렸어. 기술주 안에서도 움직임이 갈렸어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "label": "AP 주요 지수 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+        }
+      ]
+    },
+    {
+      "title": "미국, 엔비디아 칩 탑재 서버 우회수출 혐의 기소",
+      "sentences": [
+        "미국 검찰은 싱가포르 업체 메가스피드를 위해 일한 중국 기업인을 기소했어.",
+        "검찰은 엔비디아 칩이 들어간 서버를 중국으로 우회 반출한 혐의를 제기했어. 엔비디아 주가는 정규장에서 0.8% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "미국 법무부 공소장",
+          "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
+        },
+        {
+          "label": "Reuters 기소 보도",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
+        },
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "title": "미국 3분기 생산성 4.9%로 상향",
+      "sentences": [
+        "미국 노동통계국은 3분기 비농업 기업의 노동생산성 증가율을 전 분기 대비 연율 3.6%에서 4.9%로 올렸어.",
+        "같은 기준 단위노동비용은 잠정치 0.7% 감소에서 2.0% 감소로 수정됐어. 노동비용 압력이 잠정치보다 약했어."
+      ],
+      "sources": [
+        {
+          "label": "미국 노동통계국 생산성 수정치",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+        }
+      ]
+    },
+    {
+      "title": "브렌트유 90.75달러, 사우디 가스시설 피격",
+      "sentences": [
+        "사우디 주도 연합군은 후티가 발사한 드론이 사우디 남부 가스시설을 타격했다고 밝혔어.",
+        "브렌트유 선물은 1.0% 오른 배럴당 90.75달러, 미국 WTI 선물은 0.9% 오른 82.29달러에 정산됐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 원유 선물 정산",
+          "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "title": "룰루레몬, 연간 매출 전망 하향",
+      "sentences": [
+        "룰루레몬은 2026회계연도 매출 감소 전망을 5~7%에서 7~8%로 확대했어.",
+        "회사는 내년 상반기까지 신발 판매를 중단할 계획이라고 밝혔고, 로이터가 확인한 시간외 거래에서 주가는 6% 넘게 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "룰루레몬 공식 실적 설명자료",
+          "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/results-center/q3-2026-financial-supplement.pdf"
+        },
+        {
+          "label": "Reuters 장후 실적 보도",
+          "url": "https://www.reuters.com/business/retail-consumer/lululemon-cuts-annual-revenue-forecast-exit-footwear-business-2026-12-08/"
+        }
+      ]
+    }
+  ]
+}
