@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "mstr-2026-12-07-analysis",
   "account": "donssam1",
-  "approved": false,
+  "approved": true,
   "sources": [
     "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
     "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1634a880e5414d9047dfdc/MSTR_Investor_Briefing_As_of_2026-12-06.pdf",
