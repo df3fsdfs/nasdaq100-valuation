@@ -95,7 +95,8 @@
       "verified": true
     },
     {
-      "container_id": "18113331395264154"
+      "container_id": "18113331395264154",
+      "publish_started": true
     },
     {}
   ]
