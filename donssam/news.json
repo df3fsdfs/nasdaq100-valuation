@@ -1,86 +1,102 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
-  "cutoff_at": "2026-12-09T07:00:00+09:00",
+  "date": "2026-12-10",
+  "cutoff_at": "2026-12-10T07:00:00+09:00",
   "items": [
     {
-      "title": "기술주 반등, 나스닥 0.84% 상승",
+      "title": "연준, 금리 0.25%p 인상",
       "sentences": [
-        "미국 정규장에서 나스닥 종합은 0.84%, S&P 500은 0.48% 올랐어.",
-        "마이크로소프트는 4% 올랐지만 필라델피아 반도체지수는 0.7% 내렸어. 기술주 안에서도 움직임이 갈렸어."
+        "연준은 기준금리 목표 범위를 4.00~4.25%로 올렸고, 점도표의 내년 말 금리 중간값은 4.6%였어.",
+        "S&P 500은 발표 뒤 장중 1.4%까지 밀렸다가 0.01% 상승으로 마쳤고, 나스닥 종합은 0.16% 올랐어."
       ],
       "sources": [
         {
-          "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+          "label": "연준 FOMC 성명",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         },
         {
-          "label": "AP 주요 지수 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
-        }
-      ]
-    },
-    {
-      "title": "미국, 엔비디아 칩 탑재 서버 우회수출 혐의 기소",
-      "sentences": [
-        "미국 검찰은 싱가포르 업체 메가스피드를 위해 일한 중국 기업인을 기소했어.",
-        "검찰은 엔비디아 칩이 들어간 서버를 중국으로 우회 반출한 혐의를 제기했어. 엔비디아 주가는 정규장에서 0.8% 내렸어."
-      ],
-      "sources": [
-        {
-          "label": "미국 법무부 공소장",
-          "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf"
-        },
-        {
-          "label": "Reuters 기소 보도",
-          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
+          "label": "연준 점도표",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
         },
         {
           "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+        },
+        {
+          "label": "AP 정규장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca"
         }
       ]
     },
     {
-      "title": "미국 3분기 생산성 4.9%로 상향",
+      "title": "브로드컴, AI 반도체 매출이 자체 전망 상회",
       "sentences": [
-        "미국 노동통계국은 3분기 비농업 기업의 노동생산성 증가율을 전 분기 대비 연율 3.6%에서 4.9%로 올렸어.",
-        "같은 기준 단위노동비용은 잠정치 0.7% 감소에서 2.0% 감소로 수정됐어. 노동비용 압력이 잠정치보다 약했어."
+        "브로드컴의 2026회계연도 4분기 AI 반도체 매출은 223억 달러로 회사가 앞서 제시한 217억 달러를 넘었어.",
+        "회사는 다음 분기 전체 매출을 약 387억 달러로 전망했고, 로이터가 확인한 시간외 거래에서 주가는 약 1% 올랐어."
       ],
       "sources": [
         {
-          "label": "미국 노동통계국 생산성 수정치",
-          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+          "label": "Reuters 브로드컴 실적",
+          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+        },
+        {
+          "label": "WSJ 브로드컴 실적",
+          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
         }
       ]
     },
     {
-      "title": "브렌트유 90.75달러, 사우디 가스시설 피격",
+      "title": "엔비디아, 지연된 분기보고서 제출",
       "sentences": [
-        "사우디 주도 연합군은 후티가 발사한 드론이 사우디 남부 가스시설을 타격했다고 밝혔어.",
-        "브렌트유 선물은 1.0% 오른 배럴당 90.75달러, 미국 WTI 선물은 0.9% 오른 82.29달러에 정산됐어."
+        "엔비디아는 연장 기한 안에 10월 25일 종료 분기의 보고서를 냈어.",
+        "회사는 앞서 재무보고 내부통제에 중대한 취약점이 있다고 공시했어. 제출을 기다리던 정규장에서 주가는 2.3% 올랐어."
       ],
       "sources": [
+        {
+          "label": "SEC 엔비디아 지연신고서",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Reuters 분기보고서 제출",
+          "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+        },
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "title": "어도비, 매출 11% 증가에도 시간외 하락",
+      "sentences": [
+        "어도비의 2026회계연도 4분기 매출은 68억7천만 달러로 전년보다 11% 늘었어.",
+        "2027회계연도 매출 전망은 279억~281억 달러였고, 월스트리트저널이 보도한 애널리스트 예상 290억5천만 달러에 못 미쳤어. 주가는 시간외에서 6.9% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "어도비 공식 실적",
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+        },
+        {
+          "label": "WSJ 어도비 실적과 시간외 거래",
+          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+        }
+      ]
+    },
+    {
+      "title": "미국 원유 재고 증가, 브렌트유 89.70달러",
+      "sentences": [
+        "미국 상업용 원유 재고는 한 주 동안 약 240만 배럴 늘었어. 로이터 조사 예상 증가폭은 130만 배럴이었어.",
+        "브렌트유 선물은 1.16% 내린 배럴당 89.70달러, WTI는 0.34% 내린 82.01달러에 정산됐어."
+      ],
+      "sources": [
+        {
+          "label": "미 에너지정보청 주간 재고",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+        },
         {
           "label": "Reuters 원유 선물 정산",
-          "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
-        }
-      ]
-    },
-    {
-      "title": "룰루레몬, 연간 매출 전망 하향",
-      "sentences": [
-        "룰루레몬은 2026회계연도 매출 감소 전망을 5~7%에서 7~8%로 확대했어.",
-        "회사는 내년 상반기까지 신발 판매를 중단할 계획이라고 밝혔고, 로이터가 확인한 시간외 거래에서 주가는 6% 넘게 내렸어."
-      ],
-      "sources": [
-        {
-          "label": "룰루레몬 공식 실적 설명자료",
-          "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/results-center/q3-2026-financial-supplement.pdf"
-        },
-        {
-          "label": "Reuters 장후 실적 보도",
-          "url": "https://www.reuters.com/business/retail-consumer/lululemon-cuts-annual-revenue-forecast-exit-footwear-business-2026-12-08/"
+          "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
         }
       ]
     }
