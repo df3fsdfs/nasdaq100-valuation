@@ -1,102 +1,94 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
-  "cutoff_at": "2026-12-10T07:00:00+09:00",
+  "date": "2026-12-11",
+  "cutoff_at": "2026-12-11T07:00:00+09:00",
   "items": [
     {
-      "title": "연준, 금리 0.25%p 인상",
+      "title": "미국 11월 물가 발표, 나스닥 3.03% 하락",
       "sentences": [
-        "연준은 기준금리 목표 범위를 4.00~4.25%로 올렸고, 점도표의 내년 말 금리 중간값은 4.6%였어.",
-        "S&P 500은 발표 뒤 장중 1.4%까지 밀렸다가 0.01% 상승으로 마쳤고, 나스닥 종합은 0.16% 올랐어."
+        "미국 11월 소비자물가는 전월보다 0.1% 내렸지만 전년 같은 달보다 3.7% 높았어.",
+        "식품과 에너지를 뺀 근원 물가는 전월보다 0.2% 올랐고, 미국 정규장에서 S&P 500은 2.91%, 나스닥 종합은 3.03% 내렸어."
       ],
       "sources": [
         {
-          "label": "연준 FOMC 성명",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          "label": "미 노동통계국 CPI",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
         },
         {
-          "label": "연준 점도표",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+          "label": "Reuters CPI와 예상치",
+          "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/"
         },
         {
           "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
-        },
-        {
-          "label": "AP 정규장 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca"
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
         }
       ]
     },
     {
-      "title": "브로드컴, AI 반도체 매출이 자체 전망 상회",
+      "title": "엔비디아 5.5% 하락, 반도체지수도 약세",
       "sentences": [
-        "브로드컴의 2026회계연도 4분기 AI 반도체 매출은 223억 달러로 회사가 앞서 제시한 217억 달러를 넘었어.",
-        "회사는 다음 분기 전체 매출을 약 387억 달러로 전망했고, 로이터가 확인한 시간외 거래에서 주가는 약 1% 올랐어."
+        "젠슨 황 엔비디아 CEO가 미국 하원 정보위원회 비공개 청문회를 위해 의회에 출석했어.",
+        "엔비디아는 정규장에서 5.5%, 필라델피아 반도체지수는 4.7% 내렸어. 시장에선 AI 데이터센터의 자금 조달 부담도 거론됐어."
       ],
       "sources": [
         {
-          "label": "Reuters 브로드컴 실적",
-          "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+          "label": "미 하원 정보위원회 청문회 공지",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
         },
         {
-          "label": "WSJ 브로드컴 실적",
-          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
+          "label": "Reuters 출석 보도와 정규장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
         }
       ]
     },
     {
-      "title": "엔비디아, 지연된 분기보고서 제출",
+      "title": "시에나, 조정 EPS 예상 하회",
       "sentences": [
-        "엔비디아는 연장 기한 안에 10월 25일 종료 분기의 보고서를 냈어.",
-        "회사는 앞서 재무보고 내부통제에 중대한 취약점이 있다고 공시했어. 제출을 기다리던 정규장에서 주가는 2.3% 올랐어."
+        "통신망 장비업체 시에나의 2026회계연도 4분기 조정 주당순이익은 1.89달러였어. 투자전문지 IBD가 집계한 예상치 2.08달러에 못 미쳤어.",
+        "회사는 예상보다 큰 재고 관련 비용이 매출총이익률을 낮췄다고 밝혔고, 주가는 정규장에서 11.6% 내렸어."
       ],
       "sources": [
         {
-          "label": "SEC 엔비디아 지연신고서",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+          "label": "SEC 시에나 실적 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
         },
         {
-          "label": "Reuters 분기보고서 제출",
-          "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+          "label": "IBD 시에나 실적과 예상치",
+          "url": "https://www.investors.com/news/technology/ciena-stock-earnings-cien-fiscal-q42026/"
         },
         {
-          "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
         }
       ]
     },
     {
-      "title": "어도비, 매출 11% 증가에도 시간외 하락",
+      "title": "코스트코, 장후 분기 실적 예상 상회",
       "sentences": [
-        "어도비의 2026회계연도 4분기 매출은 68억7천만 달러로 전년보다 11% 늘었어.",
-        "2027회계연도 매출 전망은 279억~281억 달러였고, 월스트리트저널이 보도한 애널리스트 예상 290억5천만 달러에 못 미쳤어. 주가는 시간외에서 6.9% 내렸어."
+        "코스트코의 2027회계연도 1분기 매출은 757억7천만 달러로 LSEG 예상 750억4천만 달러를 넘었어.",
+        "주당순이익은 전년 동기 4.50달러에서 5.66달러로 늘었고, 로이터가 확인한 시간외 거래에서 주가는 소폭 올랐어."
       ],
       "sources": [
         {
-          "label": "어도비 공식 실적",
-          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+          "label": "Reuters 코스트코 장후 실적",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
         },
         {
-          "label": "WSJ 어도비 실적과 시간외 거래",
-          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+          "label": "WSJ 코스트코 분기 실적",
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
         }
       ]
     },
     {
-      "title": "미국 원유 재고 증가, 브렌트유 89.70달러",
+      "title": "호르무즈 운항 우려, 브렌트유 90.18달러",
       "sentences": [
-        "미국 상업용 원유 재고는 한 주 동안 약 240만 배럴 늘었어. 로이터 조사 예상 증가폭은 130만 배럴이었어.",
-        "브렌트유 선물은 1.16% 내린 배럴당 89.70달러, WTI는 0.34% 내린 82.01달러에 정산됐어."
+        "로이터는 미국 당국이 해운사와 원유 거래업체에 호르무즈 해협 운항 확대를 요청했다고 전했어. 참석자들에 따르면 추가 군사 지원은 제시되지 않았어.",
+        "브렌트유 선물은 0.5% 오른 배럴당 90.18달러에, WTI는 0.12% 내린 81.91달러에 정산됐어."
       ],
       "sources": [
         {
-          "label": "미 에너지정보청 주간 재고",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
-        },
-        {
-          "label": "Reuters 원유 선물 정산",
-          "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+          "label": "Reuters 호르무즈 및 원유 정산",
+          "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
         }
       ]
     }

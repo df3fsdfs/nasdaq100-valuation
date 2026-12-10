@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "cutoff_at": "2026-12-11T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미국 11월 물가 발표, 나스닥 3.03% 하락",
+      "sentences": [
+        "미국 11월 소비자물가는 전월보다 0.1% 내렸지만 전년 같은 달보다 3.7% 높았어.",
+        "식품과 에너지를 뺀 근원 물가는 전월보다 0.2% 올랐고, 미국 정규장에서 S&P 500은 2.91%, 나스닥 종합은 3.03% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "미 노동통계국 CPI",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "label": "Reuters CPI와 예상치",
+          "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/"
+        },
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        }
+      ]
+    },
+    {
+      "title": "엔비디아 5.5% 하락, 반도체지수도 약세",
+      "sentences": [
+        "젠슨 황 엔비디아 CEO가 미국 하원 정보위원회 비공개 청문회를 위해 의회에 출석했어.",
+        "엔비디아는 정규장에서 5.5%, 필라델피아 반도체지수는 4.7% 내렸어. 시장에선 AI 데이터센터의 자금 조달 부담도 거론됐어."
+      ],
+      "sources": [
+        {
+          "label": "미 하원 정보위원회 청문회 공지",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+        },
+        {
+          "label": "Reuters 출석 보도와 정규장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        }
+      ]
+    },
+    {
+      "title": "시에나, 조정 EPS 예상 하회",
+      "sentences": [
+        "통신망 장비업체 시에나의 2026회계연도 4분기 조정 주당순이익은 1.89달러였어. 투자전문지 IBD가 집계한 예상치 2.08달러에 못 미쳤어.",
+        "회사는 예상보다 큰 재고 관련 비용이 매출총이익률을 낮췄다고 밝혔고, 주가는 정규장에서 11.6% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "SEC 시에나 실적 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+        },
+        {
+          "label": "IBD 시에나 실적과 예상치",
+          "url": "https://www.investors.com/news/technology/ciena-stock-earnings-cien-fiscal-q42026/"
+        },
+        {
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+        }
+      ]
+    },
+    {
+      "title": "코스트코, 장후 분기 실적 예상 상회",
+      "sentences": [
+        "코스트코의 2027회계연도 1분기 매출은 757억7천만 달러로 LSEG 예상 750억4천만 달러를 넘었어.",
+        "주당순이익은 전년 동기 4.50달러에서 5.66달러로 늘었고, 로이터가 확인한 시간외 거래에서 주가는 소폭 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 코스트코 장후 실적",
+          "url": "https://www.reuters.com/business/retail-consumer/costco-beats-quarterly-estimates-resilient-demand-2026-12-10/"
+        },
+        {
+          "label": "WSJ 코스트코 분기 실적",
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
+        }
+      ]
+    },
+    {
+      "title": "호르무즈 운항 우려, 브렌트유 90.18달러",
+      "sentences": [
+        "로이터는 미국 당국이 해운사와 원유 거래업체에 호르무즈 해협 운항 확대를 요청했다고 전했어. 참석자들에 따르면 추가 군사 지원은 제시되지 않았어.",
+        "브렌트유 선물은 0.5% 오른 배럴당 90.18달러에, WTI는 0.12% 내린 81.91달러에 정산됐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 호르무즈 및 원유 정산",
+          "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+        }
+      ]
+    }
+  ]
+}
