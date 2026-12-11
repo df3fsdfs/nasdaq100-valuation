@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "cutoff_at": "2026-12-12T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미 하원, 이란 군사행동 제한 결의안 가결",
+      "sentences": [
+        "미국 하원은 의회 승인 없는 대이란 군사행동을 중단하라는 결의안을 찬성 213표, 반대 208표로 통과시켰어. 하원 가결 단계로 군사행동 중단 여부는 아직 남아 있어.",
+        "브렌트유 선물은 금요일 6% 내린 배럴당 84.77달러에 정산됐고, 유나이티드항공은 정규장에서 10.8% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "미 하원 표결 원문",
+          "url": "https://clerk.house.gov/Votes/2026354?Page=2"
+        },
+        {
+          "label": "Reuters 하원 가결",
+          "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/"
+        },
+        {
+          "label": "FT 원유 선물 정산",
+          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+        },
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "나스닥 1.09% 반등, AI 클라우드주는 약세",
+      "sentences": [
+        "금요일 미국 정규장에서 나스닥 종합은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸어.",
+        "S&P 500 기술 업종은 1.2% 반등했지만 AI 클라우드 업체 아이렌과 코어위브는 각각 12%, 7% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국장 마감",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        },
+        {
+          "label": "AP 미국장 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
+        }
+      ]
+    },
+    {
+      "title": "리사 쿡 연준 이사, 추가 금리 인상 필요 언급",
+      "sentences": [
+        "리사 쿡 연준 이사는 물가를 낮추려면 금리를 두세 차례 더 올리는 것이 적절하다고 말했어.",
+        "이번 주 인상으로 기준금리 목표 범위는 4.00~4.25%가 됐어. 쿡의 발언은 추가 인상에 대한 개인 견해야."
+      ],
+      "sources": [
+        {
+          "label": "연준 리사 쿡 연설문",
+          "url": "https://www.federalreserve.gov/newsevents/speech/files/cook20261211a.pdf#page=1"
+        },
+        {
+          "label": "Reuters 리사 쿡 질의응답",
+          "url": "https://www.reuters.com/business/feds-cook-says-financial-system-resilient-amid-volatility-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "게임스톱, 최대 6억 주 발행 계획",
+      "sentences": [
+        "게임스톱은 보통주를 최대 6억 주 발행할 수 있는 계획을 공개했어.",
+        "전량 발행하면 기존 발행주식 수가 두 배를 넘을 수 있고, 금요일 정규장에서 게임스톱 주가는 17.6% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "SEC 게임스톱 발행 자료",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160dex51.htm"
+        },
+        {
+          "label": "MarketWatch 발행주식 비교",
+          "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df"
+        },
+        {
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "프린시펄 파이낸셜, 퇴직연금 접속 차질",
+      "sentences": [
+        "프린시펄 파이낸셜의 시스템 장애가 이어지면서 아메리칸익스프레스와 매코믹 등 고객사가 직원들의 퇴직연금 계좌 변경을 일시 제한했어.",
+        "복구 시점은 공개되지 않았고, 프린시펄 주가는 정규장에서 8.6% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "프린시펄 퇴직계좌 제한 안내",
+          "url": "https://www.principal.com/notice-rights"
+        },
+        {
+          "label": "Reuters 고객사 제한 확인",
+          "url": "https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/"
+        },
+        {
+          "label": "Reuters 정규장 마감",
+          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ]
+    }
+  ]
+}
