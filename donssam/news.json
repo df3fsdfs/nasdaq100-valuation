@@ -1,106 +1,98 @@
 {
   "schema_version": 1,
-  "date": "2026-12-12",
-  "cutoff_at": "2026-12-12T07:00:00+09:00",
+  "date": "2026-12-13",
+  "cutoff_at": "2026-12-13T07:00:00+09:00",
   "items": [
     {
-      "title": "미 하원, 이란 군사행동 제한 결의안 가결",
+      "title": "호르무즈 통과 유조선 피격 뒤늦게 공개",
       "sentences": [
-        "미국 하원은 의회 승인 없는 대이란 군사행동을 중단하라는 결의안을 찬성 213표, 반대 208표로 통과시켰어. 하원 가결 단계로 군사행동 중단 여부는 아직 남아 있어.",
-        "브렌트유 선물은 금요일 6% 내린 배럴당 84.77달러에 정산됐고, 유나이티드항공은 정규장에서 10.8% 올랐어."
+        "영국 해사무역기구는 호르무즈 해협을 빠져나가던 유조선이 미확인 발사체에 맞았다고 토요일에 공개했어.",
+        "승무원은 모두 안전했고 발사체의 출처는 조사 중이야. 같은 해역에서 운항 차질이 이어지면 원유 운송비와 보험료에 부담이 될 수 있어."
       ],
       "sources": [
         {
-          "label": "미 하원 표결 원문",
-          "url": "https://clerk.house.gov/Votes/2026354?Page=2"
+          "label": "영국 해사무역기구 경보",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261211-ukmto_warning_attack_240-26.pdf?rev=2f7668c9d24f434e91d5364730b50968#page=1"
         },
         {
-          "label": "Reuters 하원 가결",
-          "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/"
-        },
-        {
-          "label": "FT 원유 선물 정산",
-          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
-        },
-        {
-          "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+          "label": "Express Tribune 해운 경보 보도",
+          "url": "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency"
         }
       ]
     },
     {
-      "title": "나스닥 1.09% 반등, AI 클라우드주는 약세",
+      "title": "미국 임시예산 서명, 연방정부 셧다운 피했다",
       "sentences": [
-        "금요일 미국 정규장에서 나스닥 종합은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸어.",
-        "S&P 500 기술 업종은 1.2% 반등했지만 AI 클라우드 업체 아이렌과 코어위브는 각각 12%, 7% 내렸어."
+        "트럼프 대통령이 토요일에 예산안에 서명했어. 대부분의 연방기관은 내년 3월 19일까지 예산을 확보했어.",
+        "의회·군 시설 건설·보훈 부문에는 회계연도 전체 예산이 배정됐어."
       ],
       "sources": [
         {
-          "label": "Reuters 미국장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+          "label": "백악관 서명 공지",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
         },
         {
-          "label": "AP 미국장 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
+          "label": "AP 셧다운 보도",
+          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"
         }
       ]
     },
     {
-      "title": "리사 쿡 연준 이사, 추가 금리 인상 필요 언급",
+      "title": "오픈AI 기업용 제품 매출, 내부 목표에 못 미쳐",
       "sentences": [
-        "리사 쿡 연준 이사는 물가를 낮추려면 금리를 두세 차례 더 올리는 것이 적절하다고 말했어.",
-        "이번 주 인상으로 기준금리 목표 범위는 4.00~4.25%가 됐어. 쿡의 발언은 추가 인상에 대한 개인 견해야."
+        "월스트리트저널이 확인한 내부 자료에 따르면 오픈AI의 기업용 제품 매출은 4분기 내부 목표를 42% 밑돌고 있었어.",
+        "10월 대비 11월 전체 매출은 3% 늘었지만 기업 고객 매출 증가율은 1%였어. 새 모델 출시가 기업 고객의 지출을 얼마나 되돌리는지가 AI 인프라 수요를 가늠할 변수야."
       ],
       "sources": [
         {
-          "label": "연준 리사 쿡 연설문",
-          "url": "https://www.federalreserve.gov/newsevents/speech/files/cook20261211a.pdf#page=1"
+          "label": "월스트리트저널 내부 자료 보도",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
         },
         {
-          "label": "Reuters 리사 쿡 질의응답",
-          "url": "https://www.reuters.com/business/feds-cook-says-financial-system-resilient-amid-volatility-2026-12-11/"
+          "label": "Investing.com 수치와 비교 기간",
+          "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961"
+        },
+        {
+          "label": "오픈AI 모델 출시 공지",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
         }
       ]
     },
     {
-      "title": "게임스톱, 최대 6억 주 발행 계획",
+      "title": "화웨이 어센드 AI 제품 출하 100만 개 돌파",
       "sentences": [
-        "게임스톱은 보통주를 최대 6억 주 발행할 수 있는 계획을 공개했어.",
-        "전량 발행하면 기존 발행주식 수가 두 배를 넘을 수 있고, 금요일 정규장에서 게임스톱 주가는 17.6% 내렸어."
+        "화웨이 순환회장 쉬즈쥔은 올해 어센드 AI 컴퓨팅 제품 출하량이 100만 개를 넘어 연초 자체 기대를 웃돌았다고 밝혔어.",
+        "쉬즈쥔은 공급 부족이 여전히 제약이라고 봤어. 중국 내 AI 가속기 공급 경쟁을 볼 때 생산능력 확대가 관건이야."
       ],
       "sources": [
         {
-          "label": "SEC 게임스톱 발행 자료",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160dex51.htm"
+          "label": "블룸버그 보도",
+          "url": "https://theedgemalaysia.com/node/829462"
         },
         {
-          "label": "MarketWatch 발행주식 비교",
-          "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df"
+          "label": "사우스차이나모닝포스트 공급사 회의 보도",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
         },
         {
-          "label": "Reuters 정규장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+          "label": "The Next Web 연설 내용",
+          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
         }
       ]
     },
     {
-      "title": "프린시펄 파이낸셜, 퇴직연금 접속 차질",
+      "title": "비트코인 4만7,700달러로 반등",
       "sentences": [
-        "프린시펄 파이낸셜의 시스템 장애가 이어지면서 아메리칸익스프레스와 매코믹 등 고객사가 직원들의 퇴직연금 계좌 변경을 일시 제한했어.",
-        "복구 시점은 공개되지 않았고, 프린시펄 주가는 정규장에서 8.6% 내렸어."
+        "코인데스크 집계에서 토요일 비트코인은 24시간 전보다 2.3% 오른 4만7,700달러를 기록했어.",
+        "미국 현물 비트코인 ETF에선 금요일 1억9,720만 달러가 순유출됐어. 주말 가격 반등과 직전 거래일의 ETF 자금 흐름은 엇갈렸어."
       ],
       "sources": [
         {
-          "label": "프린시펄 퇴직계좌 제한 안내",
-          "url": "https://www.principal.com/notice-rights"
+          "label": "코인데스크 주말 시세",
+          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
         },
         {
-          "label": "Reuters 고객사 제한 확인",
-          "url": "https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/"
-        },
-        {
-          "label": "Reuters 정규장 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+          "label": "Farside ETF 자금 흐름",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
         }
       ]
     }
