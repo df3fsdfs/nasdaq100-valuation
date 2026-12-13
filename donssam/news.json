@@ -1,98 +1,56 @@
 {
   "schema_version": 1,
-  "date": "2026-12-13",
-  "cutoff_at": "2026-12-13T07:00:00+09:00",
+  "date": "2026-12-14",
+  "cutoff_at": "2026-12-14T07:00:00+09:00",
   "items": [
     {
-      "title": "호르무즈 통과 유조선 피격 뒤늦게 공개",
+      "title": "호르무즈 유조선 피격 주장, 걸프 증시 하락",
       "sentences": [
-        "영국 해사무역기구는 호르무즈 해협을 빠져나가던 유조선이 미확인 발사체에 맞았다고 토요일에 공개했어.",
-        "승무원은 모두 안전했고 발사체의 출처는 조사 중이야. 같은 해역에서 운항 차질이 이어지면 원유 운송비와 보험료에 부담이 될 수 있어."
+        "이란 혁명수비대 해군은 호르무즈 해협에서 유조선 5척이 기뢰에 맞았다고 주장했고, 미 중부사령부는 국제 항로에서 기뢰에 맞은 선박이 없다고 반박했어.",
+        "일요일 사우디 증시는 0.4%, 카타르 증시는 0.5% 내렸어. 항로 우회가 늘면 원유 운송비와 보험료가 오를 수 있어."
       ],
       "sources": [
         {
-          "label": "영국 해사무역기구 경보",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261211-ukmto_warning_attack_240-26.pdf?rev=2f7668c9d24f434e91d5364730b50968#page=1"
+          "label": "Reuters 호르무즈 보도",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
         },
         {
-          "label": "Express Tribune 해운 경보 보도",
-          "url": "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency"
+          "label": "Reuters 걸프 증시 마감",
+          "url": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
         }
       ]
     },
     {
-      "title": "미국 임시예산 서명, 연방정부 셧다운 피했다",
+      "title": "우크라이나, 6개 지역 기반시설 피해 발표",
       "sentences": [
-        "트럼프 대통령이 토요일에 예산안에 서명했어. 대부분의 연방기관은 내년 3월 19일까지 예산을 확보했어.",
-        "의회·군 시설 건설·보훈 부문에는 회계연도 전체 예산이 배정됐어."
+        "젤렌스키 대통령은 밤사이 러시아 공격으로 6개 지역의 주요 기반시설이 피해를 입었다고 밝혔어. 현지 당국은 중부 도시 지토미르 전역에 정전이 발생했다고 전했어.",
+        "전력망 공격과 정전이 이어지면 우크라이나의 전력 수입과 방공 장비 수요가 늘어날 수 있어."
       ],
       "sources": [
         {
-          "label": "백악관 서명 공지",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+          "label": "Reuters 우크라이나 보도",
+          "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
         },
         {
-          "label": "AP 셧다운 보도",
-          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"
+          "label": "AP 우크라이나 보도",
+          "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"
         }
       ]
     },
     {
-      "title": "오픈AI 기업용 제품 매출, 내부 목표에 못 미쳐",
+      "title": "이더리움, 예치 해제 대기가 신규 예치를 앞질러",
       "sentences": [
-        "월스트리트저널이 확인한 내부 자료에 따르면 오픈AI의 기업용 제품 매출은 4분기 내부 목표를 42% 밑돌고 있었어.",
-        "10월 대비 11월 전체 매출은 3% 늘었지만 기업 고객 매출 증가율은 1%였어. 새 모델 출시가 기업 고객의 지출을 얼마나 되돌리는지가 AI 인프라 수요를 가늠할 변수야."
+        "일요일 이더리움 예치 해제 대기 물량은 약 147만 ETH, 신규 예치 대기 물량은 약 40만 5천 ETH였어.",
+        "10월 초에는 신규 예치 쪽에 비슷한 규모가 몰렸어. 해제된 물량이 거래소로 옮겨지면 매도 압력이 커질 수 있어."
       ],
       "sources": [
         {
-          "label": "월스트리트저널 내부 자료 보도",
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+          "label": "CoinDesk 이더리움 보도",
+          "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
         },
         {
-          "label": "Investing.com 수치와 비교 기간",
-          "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961"
-        },
-        {
-          "label": "오픈AI 모델 출시 공지",
-          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
-        }
-      ]
-    },
-    {
-      "title": "화웨이 어센드 AI 제품 출하 100만 개 돌파",
-      "sentences": [
-        "화웨이 순환회장 쉬즈쥔은 올해 어센드 AI 컴퓨팅 제품 출하량이 100만 개를 넘어 연초 자체 기대를 웃돌았다고 밝혔어.",
-        "쉬즈쥔은 공급 부족이 여전히 제약이라고 봤어. 중국 내 AI 가속기 공급 경쟁을 볼 때 생산능력 확대가 관건이야."
-      ],
-      "sources": [
-        {
-          "label": "블룸버그 보도",
-          "url": "https://theedgemalaysia.com/node/829462"
-        },
-        {
-          "label": "사우스차이나모닝포스트 공급사 회의 보도",
-          "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
-        },
-        {
-          "label": "The Next Web 연설 내용",
-          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
-        }
-      ]
-    },
-    {
-      "title": "비트코인 4만7,700달러로 반등",
-      "sentences": [
-        "코인데스크 집계에서 토요일 비트코인은 24시간 전보다 2.3% 오른 4만7,700달러를 기록했어.",
-        "미국 현물 비트코인 ETF에선 금요일 1억9,720만 달러가 순유출됐어. 주말 가격 반등과 직전 거래일의 ETF 자금 흐름은 엇갈렸어."
-      ],
-      "sources": [
-        {
-          "label": "코인데스크 주말 시세",
-          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-        },
-        {
-          "label": "Farside ETF 자금 흐름",
-          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+          "label": "Ethwatch 검증자 대기열",
+          "url": "https://ethwatch.org/validator-queue/"
         }
       ]
     }

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "cutoff_at": "2026-12-14T07:00:00+09:00",
+  "items": [
+    {
+      "title": "호르무즈 유조선 피격 주장, 걸프 증시 하락",
+      "sentences": [
+        "이란 혁명수비대 해군은 호르무즈 해협에서 유조선 5척이 기뢰에 맞았다고 주장했고, 미 중부사령부는 국제 항로에서 기뢰에 맞은 선박이 없다고 반박했어.",
+        "일요일 사우디 증시는 0.4%, 카타르 증시는 0.5% 내렸어. 항로 우회가 늘면 원유 운송비와 보험료가 오를 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 호르무즈 보도",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+        },
+        {
+          "label": "Reuters 걸프 증시 마감",
+          "url": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+        }
+      ]
+    },
+    {
+      "title": "우크라이나, 6개 지역 기반시설 피해 발표",
+      "sentences": [
+        "젤렌스키 대통령은 밤사이 러시아 공격으로 6개 지역의 주요 기반시설이 피해를 입었다고 밝혔어. 현지 당국은 중부 도시 지토미르 전역에 정전이 발생했다고 전했어.",
+        "전력망 공격과 정전이 이어지면 우크라이나의 전력 수입과 방공 장비 수요가 늘어날 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 우크라이나 보도",
+          "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+        },
+        {
+          "label": "AP 우크라이나 보도",
+          "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"
+        }
+      ]
+    },
+    {
+      "title": "이더리움, 예치 해제 대기가 신규 예치를 앞질러",
+      "sentences": [
+        "일요일 이더리움 예치 해제 대기 물량은 약 147만 ETH, 신규 예치 대기 물량은 약 40만 5천 ETH였어.",
+        "10월 초에는 신규 예치 쪽에 비슷한 규모가 몰렸어. 해제된 물량이 거래소로 옮겨지면 매도 압력이 커질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "CoinDesk 이더리움 보도",
+          "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+        },
+        {
+          "label": "Ethwatch 검증자 대기열",
+          "url": "https://ethwatch.org/validator-queue/"
+        }
+      ]
+    }
+  ]
+}
