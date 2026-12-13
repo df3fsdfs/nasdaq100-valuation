@@ -50,7 +50,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           import shutil
-          files = ['.nojekyll','index.html','data.json','fed-liquidity/index.html','fed-liquidity/data.json','donssam/index.html','donssam/public.js','donssam/institutional_positions.js','donssam/live_quotes.js','donssam/news.json','donssam/quotes.json','donssam/sentiment.html','donssam/public_dashboard.json','donssam/institutional_positions_public.json']
+          files = ['.nojekyll','index.html','data.json','fed-liquidity/data.json','donssam/index.html','donssam/public.js','donssam/institutional_positions.js','donssam/live_quotes.js','donssam/news.json','donssam/quotes.json','donssam/sentiment.html','donssam/public_dashboard.json','donssam/institutional_positions_public.json']
           files += [str(p) for p in Path('donssam/news').glob('*.json')]
           out=Path('_public')
           out.mkdir(exist_ok=True)
