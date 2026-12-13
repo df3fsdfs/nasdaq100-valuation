@@ -10,9 +10,10 @@
 *{box-sizing:border-box}html{scroll-padding-top:76px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}a{color:var(--blue)}header,main,footer{max-width:1260px;margin:auto;padding-inline:clamp(14px,4vw,45px)}
 header{padding-top:36px}h1{margin:16px 0 4px;font-size:clamp(32px,6vw,54px);letter-spacing:-.04em}h2{margin:0 0 12px;font-size:26px}h3{margin:0 0 4px;font-size:17px}p{margin:5px 0 12px}.muted,small{color:var(--muted)}
 nav{position:sticky;top:0;z-index:5;margin:18px 0;background:var(--bg);border-block:1px solid var(--line);overflow:auto;white-space:nowrap;display:flex;gap:16px;padding:12px 0}nav a{text-decoration:none;font-size:14px;font-weight:650}
-section{margin:28px 0 38px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cards{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}.card,details,.book{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.card strong{font-size:23px;display:block;line-height:1.35}.full{grid-column:1/-1}.plot{height:310px;display:grid;align-items:center}.full .plot{height:370px}
+section{margin:28px 0 38px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cards{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}.card,details,.book{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.card strong{font-size:23px;display:block;line-height:1.35}.full{grid-column:1/-1}.plot{display:block;width:100%;min-width:0;height:310px;overflow:hidden}.full .plot{height:370px}
+.charts>.card{min-width:0}.table{max-width:100%}main{min-width:0}
 .tools{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}.tools span{margin-right:4px}button,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:6px 10px}button[aria-pressed=true]{background:#24416b;border-color:var(--blue)}button{cursor:pointer}.pos{color:var(--green)}.neg{color:var(--pink)}.table{overflow:auto}table{width:100%;border-collapse:collapse;min-width:460px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:650}details p{margin-top:8px}footer{padding-block:12px 32px}
-@media(max-width:650px){.grid:not(.cards){grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:11px}.plot,.full .plot{height:285px}header{padding-top:22px}}
+@media(max-width:720px), (pointer:coarse) and (max-width:1024px){.grid:not(.cards){grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:11px}.plot,.full .plot{height:272px;touch-action:pan-y pinch-zoom}.charts{row-gap:14px}header{padding-top:22px}}
 :root{--surface:#18243a;--supply:#8de2cc;--drain:#ffacba}
 body{font-variant-numeric:tabular-nums}
 header{padding-top:24px}h1{margin:12px 0 4px;font-size:clamp(28px,4vw,44px)}
@@ -50,7 +51,7 @@ section{scroll-margin-top:10px}
 .table tbody tr:hover td{background:var(--surface)}
 #weekly td:last-child{color:var(--green);font-weight:700}
 #votes td:last-child{min-width:72px}
-@media(max-width:650px){
+@media(max-width:720px), (pointer:coarse) and (max-width:1024px){
  nav{gap:14px}nav a{font-size:13px}
  .liquidity-summary{grid-template-columns:1fr;gap:12px}
  .recent{border-left:0;border-top:1px solid #3a506c;padding:10px 0 0}
@@ -84,7 +85,7 @@ section{scroll-margin-top:10px}
 </div>
 <div id="components" class="grid"></div>
 </section>
-<section id="history"><h2>종합 유동성 점수 추이</h2><div class="tools" id="period"><span class="muted">차트 기간</span><button type="button" data-years="1" aria-pressed="false">1년</button><button type="button" data-years="2" aria-pressed="true">2년</button><button type="button" data-years="5" aria-pressed="false">5년</button><button type="button" data-years="0" aria-pressed="false">전체</button></div><div class="grid charts" id="score-charts"></div><small>차트를 드래그해 기간을 확대하고 더블클릭해 복원할 수 있습니다. QE·QT·RMP 음영은 주요 운용 전환을 표시합니다. RMP 구간에는 실제 매입액이 없는 주도 포함됩니다.</small></section>
+<section id="history"><h2>종합 유동성 점수 추이</h2><div class="tools" id="period"><span class="muted">차트 기간</span><button type="button" data-years="1" aria-pressed="false">1년</button><button type="button" data-years="2" aria-pressed="true">2년</button><button type="button" data-years="5" aria-pressed="false">5년</button><button type="button" data-years="0" aria-pressed="false">전체</button></div><div class="grid charts" id="score-charts"></div><small>기간 버튼이나 차트의 확대·초기화 버튼을 사용할 수 있습니다. QE·QT·RMP 음영은 주요 운용 전환을 표시합니다. RMP 구간에는 실제 매입액이 없는 주도 포함됩니다.</small></section>
 <section id="signals">
 <h2>유동성 판정표</h2>
 <p id="coverage" class="muted"></p>
@@ -221,22 +222,40 @@ function series(name,rows,color,scale=1){
    name,type:'scatter',mode:'lines',line:{width:2,color},connectgaps:false};
 }
 function dateShift(day, years){const d=new Date(day+'T00:00:00Z');d.setUTCFullYear(d.getUTCFullYear()-years);return d.toISOString().slice(0,10);}
+const compact=window.matchMedia('(max-width:720px), (pointer:coarse) and (max-width:1024px)');
+const plotSizes=new WeakMap();
+const plotResize=new ResizeObserver(entries=>{
+ for(const {target} of entries){
+   const width=target.clientWidth,height=target.clientHeight,previous=plotSizes.get(target);
+   if(previous&&width>0&&height>0&&(previous.width!==width||previous.height!==height)){
+     plotSizes.set(target,{width,height});
+     Plotly.relayout(target,{width,height});
+   }
+ }
+});
 function render(years){
  for(const {plot,traces,unit,opts} of charts){
    if(!traces.some(t=>t.y.some(Number.isFinite))){plot.textContent='관측 데이터가 아직 없습니다.';continue;}
    if(!window.Plotly){plot.textContent='차트 라이브러리를 불러오지 못했습니다.';continue;}
    const recent=traces.flatMap(t=>t.x).sort().at(-1);
-   const layout={paper_bgcolor:'#141e30',plot_bgcolor:'#141e30',font:{color:'#dce6f5',size:12},
-      margin:{l:54,r:12,t:12,b:60},xaxis:{gridcolor:'#273651'},yaxis:{gridcolor:'#273651',title:unit,automargin:true},
-      legend:{orientation:'h',y:-.23},hovermode:opts.bar?'closest':'x unified',
-      shapes:opts.shapes??[],uirevision:years};
+   const mobile=compact.matches;
+   const width=plot.clientWidth,height=plot.clientHeight;
+   const layout={width,height,paper_bgcolor:'#141e30',plot_bgcolor:'#141e30',font:{color:'#dce6f5',size:mobile?11:12},
+      margin:{l:mobile?42:54,r:12,t:32,b:mobile?77:68},
+      xaxis:{gridcolor:'#273651',...(opts.bar?{}:{tickformat:mobile?'%y.%m':undefined,nticks:mobile?5:8})},
+      yaxis:{gridcolor:'#273651',title:unit,automargin:true},
+      legend:{orientation:'h',y:-.18},hovermode:opts.bar?'closest':mobile?'closest':'x unified',
+      dragmode:mobile?false:'zoom',shapes:opts.shapes??[],uirevision:years};
    if(!opts.bar&&years&&!opts.fixed)layout.xaxis.range=[dateShift(recent,years),recent];
    if(opts.score){
      layout.yaxis.range=[-104,104];
      layout.annotations=[{y:25,text:'공급 +25',font:{color:colors[1]}},{y:-25,text:'회수 −25',font:{color:colors[3]}}]
        .map(item=>({...item,xref:'paper',x:0.99,xanchor:'right',yanchor:'bottom',showarrow:false,bgcolor:'#141e30'}));
    }
-   Plotly.react(plot,traces,layout,{responsive:true,displaylogo:false});
+   plotSizes.set(plot,{width,height});
+   Plotly.react(plot,traces,layout,{displaylogo:false,scrollZoom:false,displayModeBar:true,
+      modeBarButtonsToRemove:mobile?['toImage','pan2d','select2d','lasso2d','zoomIn2d','zoomOut2d','autoScale2d']:[]})
+     .then(()=>plotResize.observe(plot));
  }
 }
 const rangeBand=(x0,x1,color)=>({type:'rect',xref:'x',yref:'paper',x0,x1,y0:0,y1:1,fillcolor:color,line:{width:0},layer:'below'});
@@ -317,9 +336,12 @@ async function start(){
  $('period').addEventListener('click',event=>{
    if(!event.target.matches('button[data-years]'))return;
    for(const b of $('period').querySelectorAll('button'))b.setAttribute('aria-pressed',b===event.target);
-   render(Number(event.target.dataset.years));
+   years=Number(event.target.dataset.years);
+   render(years);
  });
- render(2);
+ let years=2;
+ compact.addEventListener('change',()=>render(years));
+ render(years);
 }
 for(const [term,meaning] of Object.entries(terms)){const d=node('details',undefined,$('terms'));node('summary',term,d);node('p',meaning,d);}
 window.addEventListener('DOMContentLoaded',()=>start().catch(err=>{$('stamp').textContent='데이터 로딩 실패 · '+err.message;}));
