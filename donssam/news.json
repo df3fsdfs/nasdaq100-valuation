@@ -1,56 +1,90 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "cutoff_at": "2026-12-14T07:00:00+09:00",
+  "date": "2026-12-15",
+  "cutoff_at": "2026-12-15T07:00:00+09:00",
   "items": [
     {
-      "title": "호르무즈 유조선 피격 주장, 걸프 증시 하락",
+      "title": "오라클, 클라우드 매출 80% 증가",
       "sentences": [
-        "이란 혁명수비대 해군은 호르무즈 해협에서 유조선 5척이 기뢰에 맞았다고 주장했고, 미 중부사령부는 국제 항로에서 기뢰에 맞은 선박이 없다고 반박했어.",
-        "일요일 사우디 증시는 0.4%, 카타르 증시는 0.5% 내렸어. 항로 우회가 늘면 원유 운송비와 보험료가 오를 수 있어."
+        "오라클의 2027회계연도 2분기 매출은 221억 달러로, LSEG 집계 예상치 213억 2천만 달러를 웃돌았어.",
+        "클라우드 매출은 전년 동기보다 80% 늘었고, 주가는 실적 발표 뒤 시간외에서 약 4% 올랐어."
       ],
       "sources": [
         {
-          "label": "Reuters 호르무즈 보도",
-          "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/"
+          "label": "오라클 실적 발표",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
         },
         {
-          "label": "Reuters 걸프 증시 마감",
-          "url": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+          "label": "Reuters 시간외 시세",
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
         }
       ]
     },
     {
-      "title": "우크라이나, 6개 지역 기반시설 피해 발표",
+      "title": "미국 증시, 장 초반 상승분 반납",
       "sentences": [
-        "젤렌스키 대통령은 밤사이 러시아 공격으로 6개 지역의 주요 기반시설이 피해를 입었다고 밝혔어. 현지 당국은 중부 도시 지토미르 전역에 정전이 발생했다고 전했어.",
-        "전력망 공격과 정전이 이어지면 우크라이나의 전력 수입과 방공 장비 수요가 늘어날 수 있어."
+        "S&P 500은 장 초반 약 1% 올랐다가 1.2% 하락으로 마쳤고, 나스닥 종합지수도 1.2% 내렸어.",
+        "미국 10년물 국채 금리도 직전 거래일 4.88%에서 4.85%로 내려 주식과 금리가 함께 하락했어."
       ],
       "sources": [
         {
-          "label": "Reuters 우크라이나 보도",
-          "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+          "label": "AP 뉴욕증시 마감",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
         },
         {
-          "label": "AP 우크라이나 보도",
-          "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"
+          "label": "AP 주요지수 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
         }
       ]
     },
     {
-      "title": "이더리움, 예치 해제 대기가 신규 예치를 앞질러",
+      "title": "스텔란티스, 북미 공장 9곳 감산",
       "sentences": [
-        "일요일 이더리움 예치 해제 대기 물량은 약 147만 ETH, 신규 예치 대기 물량은 약 40만 5천 ETH였어.",
-        "10월 초에는 신규 예치 쪽에 비슷한 규모가 몰렸어. 해제된 물량이 거래소로 옮겨지면 매도 압력이 커질 수 있어."
+        "스텔란티스는 쌓인 차량 재고를 줄이기 위해 내년 1분기 북미 공장 9곳의 생산을 줄인다고 밝혔어.",
+        "미국 상장 주가는 정규장에서 8.1% 내렸어. 감산이 길어지면 부품업체 주문에도 부담이 될 수 있어."
       ],
       "sources": [
         {
-          "label": "CoinDesk 이더리움 보도",
-          "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+          "label": "Reuters 감산 보도",
+          "url": "https://www.reuters.com/world/stellantis-cut-production-nine-north-american-plants-early-2027-2026-12-14/"
         },
         {
-          "label": "Ethwatch 검증자 대기열",
-          "url": "https://ethwatch.org/validator-queue/"
+          "label": "AP 정규장 시세",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        }
+      ]
+    },
+    {
+      "title": "브리스톨마이어스, 뇌졸중 3상 목표 미달",
+      "sentences": [
+        "브리스톨마이어스와 존슨앤드존슨이 개발하는 밀벡시안이 뇌졸중 재발을 줄이는 3상 시험의 1차 목표를 충족하지 못했어.",
+        "브리스톨마이어스 주가는 정규장에서 8.4% 내렸고, 심방세동 환자를 대상으로 한 별도 시험은 계속돼."
+      ],
+      "sources": [
+        {
+          "label": "브리스톨마이어스 임상 발표",
+          "url": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx"
+        },
+        {
+          "label": "AP 정규장 시세",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        }
+      ]
+    },
+    {
+      "title": "스트래티지, 비트코인 500개 매입",
+      "sentences": [
+        "스트래티지는 보통주 발행 대금으로 비트코인 500개를 약 2,380만 달러에 매입했다고 공시했어.",
+        "디지털 신용증권 환매 한도는 40억 달러에서 50억 달러로 늘렸어. 이 한도는 회사의 증권 환매에 적용돼."
+      ],
+      "sources": [
+        {
+          "label": "SEC 스트래티지 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
+        },
+        {
+          "label": "Decrypt 매입 보도",
+          "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
         }
       ]
     }

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "cutoff_at": "2026-12-15T07:00:00+09:00",
+  "items": [
+    {
+      "title": "오라클, 클라우드 매출 80% 증가",
+      "sentences": [
+        "오라클의 2027회계연도 2분기 매출은 221억 달러로, LSEG 집계 예상치 213억 2천만 달러를 웃돌았어.",
+        "클라우드 매출은 전년 동기보다 80% 늘었고, 주가는 실적 발표 뒤 시간외에서 약 4% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "오라클 실적 발표",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "label": "Reuters 시간외 시세",
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "title": "미국 증시, 장 초반 상승분 반납",
+      "sentences": [
+        "S&P 500은 장 초반 약 1% 올랐다가 1.2% 하락으로 마쳤고, 나스닥 종합지수도 1.2% 내렸어.",
+        "미국 10년물 국채 금리도 직전 거래일 4.88%에서 4.85%로 내려 주식과 금리가 함께 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "AP 뉴욕증시 마감",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        },
+        {
+          "label": "AP 주요지수 마감",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e"
+        }
+      ]
+    },
+    {
+      "title": "스텔란티스, 북미 공장 9곳 감산",
+      "sentences": [
+        "스텔란티스는 쌓인 차량 재고를 줄이기 위해 내년 1분기 북미 공장 9곳의 생산을 줄인다고 밝혔어.",
+        "미국 상장 주가는 정규장에서 8.1% 내렸어. 감산이 길어지면 부품업체 주문에도 부담이 될 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 감산 보도",
+          "url": "https://www.reuters.com/world/stellantis-cut-production-nine-north-american-plants-early-2027-2026-12-14/"
+        },
+        {
+          "label": "AP 정규장 시세",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        }
+      ]
+    },
+    {
+      "title": "브리스톨마이어스, 뇌졸중 3상 목표 미달",
+      "sentences": [
+        "브리스톨마이어스와 존슨앤드존슨이 개발하는 밀벡시안이 뇌졸중 재발을 줄이는 3상 시험의 1차 목표를 충족하지 못했어.",
+        "브리스톨마이어스 주가는 정규장에서 8.4% 내렸고, 심방세동 환자를 대상으로 한 별도 시험은 계속돼."
+      ],
+      "sources": [
+        {
+          "label": "브리스톨마이어스 임상 발표",
+          "url": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx"
+        },
+        {
+          "label": "AP 정규장 시세",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        }
+      ]
+    },
+    {
+      "title": "스트래티지, 비트코인 500개 매입",
+      "sentences": [
+        "스트래티지는 보통주 발행 대금으로 비트코인 500개를 약 2,380만 달러에 매입했다고 공시했어.",
+        "디지털 신용증권 환매 한도는 40억 달러에서 50억 달러로 늘렸어. 이 한도는 회사의 증권 환매에 적용돼."
+      ],
+      "sources": [
+        {
+          "label": "SEC 스트래티지 공시",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
+        },
+        {
+          "label": "Decrypt 매입 보도",
+          "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
+        }
+      ]
+    }
+  ]
+}
