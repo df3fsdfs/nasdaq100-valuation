@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "cutoff_at": "2026-12-16T07:00:00+09:00",
+  "items": [
+    {
+      "title": "오라클 급등에도 반도체주 하락 전환",
+      "sentences": [
+        "오라클은 정규장에서 9.9% 올라 S&P 500 종목 중 상승률이 가장 높았어.",
+        "필라델피아 반도체지수는 장중 2.7%까지 올랐다가 0.5% 하락으로 마감했어.",
+        "S&P 500은 11개 업종이 모두 내리면서 1.3% 떨어졌어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        },
+        {
+          "label": "AP 종가",
+          "url": "https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc"
+        }
+      ]
+    },
+    {
+      "title": "미국 생산자물가, 상품과 서비스 엇갈려",
+      "sentences": [
+        "미국 최종수요 생산자물가는 10월에 전월보다 0.1% 올랐고 11월엔 0.1% 내렸어.",
+        "상품 가격은 1.4% 떨어졌지만 서비스 가격은 0.5% 올라 서비스 부문의 물가 압력은 남았어."
+      ],
+      "sources": [
+        {
+          "label": "미 노동통계국",
+          "url": "https://www.bls.gov/news.release/ppi.htm"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "title": "국제유가 넉 달 만에 최저, 에너지주 약세",
+      "sentences": [
+        "브렌트유와 미국 서부텍사스산 원유 선물은 각각 1.9% 내려 배럴당 83.17달러와 76.08달러에 거래를 마쳤어.",
+        "두 유종 모두 8월 초 이후 최저였고, S&P 500 에너지 업종은 2.4% 내려 낙폭이 가장 컸어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 국제유가",
+          "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "title": "중국 소매판매, 예상 밑돌아",
+      "sentences": [
+        "중국 11월 소매판매는 작년 같은 달보다 0.5% 늘어 로이터가 집계한 예상치 0.7%에 못 미쳤어.",
+        "자동차를 빼면 증가율이 2.8%라서 자동차 판매 부진이 전체 증가율을 끌어내렸어."
+      ],
+      "sources": [
+        {
+          "label": "중국 국가통계국",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html"
+        },
+        {
+          "label": "Reuters 중국 소매판매",
+          "url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "title": "테슬라, 유럽 운전 보조 서비스 확대에 한 걸음",
+      "sentences": [
+        "유럽연합 회원국들이 테슬라의 운전 보조 시스템을 역내 전체로 확대하는 데 찬성했어.",
+        "차가 조향과 속도를 조절해도 운전자가 계속 주시해야 하는 기능이야.",
+        "테슬라 주가는 미국 정규장에서 1% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 테슬라",
+          "url": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+        }
+      ]
+    }
+  ]
+}

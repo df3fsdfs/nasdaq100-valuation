@@ -248,7 +248,7 @@
           add(card,'strong',r.name+'  ·  '+fmt(r.ratio,2)+'배','fnum');
           note(card,'24시간 '+amount(r.amount,k)+' · 비중 '+fmt(r.share,2)+'%');
           note(card,['7일','30일','90일'].map((v,j)=>v+' '+num(r.change[j+1])).join('  /  '));
-          note(card,'선물 '+amount(r.futures,k)+' · 업비트 '+amount(r.upbit,'KR'));
+          note(card,'선물 '+amount(r.futures,k)+(r.futuresAt?' ('+new Date(r.futuresAt).toISOString().slice(11,16)+' UTC)':'')+' · 업비트 '+amount(r.upbit,'KR'));
         });
         note(root,kst(x.rows[0].at)+' 집계 · 배수는 최근 24시간 현물 거래대금과 직전 UTC 마감 20일 일평균 비교. 7·30·90일은 직전 같은 기간 대비. 선물과 업비트는 참고용이며 —는 자료 부족.');
         return;
