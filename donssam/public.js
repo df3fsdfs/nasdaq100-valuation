@@ -224,10 +224,113 @@
       const card=el('div',null,'cli-card');card.append(el('strong',(names[k]||k)+' · '+x.date),el('p',x.interpretation));box.append(card);
     }
   }
-  load('./public_dashboard.json').then(d=>{snapshot=d;checkpoints(d);signals(d.bottom);activityHistory(d.bottom.activity||{});market(d);cycles(d);}).catch(()=>{$('updated').textContent='공개용 자료를 불러오지 못했어. 새로고침 후 확인해.';});
+  function flowView(data) {
+    const root=$('flow-body'),tabs=$('flow-tabs');
+    if(!root)return;
+    const add=(p,t,v,c)=>{const n=el(t,v,c);p.append(n);return n};
+    const note=(p,v)=>add(p,'div',v,'fnote');
+    const num=(v,u='%')=>v==null?'—':(v>0?'+':'')+fmt(v,Math.abs(v)<1?2:1)+u;
+    const amount=(v,k)=>v==null?'—':k==='KR'?(v>=1e12?fmt(v/1e12,2)+'조 원':fmt(v/1e8,1)+'억 원'):k==='coin'?fmt(v/1e6,1)+'백만 USDT':fmt(v/1e8,2)+'억 달러';
+    const menu=(p,choices,initial,fn)=>{
+      const bs=choices.map(([id,title])=>{const b=add(p,'button',title);b.type='button';b.setAttribute('aria-pressed',String(id===initial));b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));fn(id)};return b});
+    };
+    const fold=(p,t)=>{const x=add(p,'details');add(x,'summary',t);return x};
+    function draw(k) {
+      root.replaceChildren();const x=data?.[k];
+      if(!x){note(root,'이 시장은 아직 유효한 집계가 없습니다.');return}
+      if(data.unavailable)note(root,'일부 원천 응답 지연 · 기존 이력 포함');
+      if(x.cached || Date.now()-Date.parse(x.calculated)>36*36e5)note(root,'이전 집계 유지 · '+kst(x.calculated));
+      if(k==='coin'){
+        note(root,'바이낸스 현물 · USDT 거래쌍 '+x.count+'개 중 거래대금 상위 36개 검토 · 이력 충족 '+x.tested+'개');
+        const box=add(root,'div',null,'fcards');
+        x.rows.forEach((r,i)=>{
+          const card=add(box,'div',null,'fcard');note(card,i?'거래 집중 '+i:'기준 코인');
+          add(card,'strong',r.name+'  ·  '+fmt(r.ratio,2)+'배','fnum');
+          note(card,'24시간 '+amount(r.amount,k)+' · 비중 '+fmt(r.share,2)+'%');
+          note(card,['7일','30일','90일'].map((v,j)=>v+' '+num(r.change[j+1])).join('  /  '));
+          note(card,'선물 '+amount(r.futures,k)+' · 업비트 '+amount(r.upbit,'KR'));
+        });
+        note(root,kst(x.rows[0].at)+' 집계 · 배수는 최근 24시간 현물 거래대금과 직전 UTC 마감 20일 일평균 비교. 7·30·90일은 직전 같은 기간 대비. 선물과 업비트는 참고용이며 —는 자료 부족.');
+        return;
+      }
+      const rows=x.rows,periods=[1,5,20,60,120,250];
+      const bar=add(root,'div',null,'fbar');
+      note(bar,x.date+' 마감 · '+rows.length+'개 테마 · '+x.count+'/'+x.expected+'종목 · 추정 거래대금 '+amount(x.total,k));
+      const buttons=add(bar,'div',null,'ftabs'), body=add(root,'div');
+      const render=i=>{
+        body.replaceChildren();
+        const valid=rows.filter(r=>r.shareDelta[i]!=null).sort((a,b)=>b.shareDelta[i]-a.shareDelta[i]);
+        const lead=valid[0],w=periods[i]+'일';
+        if(!lead){note(body,'이 기간은 비교 이력이 부족합니다.');return}
+        const status=r=>r.change[i]>0?(r.other[i]<0?'선택적 쏠림':'동반 증가'):'비중만 상승';
+        const rising=valid.filter(r=>r.shareDelta[i]>0);
+        add(body,'div',w+' 평균 · 표본 전체 '+num(x.market[i])+'  /  '+lead.name+' '+num(lead.change[i])+'  /  나머지 '+num(lead.other[i])+'  ·  '+(rising.length?status(lead):'변화 없음'),'ftext');
+        const cards=add(body,'div',null,'fcards');
+        rising.slice(0,3).forEach((r,idx)=>{
+          const card=add(cards,'div',null,'fcard');
+          note(card,(idx+1)+'위  ·  '+status(r));
+          add(card,'strong',r.name+'  '+num(r.shareDelta[i],'%p'),'fnum');
+          note(card,'거래대금 '+num(r.change[i])+' · 나머지 '+num(r.other[i]));
+          note(card,'최근일 대표 '+r.lead+' · 테마 '+amount(r.amount,k)+' · 비중 '+fmt(r.share,2)+'%');
+          note(card,r.change[1]==null?'5일 비교 자료 부족':'최근 5일 증가 '+r.breadth+'/'+r.coverage[1]+'종목 · 직전 5일 평균 상회 '+r.days+'일');
+        });
+        note(body,'직전 '+w+' 대비 거래대금 점유율 상승 순서 · 표본 내 추정치이며 순매수액과 다릅니다.');
+        const more=fold(body,'다시 늘어난 테마 · 거래 위축 TOP 5');more.open=window.innerWidth>730;const lists=add(more,'div',null,'flist');
+        function list(title,items,idx){
+          const box=add(lists,'div');add(box,'h3',title);
+          if(!items.length)note(box,'해당 테마 없음');
+          for(const r of items.slice(0,5)){
+            const item=add(box,'div',null,'frow');add(item,'span',r.name+' · '+r.lead);
+            add(item,'span',num(r.shareDelta[idx],'%p'),r.shareDelta[idx]>0?'fnum':'fdown');
+          }
+        }
+        list('다시 늘어난 테마 · 5일',rows.filter(r=>r.change[1]>0&&r.shareDelta[1]>0&&r.shareDelta[3]!=null&&r.shareDelta[3]<0&&r.days>=3),1);
+        list('거래대금·비중 동반 감소 · '+w,valid.filter(r=>r.change[i]<0&&r.shareDelta[i]<0).reverse(),i);
+        if(x.scan?.names?.length){
+          const sc=x.scan;note(body,'국내 테마 밖 거래 상위 · 네이버 '+fmt(sc.n,0)+'종목 확인');
+          add(body,'div',sc.names.map(([n,v])=>n+' '+amount(v,k)).join('  ·  '),'ftext');
+          if(sc.jumps.length)note(body,'거래 급증 · '+sc.jumps.map(([n,v])=>n+' '+v+'배').join(' · '));
+        }
+      };
+      menu(buttons,periods.map((v,i)=>[i,v+'일']),1,render);render(1);
+      const heat=fold(root,'전체 테마 · 단기와 중장기 비교');
+      note(heat,'직전 같은 기간 대비 거래대금 변화율(%) · 청록 증가 / 분홍 감소 · — 비교 불가');
+      const grid=add(heat,'div',null,'fheat');
+      for(const h of ['테마',...periods.map(n=>n+'일')])add(grid,'div',h,'fcell');
+      for(const r of rows){
+        const cell=add(grid,'div',r.name,'fcell');add(cell,'small',r.state);
+        r.change.forEach(v=>{
+          const c=add(grid,'div',v==null?'—':(v>0?'+':'')+Math.round(v),'fcell');
+          if(v!=null)c.style.background='rgba('+(v>=0?'31,183,151,':'213,75,102,')+Math.min(.74,.08+Math.abs(v)/115)+')';
+        });
+      }
+      const members=fold(heat,'테마별 대표 종목');
+      rows.forEach(r=>note(members,r.name+' · '+r.leaders.join(' / ')));
+      const chart=fold(root,'거래대금 점유율 추이 · 최대 5년');
+      note(chart,'최근일 거래대금 상위 5개 테마와 기타 · 최근 60거래일은 일별, 이전은 주별 · 상장·자료 유무에 따라 과거 표본 수가 달라집니다.');
+      const range=add(chart,'div',null,'ftabs'),plotBox=add(chart,'div',null,'fplot');
+      let months=12;
+      function paint(){
+        if(!chart.open)return;
+        const from=new Date(x.date);from.setUTCMonth(from.getUTCMonth()-months);
+        const points=x.chart.filter(p=>p[0]>=from.toISOString().slice(0,10));
+        if(!window.Plotly||!points.length){plotBox.textContent='차트를 불러오지 못했습니다.';return}
+        const traces=[...x.series,'기타'].map((name,j)=>({name,x:points.map(p=>p[0]),y:points.map(p=>j===5?Math.max(0,100-p.slice(1).reduce((a,b)=>a+b,0)):p[j+1]),type:'scatter',mode:'lines',stackgroup:'one',line:{width:1,color:['#38cbb1','#639ff9','#f8ba60','#ba90ff','#f47e91','#425975'][j]},hovertemplate:'%{y:.1f}%<extra>'+name+'</extra>'}));
+        Plotly.react(plotBox,traces,{autosize:true,margin:{l:39,r:8,t:6,b:36},font:{color:'#acc3dd',size:10},paper_bgcolor:'transparent',plot_bgcolor:'transparent',showlegend:false,yaxis:{range:[0,100],ticksuffix:'%',fixedrange:true},xaxis:{type:'date',nticks:4,fixedrange:true},hovermode:'x unified'},{displayModeBar:false,responsive:true});
+      }
+      menu(range,[[1,'1개월'],[3,'3개월'],[6,'6개월'],[12,'1년'],[36,'3년'],[60,'5년']],12,n=>{months=n;paint()});
+      const legend=add(chart,'div',null,'flegend');[...x.series,'기타'].forEach((name,i)=>add(legend,'span','● '+name).style.color=['#38cbb1','#639ff9','#f8ba60','#ba90ff','#f47e91','#9bb0c8'][i]);
+      chart.ontoggle=paint;
+      note(heat,'종가 × 거래량 추정 · '+(k==='US'?'Yahoo Finance':'네이버증권 · Yahoo Finance')+' · 다시 늘어난 테마는 60일 비중 하락 후 5일 거래대금과 비중이 함께 증가한 경우입니다.');
+      if(x.missing.length)note(root,'최근일 누락 · '+x.missing.join(', '));
+    }
+    menu(tabs,[['US','미국'],['KR','한국'],['coin','코인']],'US',draw);draw('US');
+  }
+  load('./public_dashboard.json').then(d=>{snapshot=d;try{flowView(d.turnover)}catch(e){console.error(e);if($('flow-body'))$('flow-body').textContent='거래대금 자료 확인 필요'}checkpoints(d);signals(d.bottom);activityHistory(d.bottom.activity||{});market(d);cycles(d);}).catch(()=>{$('updated').textContent='공개용 자료를 불러오지 못했어. 새로고침 후 확인해.';});
   load('./news.json').then(d=>{const box=$('news-items');box.replaceChildren();$('news-time').textContent=Number(d.date.slice(5,7))+'월 '+Number(d.date.slice(8,10))+'일 이슈 정리';(d.items||[]).forEach((x,i)=>{const card=el('article',null,'checkpoint');card.append(el('strong',(i+1)+'. '+x.title));(x.sentences||[]).forEach(t=>card.append(el('p',t)));(x.sources||[]).forEach(s=>card.append(link(s.label,s.url)));box.append(card);});}).catch(()=>{});
   load('../fed-liquidity/data.json').then(d=>{const keys=[['WALCL','총자산'],['WTREGEN','TGA'],['RRPONTSYD','ON RRP'],['WRESBAL','지급준비금'],['net','순유동성']];plot('chart',keys.map(([key,name])=>({name,x:d.rows.map(r=>r.date),y:d.rows.map(r=>r[key]),mode:'lines'})),'조 달러');const render=all=>{$('liqrows').replaceChildren();(all?d.rows.slice().reverse():d.rows.slice(-3).reverse()).forEach(r=>{const tr=el('tr');tr.append(el('td',r.date));keys.forEach(([key])=>tr.append(el('td',fmt(r[key],3))));$('liqrows').append(tr);});};render(false);let all=false;$('toggle-liquidity').onclick=()=>{all=!all;render(all);$('toggle-liquidity').textContent=all?'최근 3주만 보기':'이전 주간 수치 펼치기';};$('liqdate').textContent='최근 주간 관측 '+(d.rows.at(-1)?.date||'—');}).catch(()=>{});
   $('showallsectors').onclick=()=>{allSectors=!allSectors;renderSectors();};
   document.querySelectorAll('[data-table-toggle]').forEach(b=>b.onclick=()=>{$(b.dataset.tableToggle).classList.toggle('show-details');});
 })();
+
 
