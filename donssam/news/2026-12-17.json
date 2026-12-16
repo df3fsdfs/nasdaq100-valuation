@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "cutoff_at": "2026-12-17T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미·중 반도체 수출 논의, 반도체지수 6% 상승",
+      "sentences": [
+        "중국 외교부는 트럼프 대통령이 시진핑 주석에게 미국산 반도체를 중국에 더 수출할 의향을 밝혔다고 전했어.",
+        "구체적인 수출 허용 품목이나 물량은 발표되지 않았어.",
+        "미국 정규장에서 필라델피아 반도체지수는 6%, 엔비디아는 3.4% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "중국 외교부",
+          "url": "https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml"
+        },
+        {
+          "label": "AP 회담 보도",
+          "url": "https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "title": "애플·마이크론, 85억 달러 규모 메모리 협력",
+      "sentences": [
+        "애플과 마이크론이 애플 자체 5G 모뎀에 들어갈 메모리를 미국에서 생산하기로 했어.",
+        "약 85억 달러 규모의 약정에 버지니아 공장 제품 구매가 포함됐고 생산은 2028년부터 시작할 계획이야.",
+        "마이크론은 정규장에서 7.9% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "마이크론 공식 발표",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "title": "제이빌, 연간 매출 전망 상향에 21% 급등",
+      "sentences": [
+        "전자제품 위탁생산업체 제이빌이 2027회계연도 매출 전망을 504억 달러로 높였어.",
+        "AI 관련 매출은 전년보다 92% 늘어난 276억 달러로 예상했어.",
+        "주가는 정규장에서 21% 올라 S&P 500 종목 중 상승률 1위였어."
+      ],
+      "sources": [
+        {
+          "label": "제이빌 실적 발표",
+          "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "title": "미국 소매판매 보합, 주유소 매출은 감소",
+      "sentences": [
+        "미국 11월 소매·외식 매출은 전월과 같았어.",
+        "주유소 매출은 5.3% 줄었지만 자동차·휘발유·건축자재·외식을 뺀 매출은 0.7% 늘어 10월 증가율 0.4%를 웃돌았어."
+      ],
+      "sources": [
+        {
+          "label": "미 인구조사국",
+          "url": "https://www.census.gov/retail/marts/www/marts_current.pdf?os=httpwww.bing.com#page=1"
+        },
+        {
+          "label": "Reuters 미국 소비",
+          "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "title": "미국 원유 재고 예상 밖 감소, 유가 반등",
+      "sentences": [
+        "지난주 미국 원유 재고는 86만 배럴 늘 거란 로이터 조사와 달리 210만 배럴 줄었어.",
+        "중동에서 유조선 피격 소식도 전해졌고 브렌트유 선물은 3.62% 오른 배럴당 86.18달러에 마감했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 국제유가",
+          "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+        }
+      ]
+    }
+  ]
+}

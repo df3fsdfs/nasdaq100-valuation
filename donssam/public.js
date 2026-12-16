@@ -128,7 +128,7 @@
     }
     const activity=$('signal-activity');activity.replaceChildren();
     for(const [symbol,x] of Object.entries(d.activity||{})){
-      const card=el('div',null,'checkpoint '+(x.active?'activity-highlight':''));card.append(el('strong',symbol+' 바닥관찰지수'),el('div',fmt(x.score)+'점','fear-number'),el('p','이전 '+(x.mean_n||0)+'거래일 평균 '+fmt(x.mean_score)+'점'),el('small',x.date+' 관측 · 평균 구간 '+(x.mean_start||'—')+'~'+(x.mean_end||'—')));activity.append(card);
+      const card=el('div',null,'checkpoint '+(x.active?'activity-highlight':''));card.append(el('strong',symbol+' 바닥관찰지수'),el('div',fmt(x.score)+'점','fear-number'),el('p','이전 '+(x.mean_n||0)+'거래일 평균 '+fmt(x.mean_score)+'점'),el('small',x.date+' 관측 · 평균 구간 '+(x.mean_start||'—')+'~'+(x.mean_end||'—')));card.append(el('p',x.mean20_n===20&&x.mean20!=null?'직전 20거래일 평균 '+fmt(x.mean20)+'점':'20거래일 평균 · 관측 부족 ('+(x.mean20_n||0)+'/20)'));if(x.mean20_start)card.append(el('small',x.mean20_start+'~'+x.mean20_end));activity.append(card);
     }
   }
   function tableRows(rows,id,isStock=false){
