@@ -1,93 +1,97 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
-  "cutoff_at": "2026-12-17T07:00:00+09:00",
+  "date": "2026-12-18",
+  "cutoff_at": "2026-12-18T07:00:00+09:00",
   "items": [
     {
-      "title": "미·중 반도체 수출 논의, 반도체지수 6% 상승",
+      "title": "엔비디아 11.9% 급등, 반도체주 이틀째 반등",
       "sentences": [
-        "중국 외교부는 트럼프 대통령이 시진핑 주석에게 미국산 반도체를 중국에 더 수출할 의향을 밝혔다고 전했어.",
-        "구체적인 수출 허용 품목이나 물량은 발표되지 않았어.",
-        "미국 정규장에서 필라델피아 반도체지수는 6%, 엔비디아는 3.4% 올랐어."
+        "미국 정규장에서 엔비디아가 11.9%, 필라델피아 반도체지수가 8.7% 올랐어.",
+        "반도체지수는 이틀간 15.2% 올라 2002년 11월 이후 가장 큰 이틀 상승률을 기록했어.",
+        "S&P 500도 11개 업종이 모두 오르며 3.19% 상승했어."
       ],
       "sources": [
-        {
-          "label": "중국 외교부",
-          "url": "https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml"
-        },
-        {
-          "label": "AP 회담 보도",
-          "url": "https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb"
-        },
         {
           "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+          "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+        },
+        {
+          "label": "AP 종가",
+          "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
         }
       ]
     },
     {
-      "title": "애플·마이크론, 85억 달러 규모 메모리 협력",
+      "title": "마이크론, 사상 최대 매출에도 시간외 약세",
       "sentences": [
-        "애플과 마이크론이 애플 자체 5G 모뎀에 들어갈 메모리를 미국에서 생산하기로 했어.",
-        "약 85억 달러 규모의 약정에 버지니아 공장 제품 구매가 포함됐고 생산은 2028년부터 시작할 계획이야.",
-        "마이크론은 정규장에서 7.9% 올랐어."
+        "장 마감 후 발표한 2027회계연도 1분기 매출은 636억 1천만 달러로 전 분기 542억 3천만 달러를 넘었어.",
+        "다음 분기 매출 전망의 중간값은 680억 달러로 시장 예상치 676억 4천만 달러를 웃돌았어.",
+        "회사는 데이터센터 자금 조달과 소비자 수요를 위험 요인으로 꼽았고 주가는 시간외 거래에서 한때 약 5% 내렸어."
       ],
       "sources": [
         {
-          "label": "마이크론 공식 발표",
-          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+          "label": "마이크론 실적 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/0/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
         },
         {
-          "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+          "label": "Reuters 실적·시간외 거래",
+          "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
         }
       ]
     },
     {
-      "title": "제이빌, 연간 매출 전망 상향에 21% 급등",
+      "title": "중동 유조선 피격, 국제유가 4% 상승",
       "sentences": [
-        "전자제품 위탁생산업체 제이빌이 2027회계연도 매출 전망을 504억 달러로 높였어.",
-        "AI 관련 매출은 전년보다 92% 늘어난 276억 달러로 예상했어.",
-        "주가는 정규장에서 21% 올라 S&P 500 종목 중 상승률 1위였어."
-      ],
-      "sources": [
-        {
-          "label": "제이빌 실적 발표",
-          "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
-        },
-        {
-          "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
-        }
-      ]
-    },
-    {
-      "title": "미국 소매판매 보합, 주유소 매출은 감소",
-      "sentences": [
-        "미국 11월 소매·외식 매출은 전월과 같았어.",
-        "주유소 매출은 5.3% 줄었지만 자동차·휘발유·건축자재·외식을 뺀 매출은 0.7% 늘어 10월 증가율 0.4%를 웃돌았어."
-      ],
-      "sources": [
-        {
-          "label": "미 인구조사국",
-          "url": "https://www.census.gov/retail/marts/www/marts_current.pdf?os=httpwww.bing.com#page=1"
-        },
-        {
-          "label": "Reuters 미국 소비",
-          "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
-        }
-      ]
-    },
-    {
-      "title": "미국 원유 재고 예상 밖 감소, 유가 반등",
-      "sentences": [
-        "지난주 미국 원유 재고는 86만 배럴 늘 거란 로이터 조사와 달리 210만 배럴 줄었어.",
-        "중동에서 유조선 피격 소식도 전해졌고 브렌트유 선물은 3.62% 오른 배럴당 86.18달러에 마감했어."
+        "이라크 바스라항 인근에서 연료를 싣던 유조선 두 척이 드론 공격을 받아 한 척에 불이 났어.",
+        "원유 수송 차질 우려가 커지면서 브렌트유 선물은 4.04% 오른 배럴당 89.66달러, 미국 서부텍사스산 원유는 4.05% 오른 81.51달러에 마감했어."
       ],
       "sources": [
         {
           "label": "Reuters 국제유가",
-          "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+        },
+        {
+          "label": "WSJ 원유 시장",
+          "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
+        }
+      ]
+    },
+    {
+      "title": "미국 신규 실업수당 신청, 예상보다 1만 4천 건 적어",
+      "sentences": [
+        "지난주 미국 신규 실업수당 신청은 18만 1천 건으로 로이터가 집계한 예상치 19만 5천 건을 밑돌았어.",
+        "일부 주가 사이버 공격으로 신청 사이트 운영을 중단해 실제 해고 감소 폭보다 신청 건수가 더 크게 줄었을 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "미 노동부 주간 발표",
+          "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp#page=1"
+        },
+        {
+          "label": "Reuters 고용 동향",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "title": "유럽중앙은행 금리 인상, 영국은 동결",
+      "sentences": [
+        "유럽중앙은행은 23일부터 예금금리를 0.25%포인트 올려 2.75%로 적용하기로 했어.",
+        "영란은행은 5대 4로 기준금리를 4%에 동결했어.",
+        "영국에서도 위원 4명은 0.25%포인트 인상을 지지해 추가 인상 가능성이 남았어."
+      ],
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        },
+        {
+          "label": "영란은행",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+        },
+        {
+          "label": "Reuters 통화정책",
+          "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/"
         }
       ]
     }
