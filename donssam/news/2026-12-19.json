@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "cutoff_at": "2026-12-19T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미국 증시 사흘째 상승, 마이크론은 6.2% 하락",
+      "sentences": [
+        "나스닥은 1.92%, S&P500은 1.46% 오르며 사흘 연속 상승했어.",
+        "S&P500의 11개 업종이 모두 올랐지만, 전날 수요 둔화 위험을 언급한 마이크론은 정규장에서 6.2% 내렸어.",
+        "직전 이틀간 15.2% 뛰었던 필라델피아 반도체지수는 0.1% 오르는 데 그쳤어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "일본은행, 정책금리 1.5%로 인상",
+      "sentences": [
+        "일본은행이 7대 2로 정책금리를 0.25%포인트 올리기로 했어.",
+        "21일부터 적용되는 새 금리는 31년 만에 가장 높은 수준이야.",
+        "인상은 시장 예상과 같았고 엔화는 장중 달러당 160.75엔까지 강세를 보인 뒤 161.7엔으로 되밀렸어."
+      ],
+      "sources": [
+        {
+          "label": "일본은행 통화정책 결정",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+        },
+        {
+          "label": "Reuters 외환시장",
+          "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "뉴욕 연은 총재, 수요발 물가 압력에 추가 긴축 언급",
+      "sentences": [
+        "존 윌리엄스 뉴욕 연은 총재는 물가를 밀어 올리는 요인이 공급 차질에서 수요 쪽으로 옮겨가고 있다고 봤어.",
+        "수요를 억제하려면 금리가 더 높아질 수 있다고 말했지만 인상 시점과 폭은 제시하지 않았어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 윌리엄스 인터뷰",
+          "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "나이키, 중국 매출 부진에 채용·출장 축소",
+      "sentences": [
+        "나이키가 2027회계연도 하반기 채용과 출장을 줄인다고 밝혔어.",
+        "중국 매출이 급감한 데 이어 관세와 북미 배송 지연도 하반기 부담으로 꼽혔어.",
+        "주가는 정규장에서 6.7% 내렸어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 나이키 비용 절감",
+          "url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "미국 소비심리 두 달 연속 개선",
+      "sentences": [
+        "미시간대의 12월 소비심리지수는 56.4로 11월보다 4.9포인트 높아졌어.",
+        "연말 할인으로 내구재를 사기 좋다는 응답이 늘었지만 많은 소비자가 할인 혜택이 오래가진 않을 것으로 봤어."
+      ],
+      "sources": [
+        {
+          "label": "미시간대 소비자 조사",
+          "url": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/"
+        },
+        {
+          "label": "Reuters 미국 증시",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    }
+  ]
+}
