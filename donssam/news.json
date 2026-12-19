@@ -1,85 +1,73 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "cutoff_at": "2026-12-19T07:00:00+09:00",
+  "date": "2026-12-20",
+  "cutoff_at": "2026-12-20T07:00:00+09:00",
   "items": [
     {
-      "title": "미국 증시 사흘째 상승, 마이크론은 6.2% 하락",
+      "title": "미국은 대중 반도체 수출 갈등 조율, 대만은 우회 수출 조사",
       "sentences": [
-        "나스닥은 1.92%, S&P500은 1.46% 오르며 사흘 연속 상승했어.",
-        "S&P500의 11개 업종이 모두 올랐지만, 전날 수요 둔화 위험을 언급한 마이크론은 정규장에서 6.2% 내렸어.",
-        "직전 이틀간 15.2% 뛰었던 필라델피아 반도체지수는 0.1% 오르는 데 그쳤어."
+        "트럼프 대통령은 엔비디아의 고성능 칩을 중국에 수출하는 문제를 두고 충돌한 상무·재무장관이 이견을 조율했다고 밝혔어.",
+        "대만 경제부는 미국의 수출 통제 명단에 오른 자국 기업 10곳의 수출 기록을 분석하고 현장을 조사하기로 했어.",
+        "트럼프의 발언에 수출 허가 기준을 바꾼다는 내용은 없었어."
       ],
       "sources": [
         {
-          "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
-        }
-      ]
-    },
-    {
-      "title": "일본은행, 정책금리 1.5%로 인상",
-      "sentences": [
-        "일본은행이 7대 2로 정책금리를 0.25%포인트 올리기로 했어.",
-        "21일부터 적용되는 새 금리는 31년 만에 가장 높은 수준이야.",
-        "인상은 시장 예상과 같았고 엔화는 장중 달러당 160.75엔까지 강세를 보인 뒤 161.7엔으로 되밀렸어."
-      ],
-      "sources": [
-        {
-          "label": "일본은행 통화정책 결정",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+          "label": "Reuters 미국 반도체 수출 정책",
+          "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
         },
         {
-          "label": "Reuters 외환시장",
-          "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/"
+          "label": "Reuters 대만 경제부 조사",
+          "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
         }
       ]
     },
     {
-      "title": "뉴욕 연은 총재, 수요발 물가 압력에 추가 긴축 언급",
+      "title": "예멘 후티, 사우디 홍해 항구 공격 경고",
       "sentences": [
-        "존 윌리엄스 뉴욕 연은 총재는 물가를 밀어 올리는 요인이 공급 차질에서 수요 쪽으로 옮겨가고 있다고 봤어.",
-        "수요를 억제하려면 금리가 더 높아질 수 있다고 말했지만 인상 시점과 폭은 제시하지 않았어."
+        "사우디 주도 연합군이 예멘 라스이사 항구로 물자를 운반하던 선박 3척을 상대로 작전을 벌였다고 밝혔어.",
+        "후티는 사우디 홍해 항구를 공격하겠다며 선사에 선박을 빼라고 경고했어.",
+        "실제 운항이 중단되면 원유 운송 비용이 늘 수 있어."
       ],
       "sources": [
         {
-          "label": "Reuters 윌리엄스 인터뷰",
-          "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/"
+          "label": "Reuters 홍해 항만",
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
         }
       ]
     },
     {
-      "title": "나이키, 중국 매출 부진에 채용·출장 축소",
+      "title": "미국, 이스라엘에 약 70억 달러 무기 판매 추진",
       "sentences": [
-        "나이키가 2027회계연도 하반기 채용과 출장을 줄인다고 밝혔어.",
-        "중국 매출이 급감한 데 이어 관세와 북미 배송 지연도 하반기 부담으로 꼽혔어.",
-        "주가는 정규장에서 6.7% 내렸어."
+        "미 국무부가 이스라엘에 무기를 판매하는 계획을 의회에 통보했어.",
+        "공격용 무기 약 60억 달러와 방어용 요격미사일 약 10억 달러가 포함됐어.",
+        "미 상원 외교위원회 민주당 간사인 진 섀힌은 공격용 무기 판매에 반대했어."
       ],
       "sources": [
         {
-          "label": "Reuters 나이키 비용 절감",
-          "url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/"
+          "label": "Reuters 이스라엘 무기 판매",
+          "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/"
         },
         {
-          "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+          "label": "미 상원 외교위원회 성명",
+          "url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-state-departments-6-billion-offensive-weapons-sale-to-israel-despite-congressional-objections"
         }
       ]
     },
     {
-      "title": "미국 소비심리 두 달 연속 개선",
+      "title": "비트코인, 주말에 4만 7천 달러 회복",
       "sentences": [
-        "미시간대의 12월 소비심리지수는 56.4로 11월보다 4.9포인트 높아졌어.",
-        "연말 할인으로 내구재를 사기 좋다는 응답이 늘었지만 많은 소비자가 할인 혜택이 오래가진 않을 것으로 봤어."
+        "비트코인은 미국 동부시간 19일 오전 8시 45분 코인베이스에서 4만 7,266달러에 거래됐어.",
+        "같은 날 오전 한때 4만 7,437달러까지 올랐어.",
+        "미국 증시가 쉬는 주말이라 비트코인 관련주의 정규장 반응은 아직 나오지 않았어."
       ],
       "sources": [
         {
-          "label": "미시간대 소비자 조사",
-          "url": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/"
+          "label": "Bitcoin.com 코인베이스 시세",
+          "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
         },
         {
-          "label": "Reuters 미국 증시",
-          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+          "label": "FinanceFeeds 비트코인 시세",
+          "url": "https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/"
         }
       ]
     }
