@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "cutoff_at": "2026-12-22T07:00:00+09:00",
+  "items": [
+    {
+      "title": "알파벳·메타 강세, 반도체는 약세",
+      "sentences": [
+        "S&P500은 0.66%, 나스닥 종합지수는 0.52% 올랐어.",
+        "알파벳과 메타가 각각 2.7%, 1.4% 오르면서 통신서비스 업종은 1.95% 상승했어.",
+        "필라델피아 반도체지수는 0.7% 내렸지만 브로드컴은 2.4% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 하락",
+      "sentences": [
+        "앤트로픽이 미국 정규장 개장 전 나스닥100에 편입됐어.",
+        "첫날 주가는 4.2% 하락해 나스닥 종합지수와 반대로 움직였어."
+      ],
+      "sources": [
+        {
+          "label": "나스닥 지수 정기 변경 공지",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+        },
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "title": "아마존이 개발비 지원하는 소형원전 사업",
+      "sentences": [
+        "비스트라와 엑스에너지가 소형모듈원전 12기, 총 960MW 규모의 발전소를 공동 개발하기로 했어.",
+        "아마존이 개발비를 지원하고 최종 투자 결정은 아직 남아 있어.",
+        "비스트라는 6.5%, 엑스에너지는 9.2% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "비스트라 공식 발표",
+          "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+        },
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "title": "중동 공급 차질 우려에 브렌트유 90달러대",
+      "sentences": [
+        "중동 유조선과 사우디 에너지 시설 피격으로 공급 차질 우려가 이어졌어.",
+        "브렌트유 선물은 장중 하락했다가 0.66% 오른 배럴당 90.61달러에 마감했어.",
+        "고유가가 이어지면 항공사의 연료비 부담이 커질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 원유 선물 마감",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "title": "미네랄리스 고혈압 치료제 미국 승인",
+      "sentences": [
+        "미네랄리스가 기존 약으로 혈압이 충분히 조절되지 않는 성인을 위한 병용 치료제 로힙토의 미국 FDA 승인을 발표했어.",
+        "회사는 내년 1월 초 미국 출시를 예상했고 주가는 8.2% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "미네랄리스 공식 발표",
+          "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+        },
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    }
+  ]
+}
