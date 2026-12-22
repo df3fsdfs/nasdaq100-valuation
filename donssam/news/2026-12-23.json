@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "cutoff_at": "2026-12-23T07:00:00+09:00",
+  "items": [
+    {
+      "title": "반도체 수출 규제안 통과와 엔비디아 신용등급 강등",
+      "sentences": [
+        "미 하원을 통과한 법안에 대통령이 서명하면 기업은 첨단 칩의 유통 경로를 더 엄격하게 추적해야 해.",
+        "같은 날 S&P는 엔비디아의 내부 관리 문제를 지적하며 신용등급을 AA에서 AA-로 한 단계 낮췄어.",
+        "정규장에서 엔비디아는 4.6%, AMD는 5.8% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        },
+        {
+          "label": "Reuters 엔비디아 신용등급",
+          "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+        }
+      ]
+    },
+    {
+      "title": "중동 에너지 시설 공격 소식에 유가 급등",
+      "sentences": [
+        "예멘 후티 반군은 사우디 에너지 시설을 공격했다고 밝혔고, 이란 혁명수비대는 호르무즈 해협에서 유조선 네 척에 불이 났다고 전했어.",
+        "브렌트유 선물은 3.6% 오른 배럴당 93.90달러, 미국 서부텍사스산 원유 선물은 3.3% 오른 84.34달러에 마감했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters 국제유가",
+          "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "title": "미국 소비자신뢰지수, 11월 상승분 대부분 반납",
+      "sentences": [
+        "콘퍼런스보드의 12월 소비자신뢰지수는 92.2로 전월보다 10.2포인트 떨어졌어.",
+        "일자리 전망이 나빠진 가운데 소비 심리 위축이 실제 지출 감소로 이어지면 의류나 가전처럼 구매를 미룰 수 있는 품목이 영향을 받을 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "콘퍼런스보드",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/?ftag=YHF4eb9d17"
+        },
+        {
+          "label": "AP 소비자신뢰지수",
+          "url": "https://abcnews.com/Business/wireStory/us-consumer-confidence-slumps-month-anxiety-inflation-job-139121538"
+        }
+      ]
+    },
+    {
+      "title": "길리어드 다발골수종 치료제 신속 승인",
+      "sentences": [
+        "미국 FDA가 세 차례 이상 치료를 받은 뒤에도 병이 재발하거나 치료에 반응하지 않는 성인 환자에게 길리어드의 CAR-T 치료제 사용을 허가했어.",
+        "승인 유지에는 후속 시험에서 치료 효과를 입증하는 조건이 붙을 수 있어.",
+        "길리어드 주가는 정규장에서 3.8% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "길리어드 발표",
+          "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+        },
+        {
+          "label": "Reuters 미국 증시 마감",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "title": "페이첵스, 인사 대행·보험 매출 11% 증가",
+      "sentences": [
+        "미국 급여 처리업체 페이첵스의 2027회계연도 2분기 매출은 전년 동기보다 4% 늘어난 16억2,600만 달러였어.",
+        "인사 대행·보험 부문은 11% 성장해 회사 전체 매출보다 빠르게 늘었어.",
+        "조정 희석 주당순이익은 1.26달러에서 1.30달러로 늘었어."
+      ],
+      "sources": [
+        {
+          "label": "페이첵스 실적 공시",
+          "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/payx-ex99_1.htm"
+        },
+        {
+          "label": "Benzinga 실적 보도",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64373794/nasdaq-down-300-points-paychex-shares-gain-after-upbeat-earnings"
+        }
+      ]
+    }
+  ]
+}
