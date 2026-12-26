@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "cutoff_at": "2026-12-27T07:00:00+09:00",
+  "items": [
+    {
+      "title": "비트코인, 두 시간 사이 2.8% 하락",
+      "sentences": [
+        "코인베이스에서 비트코인이 한국시간 26일 오전 11시대 5만 106달러에서 오후 1시대 4만 8,705달러까지 밀렸어.",
+        "27일 오전 6시대 마지막 거래가는 4만 9,185달러로 낙폭을 일부 만회했어."
+      ],
+      "sources": [
+        {
+          "label": "Coinbase BTC-USD",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T22:00:00Z&end=2026-12-26T22:00:00Z"
+        },
+        {
+          "label": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
+        }
+      ]
+    },
+    {
+      "title": "이란, 호르무즈 해협 유조선 화재 추가 발표",
+      "sentences": [
+        "이란 해군은 26일 새벽 호르무즈 해협 동쪽에서 유조선 한 척이 기뢰에 부딪혀 불이 났다고 밝혔어.",
+        "선박 운항이 더 제한되면 원유 운송비와 보험료가 오를 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "신화통신 · The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day"
+        }
+      ]
+    },
+    {
+      "title": "러시아, 성탄절 휴전 종료 직후 키이우 공습",
+      "sentences": [
+        "휴전이 끝난 지 약 한 시간 만에 러시아가 미사일과 드론으로 키이우를 공격해 정전이 발생했어.",
+        "우크라이나 대통령은 연말에 대규모 추가 공습이 있을 수 있다고 경고했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+        },
+        {
+          "label": "우크라이나 대통령실",
+          "url": "https://www.president.gov.ua/en/videos/rozvidniki-gur-zdobuli-chitku-informaciyu-pro-pidgotovku-ros-9073"
+        }
+      ]
+    },
+    {
+      "title": "사우디 수도에서 미사일 요격 잔해로 2명 사망",
+      "sentences": [
+        "사우디 주도 연합군은 리야드 상공에서 순항미사일을 요격했다고 밝혔어.",
+        "이런 공격으로 리야드에서 사망자가 나온 건 10월 이후 처음이야."
+      ],
+      "sources": [
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818"
+        }
+      ]
+    },
+    {
+      "title": "미국 동부 겨울 폭풍에 항공편 차질",
+      "sentences": [
+        "미 동부시간 26일 오후 1시 42분 보도 기준으로 미국 항공편 3,478편이 지연되고 287편이 취소됐어.",
+        "뉴욕 일대에 지연이 집중돼 이곳을 거점으로 둔 유나이티드와 델타 등의 운항에 부담이 커졌어."
+      ],
+      "sources": [
+        {
+          "label": "TravelPulse · FlightAware",
+          "url": "https://www.travelpulse.com/news/impacting-travel/weather-continues-to-impact-holiday-travel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,84 +1,78 @@
 {
   "schema_version": 1,
-  "date": "2026-12-24",
-  "cutoff_at": "2026-12-24T07:00:00+09:00",
+  "date": "2026-12-27",
+  "cutoff_at": "2026-12-27T07:00:00+09:00",
   "items": [
     {
-      "title": "트럼프, 대중 수출 제한은 최첨단 칩에만",
+      "title": "비트코인, 두 시간 사이 2.8% 하락",
       "sentences": [
-        "트럼프는 엔비디아 블랙웰과 향후 나올 최상위 칩만 중국 판매를 제한하자는 입장을 밝혔어.",
-        "수출 규제 법안에 서명할지는 확답하지 않았어.",
-        "정규장에서 엔비디아는 4.4%, 브로드컴은 2.8% 올랐어."
+        "코인베이스에서 비트코인이 한국시간 26일 오전 11시대 5만 106달러에서 오후 1시대 4만 8,705달러까지 밀렸어.",
+        "27일 오전 6시대 마지막 거래가는 4만 9,185달러로 낙폭을 일부 만회했어."
       ],
       "sources": [
         {
-          "label": "Reuters 반도체 수출 규제",
-          "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+          "label": "Coinbase BTC-USD",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T22:00:00Z&end=2026-12-26T22:00:00Z"
         },
         {
-          "label": "Reuters 미국 증시 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+          "label": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
         }
       ]
     },
     {
-      "title": "미국 물가, 한 달 전보다 상승폭 둔화",
+      "title": "이란, 호르무즈 해협 유조선 화재 추가 발표",
       "sentences": [
-        "11월 미국 개인소비지출 물가지수는 전월 대비 0.1% 올라 10월의 0.3%보다 상승폭이 줄었어.",
-        "반면 식품과 에너지를 뺀 근원 물가의 전년 동월 대비 상승률은 3.3%에서 3.4%로 높아졌어."
+        "이란 해군은 26일 새벽 호르무즈 해협 동쪽에서 유조선 한 척이 기뢰에 부딪혀 불이 났다고 밝혔어.",
+        "선박 운항이 더 제한되면 원유 운송비와 보험료가 오를 수 있어."
       ],
       "sources": [
         {
-          "label": "미국 경제분석국 근원 PCE",
-          "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
+          "label": "신화통신 · The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day"
+        }
+      ]
+    },
+    {
+      "title": "러시아, 성탄절 휴전 종료 직후 키이우 공습",
+      "sentences": [
+        "휴전이 끝난 지 약 한 시간 만에 러시아가 미사일과 드론으로 키이우를 공격해 정전이 발생했어.",
+        "우크라이나 대통령은 연말에 대규모 추가 공습이 있을 수 있다고 경고했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
         },
         {
-          "label": "Reuters 미국 물가",
-          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+          "label": "우크라이나 대통령실",
+          "url": "https://www.president.gov.ua/en/videos/rozvidniki-gur-zdobuli-chitku-informaciyu-pro-pidgotovku-ros-9073"
         }
       ]
     },
     {
-      "title": "미·중, 부산 무역 합의 6개월 연장",
+      "title": "사우디 수도에서 미사일 요격 잔해로 2명 사망",
       "sentences": [
-        "미국 재무부와 무역대표부는 중국과 부산 무역 합의를 내년 7월 10일까지 연장하기로 했다고 밝혔어.",
-        "양국을 오가는 상품을 취급하는 기업들은 합의 만료에 따른 거래 조건 변경 부담을 당분간 덜게 됐어."
+        "사우디 주도 연합군은 리야드 상공에서 순항미사일을 요격했다고 밝혔어.",
+        "이런 공격으로 리야드에서 사망자가 나온 건 10월 이후 처음이야."
       ],
       "sources": [
         {
-          "label": "Reuters 부산 무역 합의 연장",
-          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+          "label": "AP",
+          "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818"
         }
       ]
     },
     {
-      "title": "중국, 희토류 수출 규제 확대 검토",
+      "title": "미국 동부 겨울 폭풍에 항공편 차질",
       "sentences": [
-        "로이터는 미국의 반도체 수출 규제안이 법으로 확정되면 중국이 희토류 수출을 더 제한하는 방안을 검토 중이라고 보도했어.",
-        "중국산 희토류가 들어간 해외 반도체 장비도 검토 대상이야.",
-        "미국 증시에서 크리티컬 메탈스는 14% 올랐어."
+        "미 동부시간 26일 오후 1시 42분 보도 기준으로 미국 항공편 3,478편이 지연되고 287편이 취소됐어.",
+        "뉴욕 일대에 지연이 집중돼 이곳을 거점으로 둔 유나이티드와 델타 등의 운항에 부담이 커졌어."
       ],
       "sources": [
         {
-          "label": "Reuters 희토류 수출 규제 검토",
-          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
-        },
-        {
-          "label": "Reuters 미국 증시 마감",
-          "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
-        }
-      ]
-    },
-    {
-      "title": "이란 군사작전 우려 완화에 유가 하락",
-      "sentences": [
-        "트럼프는 당장 이란을 상대로 군사작전을 벌일 계획이 없다고 밝혔어.",
-        "브렌트유 선물은 3.46% 내린 배럴당 90.65달러, 서부텍사스산 원유 선물은 3.62% 내린 81.29달러에 마감했어."
-      ],
-      "sources": [
-        {
-          "label": "Reuters 국제유가",
-          "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+          "label": "TravelPulse · FlightAware",
+          "url": "https://www.travelpulse.com/news/impacting-travel/weather-continues-to-impact-holiday-travel"
         }
       ]
     }

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "cutoff_at": "2026-12-25T07:00:00+09:00",
+  "items": [
+    {
+      "title": "트럼프, 대중 AI 칩 수출 규제안 서명 예고",
+      "sentences": [
+        "어제까지만 해도 확답을 피하던 트럼프가 중국의 미국산 첨단 AI 칩과 제조 장비 구매를 제한하는 법안에 서명하겠다고 밝혔어.",
+        "중국은 법안 처리를 멈추지 않으면 대응하겠다고 경고했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "title": "미국 증시, 거래량 줄어든 조기 폐장일에 상승",
+      "sentences": [
+        "다우는 0.86%, S&P500은 0.71%, 나스닥 종합은 0.63% 올랐어.",
+        "평소보다 세 시간 일찍 장을 마쳐 미국 증시 거래량은 104억 2천만 주로 최근 20거래일 평균 186억 주를 밑돌았어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters · MarketScreener",
+          "url": "https://ca.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+        },
+        {
+          "label": "NYSE",
+          "url": "https://www.nyse.com/trade/hours-calendars?os=a"
+        }
+      ]
+    },
+    {
+      "title": "비트코인 4만 9천 달러 돌파, 스트래티지 강세",
+      "sentences": [
+        "비트코인이 장중 4만 9천 달러를 넘어섰어.",
+        "미국 정규장에서 비트코인을 대량 보유한 스트래티지는 7.3%, 거래소 코인베이스는 3.6% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+        }
+      ]
+    },
+    {
+      "title": "일본, 5년간 성장산업에 정부 지출 38조 엔 계획",
+      "sentences": [
+        "일본 정부가 AI와 반도체 등을 키우기 위해 내년 4월부터 5년간 약 38조 엔을 투입하는 계획을 공개했어.",
+        "민간까지 합친 투자 목표는 160조 엔이야."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "title": "러시아·우크라이나, 성탄절 48시간 휴전 시작",
+      "sentences": [
+        "양측은 휴전 첫날부터 서로 약속을 어겼다고 주장했어.",
+        "우크라이나는 2주로 연장하자고 제안했지만 러시아가 받아들이지 않아 전력 시설이 다시 공격받을 위험은 남아 있어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+        }
+      ]
+    }
+  ]
+}
