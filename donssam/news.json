@@ -1,82 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2026-12-28",
-  "cutoff_at": "2026-12-28T07:00:00+09:00",
+  "date": "2026-12-29",
+  "cutoff_at": "2026-12-29T07:00:00+09:00",
   "items": [
     {
-      "title": "트럼프, 대중 반도체 수출 규제법 서명 입장 번복",
+      "title": "미국, 쿠바 수도 공습…크루즈주 하락",
       "sentences": [
-        "트럼프가 중국에 대한 AI 반도체 수출 규제를 강화하는 법안에 서명하겠다는 입장을 뒤집었어.",
-        "다만 법안 진행은 허용하겠다고 밝혀 미국 반도체 업체들의 중국 판매 제한이 풀린 건 아니야."
+        "미국이 쿠바 아바나의 군사시설을 공습했어.",
+        "카리브해 여행 수요에 대한 우려가 커지면서 노르웨지안크루즈는 3.0%, 로열캐리비안은 2.3%, 카니발은 1.9% 하락했어."
       ],
       "sources": [
         {
-          "label": "Axios",
-          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
         },
         {
-          "label": "Fox Business",
-          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+          "label": "AP",
+          "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe ; rewritten summary of https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
         }
       ]
     },
     {
-      "title": "사우디 인근 유조선 피격 신고, 아람코 약세",
+      "title": "미국 희토류 관련주 두 자릿수 급등",
       "sentences": [
-        "영국 해사무역기구에 따르면 사우디 주바일에서 북동쪽으로 69해리 떨어진 해역에서 유조선이 발사체에 맞았다는 신고가 들어왔어.",
-        "로이터 보도 당시 사우디 증시는 0.7%, 국영 석유회사 아람코는 0.8% 하락했어."
+        "미국의 대중 AI 반도체 수출 규제를 둘러싼 갈등 속에 크리티컬메탈스는 19.4%, USA레어어스는 13.1% 올랐어.",
+        "중국이 희토류 수출 제한 확대를 검토한다는 보도는 23일에 나왔고, 28일 주가 상승을 새 규제 발표에 따른 반응으로 보긴 어려워."
       ],
       "sources": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
-        }
-      ]
-    },
-    {
-      "title": "중국 공업기업 이익 증가율, 20.1%에서 4.9%로",
-      "sentences": [
-        "중국의 11월 공업기업 이익은 전년 동월보다 4.9% 늘어 10월보다 증가율이 15.2%p 낮아졌어.",
-        "반면 1~11월 컴퓨터·통신·전자장비 제조업 이익은 전년 동기의 두 배로 늘었어."
-      ],
-      "sources": [
-        {
-          "label": "중국 국가통계국",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+          "label": "Reuters 23일 보도",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
         }
       ]
     },
     {
-      "title": "미국, 이란에 직접 협상 제안",
+      "title": "호르무즈 해협 유조선 두 척 피격에도 유가 하락",
       "sentences": [
-        "이란 고위 당국자는 밴스 미국 부통령이 3주 전 직접 협상을 제안했고 이란은 아직 답하지 않았다고 로이터에 밝혔어.",
-        "이란은 원유 수출 제재 해제 등을 호르무즈 해협 통항 제한을 풀기 위한 조건으로 내걸고 있어."
+        "영국 해사무역기구는 오만 인근에서 유조선 두 척이 공격받아 선원 한 명이 다쳤다고 밝혔어.",
+        "미국과 이란의 직접 협상 가능성도 거론된 가운데 브렌트유 선물은 0.7% 하락한 배럴당 90.15달러에 마감했어."
       ],
       "sources": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+          "label": "Reuters 해운",
+          "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
+        },
+        {
+          "label": "Reuters 유가",
+          "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
         }
       ]
     },
     {
-      "title": "중국, 미국 무역장벽 조사 두 건 마무리",
+      "title": "싱가포르, 엔비디아 칩 탑재 서버 이전 혐의로 메가스피드 기소",
       "sentences": [
-        "중국 상무부가 미국의 공급망과 친환경 제품 무역 관련 조사를 마쳤지만 결론은 공개하지 않았어.",
-        "미국과 중국이 무역 휴전을 내년 7월 10일까지 연장한 가운데 중국은 이번 발표에서 추가 규제 품목을 밝히지 않았어."
+        "싱가포르 당국이 서버 576대를 불법으로 넘기려 공모한 혐의로 클라우드 업체 메가스피드를 기소했어.",
+        "서버 가치는 약 1억 6,184만 달러로, 이번 엔비디아 칩 유통 수사에서 기소된 기업은 일곱 곳으로 늘었어."
       ],
       "sources": [
         {
-          "label": "중국 상무부",
-          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html"
+          "label": "싱가포르 경찰",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/"
+          "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "title": "텍사스 제조업 생산 늘었지만 경기 평가는 악화",
+      "sentences": [
+        "댈러스 연은의 12월 제조업 생산지수는 전월보다 16포인트 오른 20.2를 기록했어.",
+        "신규 주문지수는 마이너스 1.0에서 5.1로 반등했지만 기업들이 평가한 전반적인 경기지수는 마이너스 1.9로 떨어졌어."
+      ],
+      "sources": [
+        {
+          "label": "댈러스 연은",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
         }
       ]
     }
