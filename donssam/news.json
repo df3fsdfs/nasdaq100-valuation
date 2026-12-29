@@ -1,86 +1,83 @@
 {
   "schema_version": 1,
-  "date": "2026-12-29",
-  "cutoff_at": "2026-12-29T07:00:00+09:00",
+  "date": "2026-12-30",
+  "cutoff_at": "2026-12-30T07:00:00+09:00",
   "items": [
     {
-      "title": "미국, 쿠바 수도 공습…크루즈주 하락",
+      "title": "구글, 제미나이 코드 유출 공개",
       "sentences": [
-        "미국이 쿠바 아바나의 군사시설을 공습했어.",
-        "카리브해 여행 수요에 대한 우려가 커지면서 노르웨지안크루즈는 3.0%, 로열캐리비안은 2.3%, 카니발은 1.9% 하락했어."
+        "구글은 테스트 환경에서 제미나이 4 모델 두 개의 코드가 유출됐다고 밝혔어.",
+        "고객 정보나 학습 데이터에 접근한 흔적은 없다고 설명했어.",
+        "알파벳은 정규장에서 1.6% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "title": "미 국채 10년물 장중 5.1% 돌파",
+      "sentences": [
+        "미 국채 10년물 금리는 장중 5.105%로 12월 4일 이후 최고치를 기록했어.",
+        "장기금리가 높은 수준에 머물면 미래 이익의 현재 가치가 줄어 성장주에 부담이 될 수 있어."
       ],
       "sources": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "title": "유조선 인근 폭발에도 유가 하락 마감",
+      "sentences": [
+        "이라크 알파우 남쪽 해상에서 유조선 근처에 발사체가 떨어져 폭발했어.",
+        "장중 1% 넘게 올랐던 브렌트유와 미국 서부텍사스산 원유 선물은 각각 0.87%, 1.20% 하락 마감했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "title": "모더나, 특허 합의금 13억 달러 추가 부담 해소",
+      "sentences": [
+        "미국 항소법원 판결로 모더나는 코로나19 백신 특허 합의금 9억 5천만 달러 외에 13억 달러를 더 낼 부담을 덜었어.",
+        "주가는 정규장에서 6.9% 올라 S&P 500 종목 중 상승률 1위를 기록했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/"
         },
         {
           "label": "AP",
-          "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe ; rewritten summary of https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6 ; rewritten summary of https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6"
         }
       ]
     },
     {
-      "title": "미국 희토류 관련주 두 자릿수 급등",
+      "title": "미국 집값, 한 달 만에 하락 전환",
       "sentences": [
-        "미국의 대중 AI 반도체 수출 규제를 둘러싼 갈등 속에 크리티컬메탈스는 19.4%, USA레어어스는 13.1% 올랐어.",
-        "중국이 희토류 수출 제한 확대를 검토한다는 보도는 23일에 나왔고, 28일 주가 상승을 새 규제 발표에 따른 반응으로 보긴 어려워."
+        "미 연방주택금융청의 계절조정 전국 주택가격지수는 9월에 전월 대비 0.1% 올랐다가 10월에 0.6% 하락했어.",
+        "1년 전보다는 1.5% 높아 주택시장 가격 상승세는 연간 기준으로 이어졌어."
       ],
       "sources": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+          "label": "FHFA",
+          "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
         },
         {
-          "label": "Reuters 23일 보도",
-          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
-        }
-      ]
-    },
-    {
-      "title": "호르무즈 해협 유조선 두 척 피격에도 유가 하락",
-      "sentences": [
-        "영국 해사무역기구는 오만 인근에서 유조선 두 척이 공격받아 선원 한 명이 다쳤다고 밝혔어.",
-        "미국과 이란의 직접 협상 가능성도 거론된 가운데 브렌트유 선물은 0.7% 하락한 배럴당 90.15달러에 마감했어."
-      ],
-      "sources": [
-        {
-          "label": "Reuters 해운",
-          "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
-        },
-        {
-          "label": "Reuters 유가",
-          "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
-        }
-      ]
-    },
-    {
-      "title": "싱가포르, 엔비디아 칩 탑재 서버 이전 혐의로 메가스피드 기소",
-      "sentences": [
-        "싱가포르 당국이 서버 576대를 불법으로 넘기려 공모한 혐의로 클라우드 업체 메가스피드를 기소했어.",
-        "서버 가치는 약 1억 6,184만 달러로, 이번 엔비디아 칩 유통 수사에서 기소된 기업은 일곱 곳으로 늘었어."
-      ],
-      "sources": [
-        {
-          "label": "싱가포르 경찰",
-          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/"
-        }
-      ]
-    },
-    {
-      "title": "텍사스 제조업 생산 늘었지만 경기 평가는 악화",
-      "sentences": [
-        "댈러스 연은의 12월 제조업 생산지수는 전월보다 16포인트 오른 20.2를 기록했어.",
-        "신규 주문지수는 마이너스 1.0에서 5.1로 반등했지만 기업들이 평가한 전반적인 경기지수는 마이너스 1.9로 떨어졌어."
-      ],
-      "sources": [
-        {
-          "label": "댈러스 연은",
-          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
+          "label": "FHFA 월간 보고서",
+          "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
         }
       ]
     }
