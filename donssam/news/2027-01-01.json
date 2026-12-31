@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "cutoff_at": "2027-01-01T07:00:00+09:00",
+  "items": [
+    {
+      "title": "미국, 이란 재공습 검토…브렌트유 7.1% 급등",
+      "sentences": [
+        "미국이 이란을 다시 공격하는 방안을 검토한다는 보도가 나왔어.",
+        "트럼프 대통령은 아직 결정하지 않았다고 밝혔어.",
+        "브렌트유 선물은 7.1% 오른 배럴당 90.33달러, 서부텍사스산 원유는 5.9% 오른 80.87달러에 마감했어."
+      ],
+      "sources": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+        }
+      ]
+    },
+    {
+      "title": "미 국채 10년물 5.21%로 상승",
+      "sentences": [
+        "미 국채 10년물 금리는 하루 만에 5.06%에서 5.21%로 0.15%포인트 뛰었어.",
+        "미국 증시의 2026년 마지막 거래일에 다우는 0.88%, S&P 500은 0.90%, 나스닥은 0.96% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 ; rewritten summary of https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "title": "미국 정제구리 관세 발표에 광산주 강세",
+      "sentences": [
+        "미국이 1월 1일부터 수입 정제구리에 15% 관세를 부과한다고 발표했어.",
+        "미국 정규장에서 프리포트맥모란은 12.5%, 서던코퍼는 4.5% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "백악관",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "title": "미국 신규 실업수당 청구 6천 건 증가",
+      "sentences": [
+        "미국의 주간 신규 실업수당 청구는 18만 8천 건으로 전주보다 6천 건 늘었어.",
+        "로이터 예상치 19만 건을 밑돌았지만 일부 주의 전산망이 사이버 공격을 받아 고용 상황을 판단하기 어려워졌어."
+      ],
+      "sources": [
+        {
+          "label": "미 노동부",
+          "url": "https://www.dol.gov/ui/data.pdf"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "title": "중국 제조업, 석 달 연속 위축",
+      "sentences": [
+        "중국의 12월 제조업 구매관리자지수는 49.4에서 49.5로 소폭 올랐지만 석 달째 기준선 50을 밑돌았어.",
+        "대기업은 50.8로 확장 국면에 들어섰지만 중형기업과 소형기업은 각각 48.1과 47.0으로 더 낮아졌어."
+      ],
+      "sources": [
+        {
+          "label": "중국 국가통계국",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+        }
+      ]
+    }
+  ]
+}

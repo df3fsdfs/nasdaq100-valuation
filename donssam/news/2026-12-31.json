@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "cutoff_at": "2026-12-31T07:00:00+09:00",
+  "items": [
+    {
+      "title": "연준, 추가 금리 인상에 무게",
+      "sentences": [
+        "12월 연준 회의록을 보면 참석자 거의 전원이 경제가 예상대로 흘러갈 경우 추가 금리 인상이 적절할 것으로 봤어.",
+        "미국 정규장에서 다우는 0.98%, S&P 500은 0.84%, 나스닥은 0.83% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "연준",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "title": "미국 원유 재고, 예상과 반대로 증가",
+      "sentences": [
+        "미국 상업용 원유 재고는 210만 배럴 줄어들 거란 로이터 설문 예상과 달리 약 496만 배럴 늘었어.",
+        "서부텍사스산 원유 선물은 3.26% 하락한 배럴당 76.36달러에 거래를 마쳤어."
+      ],
+      "sources": [
+        {
+          "label": "EIA",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "title": "스페이스X, 그록 학습에 클로드 사용 의혹",
+      "sentences": [
+        "뉴욕타임스는 스페이스X가 그록의 성능을 높이려고 앤트로픽의 클로드를 몰래 사용했다고 보도했어.",
+        "머스크는 두 회사 간 분쟁으로 접속을 잠시 차단했다가 며칠 만에 복구했다고 밝혔어.",
+        "스페이스X는 정규장에서 2.3% 하락했어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "label": "Reuters 종가",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "title": "앤트로픽 침입 시도 보도와 보안주 강세",
+      "sentences": [
+        "로이터는 앤트로픽이 구글 사례와 비슷한 침입 시도를 막았고 정보가 유출된 정황은 없다고 소식통을 인용해 보도했어.",
+        "기술주가 전반적으로 약세였지만 옥타는 4.8%, 크라우드스트라이크는 3.4% 올랐어."
+      ],
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad ; rewritten summary of https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
+        }
+      ]
+    },
+    {
+      "title": "한국 증시 마지막 거래일, 반도체주 약세",
+      "sentences": [
+        "코스피는 올해 마지막 거래일에 1.16% 하락한 5,177.80으로 마감했어.",
+        "삼성전자는 2.76%, SK하이닉스는 2.85% 떨어져 두 종목 모두 지수보다 낙폭이 컸어."
+      ],
+      "sources": [
+        {
+          "label": "연합뉴스",
+          "url": "https://en.yna.co.kr/view/AEN20261230005152320"
+        }
+      ]
+    }
+  ]
+}
