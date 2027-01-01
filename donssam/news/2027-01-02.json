@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "cutoff_at": "2027-01-02T07:00:00+09:00",
+  "items": [
+    {
+      "title": "한국 반도체 수출, 월 700억 달러 첫 돌파",
+      "sentences": [
+        "12월 한국 수출은 전년 동월보다 103.3% 늘어 로이터 조사 예상치 87.9%를 웃돌았어.",
+        "반도체 수출은 258.5% 늘어난 744억 5천만 달러였어.",
+        "산업통상부는 AI 인프라 수요와 함께 연말에 출하가 몰린 영향도 짚었어."
+      ],
+      "sources": [
+        {
+          "label": "산업통상부",
+          "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=1"
+        },
+        {
+          "label": "로이터",
+          "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
+        }
+      ]
+    },
+    {
+      "title": "미국 차기 하원의장, 첨단 AI 개발 일시 중단 제안",
+      "sentences": [
+        "하킴 제프리스는 안전성이 확보될 때까지 첨단 AI 모델 개발을 멈추자고 제안했어.",
+        "아직 기업에 적용되는 규제는 아니야.",
+        "실제로 개발이 늦어지면 AI 기업의 새 모델 출시와 반도체 주문 시점도 밀릴 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "로이터",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+        }
+      ]
+    },
+    {
+      "title": "중국, 미국의 커넥티드카 제한에 대응 예고",
+      "sentences": [
+        "중국 상무부가 미국의 커넥티드카 안전법에 맞대응하겠다고 밝혔어.",
+        "구체적인 대상과 시기는 공개하지 않았어.",
+        "미국 자동차나 부품이 대상에 포함되면 중국에서 판매하는 미국 업체의 비용이 늘 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "중국 상무부",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html"
+        },
+        {
+          "label": "로이터",
+          "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+        }
+      ]
+    },
+    {
+      "title": "BYD, 12월 판매 반등에도 연간 판매는 제자리",
+      "sentences": [
+        "BYD의 12월 판매량은 48만 3,860대로 전년 동월보다 15.1% 늘었어.",
+        "11월 증가율 4.2%를 웃돌았지만 연간 판매량은 약 460만 대로 전년과 비슷했어.",
+        "중국 내 경쟁이 이어지면 해외 판매가 성장률을 좌우할 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "로이터",
+          "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/"
+        }
+      ]
+    },
+    {
+      "title": "인도 증시와 루피화 동반 약세",
+      "sentences": [
+        "인도 니프티50 지수는 새해 첫 거래일에 0.14% 내렸고 루피화 가치는 달러 대비 0.1% 떨어졌어.",
+        "원유 수입 비중이 큰 인도에선 고유가와 루피화 약세가 겹치면 항공사 등의 연료비 부담이 커질 수 있어."
+      ],
+      "sources": [
+        {
+          "label": "로이터 증시",
+          "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+        },
+        {
+          "label": "로이터 외환",
+          "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/"
+        }
+      ]
+    }
+  ]
+}

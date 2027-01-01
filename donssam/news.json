@@ -1,95 +1,86 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
-  "cutoff_at": "2027-01-01T07:00:00+09:00",
+  "date": "2027-01-02",
+  "cutoff_at": "2027-01-02T07:00:00+09:00",
   "items": [
     {
-      "title": "미국, 이란 재공습 검토…브렌트유 7.1% 급등",
+      "title": "한국 반도체 수출, 월 700억 달러 첫 돌파",
       "sentences": [
-        "미국이 이란을 다시 공격하는 방안을 검토한다는 보도가 나왔어.",
-        "트럼프 대통령은 아직 결정하지 않았다고 밝혔어.",
-        "브렌트유 선물은 7.1% 오른 배럴당 90.33달러, 서부텍사스산 원유는 5.9% 오른 80.87달러에 마감했어."
+        "12월 한국 수출은 전년 동월보다 103.3% 늘어 로이터 조사 예상치 87.9%를 웃돌았어.",
+        "반도체 수출은 258.5% 늘어난 744억 5천만 달러였어.",
+        "산업통상부는 AI 인프라 수요와 함께 연말에 출하가 몰린 영향도 짚었어."
       ],
       "sources": [
         {
-          "label": "Axios",
-          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+          "label": "산업통상부",
+          "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=1"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+          "label": "로이터",
+          "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
         }
       ]
     },
     {
-      "title": "미 국채 10년물 5.21%로 상승",
+      "title": "미국 차기 하원의장, 첨단 AI 개발 일시 중단 제안",
       "sentences": [
-        "미 국채 10년물 금리는 하루 만에 5.06%에서 5.21%로 0.15%포인트 뛰었어.",
-        "미국 증시의 2026년 마지막 거래일에 다우는 0.88%, S&P 500은 0.90%, 나스닥은 0.96% 하락했어."
+        "하킴 제프리스는 안전성이 확보될 때까지 첨단 AI 모델 개발을 멈추자고 제안했어.",
+        "아직 기업에 적용되는 규제는 아니야.",
+        "실제로 개발이 늦어지면 AI 기업의 새 모델 출시와 반도체 주문 시점도 밀릴 수 있어."
       ],
       "sources": [
         {
-          "label": "AP",
-          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 ; rewritten summary of https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+          "label": "로이터",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
         }
       ]
     },
     {
-      "title": "미국 정제구리 관세 발표에 광산주 강세",
+      "title": "중국, 미국의 커넥티드카 제한에 대응 예고",
       "sentences": [
-        "미국이 1월 1일부터 수입 정제구리에 15% 관세를 부과한다고 발표했어.",
-        "미국 정규장에서 프리포트맥모란은 12.5%, 서던코퍼는 4.5% 올랐어."
+        "중국 상무부가 미국의 커넥티드카 안전법에 맞대응하겠다고 밝혔어.",
+        "구체적인 대상과 시기는 공개하지 않았어.",
+        "미국 자동차나 부품이 대상에 포함되면 중국에서 판매하는 미국 업체의 비용이 늘 수 있어."
       ],
       "sources": [
         {
-          "label": "백악관",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+          "label": "중국 상무부",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+          "label": "로이터",
+          "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
         }
       ]
     },
     {
-      "title": "미국 신규 실업수당 청구 6천 건 증가",
+      "title": "BYD, 12월 판매 반등에도 연간 판매는 제자리",
       "sentences": [
-        "미국의 주간 신규 실업수당 청구는 18만 8천 건으로 전주보다 6천 건 늘었어.",
-        "로이터 예상치 19만 건을 밑돌았지만 일부 주의 전산망이 사이버 공격을 받아 고용 상황을 판단하기 어려워졌어."
+        "BYD의 12월 판매량은 48만 3,860대로 전년 동월보다 15.1% 늘었어.",
+        "11월 증가율 4.2%를 웃돌았지만 연간 판매량은 약 460만 대로 전년과 비슷했어.",
+        "중국 내 경쟁이 이어지면 해외 판매가 성장률을 좌우할 수 있어."
       ],
       "sources": [
         {
-          "label": "미 노동부",
-          "url": "https://www.dol.gov/ui/data.pdf"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/"
+          "label": "로이터",
+          "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/"
         }
       ]
     },
     {
-      "title": "중국 제조업, 석 달 연속 위축",
+      "title": "인도 증시와 루피화 동반 약세",
       "sentences": [
-        "중국의 12월 제조업 구매관리자지수는 49.4에서 49.5로 소폭 올랐지만 석 달째 기준선 50을 밑돌았어.",
-        "대기업은 50.8로 확장 국면에 들어섰지만 중형기업과 소형기업은 각각 48.1과 47.0으로 더 낮아졌어."
+        "인도 니프티50 지수는 새해 첫 거래일에 0.14% 내렸고 루피화 가치는 달러 대비 0.1% 떨어졌어.",
+        "원유 수입 비중이 큰 인도에선 고유가와 루피화 약세가 겹치면 항공사 등의 연료비 부담이 커질 수 있어."
       ],
       "sources": [
         {
-          "label": "중국 국가통계국",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+          "label": "로이터 증시",
+          "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+          "label": "로이터 외환",
+          "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/"
         }
       ]
     }
